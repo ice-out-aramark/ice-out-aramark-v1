@@ -1,0 +1,3135 @@
+{
+  "report": {
+    "pages_scraped": 9,
+    "cards_per_page": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      3
+    ],
+    "listing_files": [
+      "archive/ice_listing/2026-12-12_page-1.html",
+      "archive/ice_listing/2026-12-12_page-2.html",
+      "archive/ice_listing/2026-12-12_page-3.html",
+      "archive/ice_listing/2026-12-12_page-4.html",
+      "archive/ice_listing/2026-12-12_page-5.html",
+      "archive/ice_listing/2026-12-12_page-6.html",
+      "archive/ice_listing/2026-12-12_page-7.html",
+      "archive/ice_listing/2026-12-12_page-8.html",
+      "archive/ice_listing/2026-12-12_page-9.html"
+    ],
+    "retrieved": "2026-12-12",
+    "ice_list_updated": "03/23/2026",
+    "standards": {
+      "Family Residential Standards": "https://www.ice.gov/detain/detention-management/family-residential",
+      "2019 NDS": "https://www.ice.gov/detain/detention-management/2019",
+      "2011 PBNDS": "https://www.ice.gov/detain/detention-management/2011"
+    },
+    "duplicates": [],
+    "total_ice_facilities": 163
+  },
+  "rows": {
+    "f6817ba9ef87b4f9": {
+      "name": "Adams County Correctional Center",
+      "ice_field_office": "New Orleans Field Office",
+      "address_line": "20 Hobo Forks Road",
+      "city": "Natchez",
+      "state": "MS",
+      "zip": "39120",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/adams-county-detention-center",
+      "facility_id": "f6817ba9ef87b4f9",
+      "ice_list_name": "Adams County Correctional Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "7a221f6235444c8d": {
+      "name": "Adelanto ICE Processing Center",
+      "ice_field_office": "Los Angeles Field Office",
+      "address_line": "Adelanto East 10400 Rancho Road | Adelanto West 10250 Rancho Road",
+      "city": "Adelanto",
+      "state": "CA",
+      "zip": "92301",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/adelanto-ice-processing-center",
+      "facility_id": "7a221f6235444c8d",
+      "ice_list_name": "Adelanto ICE Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "a38e260a71cd1e30": {
+      "name": "Alamance County Detention Center",
+      "ice_field_office": "Atlanta Field Office",
+      "address_line": "109 South Maple Street",
+      "city": "Graham",
+      "state": "NC",
+      "zip": "27253",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/alamance-county-detention-center",
+      "facility_id": "a38e260a71cd1e30",
+      "ice_list_name": "Alamance County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "44aad995a73711c3": {
+      "name": "Allen Parish Public Safety Complex",
+      "ice_field_office": "New Orleans Field Office",
+      "address_line": "7340 Highway 26 W",
+      "city": "Oberlin",
+      "state": "LA",
+      "zip": "70655",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/allen-parish-public-safety-complex",
+      "facility_id": "44aad995a73711c3",
+      "ice_list_name": "Allen Parish Public Safety Complex",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "85975e969003dcb2": {
+      "name": "Anchorage Correctional Complex",
+      "ice_field_office": "Seattle Field Office",
+      "address_line": "1400 E Fourth Ave",
+      "city": "Anchorage",
+      "state": "AK",
+      "zip": "99501",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/anchorage-correctional-complex",
+      "facility_id": "85975e969003dcb2",
+      "ice_list_name": "Anchorage Correctional Complex",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "5fb46bcf4b78aa6e": {
+      "name": "Appleton Detention Facility",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "445 S. Munsterman Street",
+      "city": "Appleton",
+      "state": "MN",
+      "zip": "56208",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/appleton-detention-facility",
+      "facility_id": "5fb46bcf4b78aa6e",
+      "ice_list_name": "Appleton Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "81572f591d200e28": {
+      "name": "Baker County Detention Center",
+      "ice_field_office": "Miami Field Office",
+      "address_line": "1 Sheriff's Office Drive",
+      "city": "MacClenny",
+      "state": "FL",
+      "zip": "32063",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/baker-county-facility",
+      "facility_id": "81572f591d200e28",
+      "ice_list_name": "Baker County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "09131c96596b78dd": {
+      "name": "Bluebonnet Detention Facility",
+      "ice_field_office": "Dallas Field Office",
+      "address_line": "400 2nd Street",
+      "city": "Anson",
+      "state": "TX",
+      "zip": "79501",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/bluebonnet-detention-facility",
+      "facility_id": "09131c96596b78dd",
+      "ice_list_name": "Bluebonnet Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "2ffcdc7da8f7871e": {
+      "name": "Boone County Jail",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "3020 Conrad Lane",
+      "city": "Burlington",
+      "state": "KY",
+      "zip": "41005",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/boone-county-jail",
+      "facility_id": "2ffcdc7da8f7871e",
+      "ice_list_name": "Boone County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "6839e4e001314fa6": {
+      "name": "Brooks County Detention Center",
+      "ice_field_office": "Harlingen Field Office",
+      "address_line": "901 County Road 201",
+      "city": "Falfurrias",
+      "state": "TX",
+      "zip": "78355",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/brooks-county-detention-center",
+      "facility_id": "6839e4e001314fa6",
+      "ice_list_name": "Brooks County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "62e9da6c4796de80": {
+      "name": "Broome County Correctional Facility",
+      "ice_field_office": "Buffalo Field Office",
+      "address_line": "155 Lt. VanWinkle Drive",
+      "city": "Binghamton",
+      "state": "NY",
+      "zip": "13905",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/broome-county-correctional-facility",
+      "facility_id": "62e9da6c4796de80",
+      "ice_list_name": "Broome County Correctional Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "a6bda6cbc40cb4d9": {
+      "name": "Broward Transitional Center",
+      "ice_field_office": "Miami Field Office",
+      "address_line": "3900 N. Powerline Road",
+      "city": "Pompano Beach",
+      "state": "FL",
+      "zip": "33073",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/broward-transitional-center",
+      "facility_id": "a6bda6cbc40cb4d9",
+      "ice_list_name": "Broward Transitional Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "540d7513ecf9d4ac": {
+      "name": "Buffalo (Batavia) Service Processing Center",
+      "ice_field_office": "Buffalo Field Office",
+      "address_line": "4250 Federal Drive",
+      "city": "Batavia",
+      "state": "NY",
+      "zip": "14020",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/buffalo-batavia-service-processing-center",
+      "facility_id": "540d7513ecf9d4ac",
+      "ice_list_name": "Buffalo (Batavia) Service Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "6f77256486604395": {
+      "name": "Burleigh County Detention Center",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "4000 Apple Creek Road",
+      "city": "Bismarck",
+      "state": "ND",
+      "zip": "58504",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/burleigh-county-detention-center",
+      "facility_id": "6f77256486604395",
+      "ice_list_name": "Burleigh County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "ce17e5d34c63721a": {
+      "name": "Butler County Sheriff’s Office",
+      "ice_field_office": "Detroit Field Office",
+      "address_line": "705 Hanover Street",
+      "city": "Hamilton",
+      "state": "OH",
+      "zip": "45011",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/butler-county-sheriffs-office",
+      "facility_id": "ce17e5d34c63721a",
+      "ice_list_name": "Butler County Sheriff’s Office",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "2e959d1d8f7ac5c1": {
+      "name": "Calhoun County Correctional Center",
+      "ice_field_office": "Detroit Field Office",
+      "address_line": "185 E. Michigan Street",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49014",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/calhoun-county-correctional-center",
+      "facility_id": "2e959d1d8f7ac5c1",
+      "ice_list_name": "Calhoun County Correctional Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "c8986aa57897db9e": {
+      "name": "California City Detention Facility",
+      "ice_field_office": "San Francisco Field Office",
+      "address_line": "22844 Virginia Boulevard",
+      "city": "California City",
+      "state": "CA",
+      "zip": "93505",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/california-city-detention-facility",
+      "facility_id": "c8986aa57897db9e",
+      "ice_list_name": "California City Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "9487c01ac35ad265": {
+      "name": "Campbell County Detention Center",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "601 Central Avenue",
+      "city": "Newport",
+      "state": "KY",
+      "zip": "41071",
+      "phone": "(859) 431-4611",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/campbell-county-detention-center",
+      "facility_id": "9487c01ac35ad265",
+      "ice_list_name": "Campbell County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "2861ae52cd30f119": {
+      "name": "Caroline Detention Facility",
+      "ice_field_office": "Washington Field Office",
+      "address_line": "11093 SW Lewis Memorial Dr",
+      "city": "Bowling Green",
+      "state": "VA",
+      "zip": "22427",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/caroline-detention-facility",
+      "facility_id": "2861ae52cd30f119",
+      "ice_list_name": "Caroline Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "ee4a7a26bc7dc3e0": {
+      "name": "Cass County Detention Center",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "100 Court Park",
+      "city": "Logansport",
+      "state": "IN",
+      "zip": "46947",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/cass-county-detention-center",
+      "facility_id": "ee4a7a26bc7dc3e0",
+      "ice_list_name": "Cass County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities",
+      "ice_list_updated": "03/23/2026"
+    },
+    "9f45262afa40fc31": {
+      "name": "Cass County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "303 Avenue A",
+      "city": "Plattsmouth",
+      "state": "NE",
+      "zip": "68048",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/cass-county-jail",
+      "facility_id": "9f45262afa40fc31",
+      "ice_list_name": "Cass County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "ce9d5fa25b717aa5": {
+      "name": "Central Arizona Florence Correctional Center",
+      "ice_field_office": "Phoenix Field Office",
+      "address_line": "1100 Bowling Road",
+      "city": "Florence",
+      "state": "AZ",
+      "zip": "85132",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/florence-correctional-center",
+      "facility_id": "ce9d5fa25b717aa5",
+      "ice_list_name": "Central Arizona Florence Correctional Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "c20f8b395ec82a1f": {
+      "name": "Central Louisiana ICE Processing Center",
+      "ice_field_office": "New Orleans Field Office",
+      "address_line": "830 Pine Hill Road",
+      "city": "Jena",
+      "state": "LA",
+      "zip": "71342",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/central-louisiana-ipc",
+      "facility_id": "c20f8b395ec82a1f",
+      "ice_list_name": "Central Louisiana ICE Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "c73ccc7e47c89040": {
+      "name": "Central Valley Annex",
+      "ice_field_office": "San Francisco Field Office",
+      "address_line": "254 Taylor Avenue",
+      "city": "McFarland",
+      "state": "CA",
+      "zip": "93250",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/central-valley-annex",
+      "facility_id": "c73ccc7e47c89040",
+      "ice_list_name": "Central Valley Annex",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "5b059b2520f3c087": {
+      "name": "Chase County Jail",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "301 South Walnut",
+      "city": "Cottonwood Falls",
+      "state": "KS",
+      "zip": "66845",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/chase-county-jail",
+      "facility_id": "5b059b2520f3c087",
+      "ice_list_name": "Chase County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "858607592dceb941": {
+      "name": "Chippewa County Correctional Facility",
+      "ice_field_office": "Detroit Field Office",
+      "address_line": "325 Court Street",
+      "city": "Sault Ste. Marie",
+      "state": "MI",
+      "zip": "49783",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/chippewa-county-correctional-facility",
+      "facility_id": "858607592dceb941",
+      "ice_list_name": "Chippewa County Correctional Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "f1b7c869272d4f36": {
+      "name": "Christian County Jail",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "410 West 7th Street",
+      "city": "Hopkinsville",
+      "state": "KY",
+      "zip": "42240",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/christian-county-jail",
+      "facility_id": "f1b7c869272d4f36",
+      "ice_list_name": "Christian County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "fe01fef5af9504ba": {
+      "name": "Cibola County Correctional Center",
+      "ice_field_office": "El Paso Field Office",
+      "address_line": "2000 Cibola Loop",
+      "city": "Milan",
+      "state": "NM",
+      "zip": "87021",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/cibola-county-correctional-center",
+      "facility_id": "fe01fef5af9504ba",
+      "ice_list_name": "Cibola County Correctional Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "d91d9120f082e551": {
+      "name": "Cimarron Correctional Facility",
+      "ice_field_office": "Dallas Field Office",
+      "address_line": "3200 S. Kings Hwy",
+      "city": "Cushing",
+      "state": "OK",
+      "zip": "74023",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/cimarron-correctional-facility",
+      "facility_id": "d91d9120f082e551",
+      "ice_list_name": "Cimarron Correctional Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "3e86b0f413d3b8ac": {
+      "name": "Clark County Jail",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "501 E Court Avenue Suite 159",
+      "city": "Jeffersonville",
+      "state": "IN",
+      "zip": "47130",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/clark-county-jail",
+      "facility_id": "3e86b0f413d3b8ac",
+      "ice_list_name": "Clark County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "4c96de51226b27a7": {
+      "name": "Clay County Jail",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "611 East Jackson Street",
+      "city": "Brazil",
+      "state": "IN",
+      "zip": "47834",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/clay-county-jail",
+      "facility_id": "4c96de51226b27a7",
+      "ice_list_name": "Clay County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "54e6755282be233d": {
+      "name": "Clinton County Correctional Facility",
+      "ice_field_office": "Philadelphia Field Office",
+      "address_line": "58 Pine Mountain Road",
+      "city": "McElhattan",
+      "state": "PA",
+      "zip": "17748",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/clinton-county-correctional-facility",
+      "facility_id": "54e6755282be233d",
+      "ice_list_name": "Clinton County Correctional Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "6dc0b3e069d6ee6a": {
+      "name": "Clinton County Jail",
+      "ice_field_office": "Buffalo Field Office",
+      "address_line": "25 McCarthy Drive",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "zip": "12901",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/clinton-county-jail",
+      "facility_id": "6dc0b3e069d6ee6a",
+      "ice_list_name": "Clinton County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "c95af496ea9d7767": {
+      "name": "Clinton County Sheriff's Office",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "301 E Walnut Street",
+      "city": "Frankfort",
+      "state": "IN",
+      "zip": "46041",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/clinton-county-so",
+      "facility_id": "c95af496ea9d7767",
+      "ice_list_name": "Clinton County Sheriff's Office",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "94c9f77a9a6c5166": {
+      "name": "CNMI Department of Corrections",
+      "ice_field_office": "San Francisco Field Office",
+      "address_line": "Vincente Taman Building PO Box 506506",
+      "city": "Susupe, Saipan",
+      "state": "MP",
+      "zip": "96950",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/cnmi-department-corrections",
+      "facility_id": "94c9f77a9a6c5166",
+      "ice_list_name": "CNMI Department of Corrections",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "931903a67bb5c64c": {
+      "name": "Coastal Bend Detention Center",
+      "ice_field_office": "Harlingen Field Office",
+      "address_line": "4909 Farm to Market Road",
+      "city": "Robstown",
+      "state": "TX",
+      "zip": "78380",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/coastal-bend-detention-center",
+      "facility_id": "931903a67bb5c64c",
+      "ice_list_name": "Coastal Bend Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "2adf77d30dbbdf1f": {
+      "name": "CoreCivic Laredo Processing Center",
+      "ice_field_office": "Harlingen Field Office",
+      "address_line": "4702 East Saunders",
+      "city": "Laredo",
+      "state": "TX",
+      "zip": "78401",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/laredo-detention-center",
+      "facility_id": "2adf77d30dbbdf1f",
+      "ice_list_name": "CoreCivic Laredo Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "45c8027f23f2f8be": {
+      "name": "CoreCivic Webb County Detention Center",
+      "ice_field_office": "Harlingen Field Office",
+      "address_line": "9998 S. Highway 83",
+      "city": "Laredo",
+      "state": "TX",
+      "zip": "78046",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/webb-county-detention-center",
+      "facility_id": "45c8027f23f2f8be",
+      "ice_list_name": "CoreCivic Webb County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "4cc8415ac0639e18": {
+      "name": "Corrections Center of Northwest Ohio (CCNO)",
+      "ice_field_office": "Detroit Field Office",
+      "address_line": "03151 Co. Rd. 24.2",
+      "city": "Stryker",
+      "state": "OH",
+      "zip": "43557",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/corrections-center-northwest-ohio-ccno",
+      "facility_id": "4cc8415ac0639e18",
+      "ice_list_name": "Corrections Center of Northwest Ohio (CCNO)",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "a3fae7f04c11774f": {
+      "name": "Crow Wing County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "313 Laurel Street",
+      "city": "Brainerd",
+      "state": "MN",
+      "zip": "56401",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/crow-wing-county-jail",
+      "facility_id": "a3fae7f04c11774f",
+      "ice_list_name": "Crow Wing County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=1",
+      "ice_list_updated": "03/23/2026"
+    },
+    "adc0f25ff4473801": {
+      "name": "Cumberland County Jail",
+      "ice_field_office": "Boston Field Office",
+      "address_line": "50 County Way",
+      "city": "Portland",
+      "state": "ME",
+      "zip": "04102",
+      "phone": "(207) 774-5939",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/cumberland-county-jail",
+      "facility_id": "adc0f25ff4473801",
+      "ice_list_name": "Cumberland County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "5058da302903bca5": {
+      "name": "Dakota County Sheriff Office",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "1601 Broadway Street",
+      "city": "Dakota City",
+      "state": "NE",
+      "zip": "68731",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/dakota-county-sheriff-office",
+      "facility_id": "5058da302903bca5",
+      "ice_list_name": "Dakota County Sheriff Office",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "013d79f3188630b0": {
+      "name": "Daviess County Detention Center",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "3337 Highway 144",
+      "city": "Owensboro",
+      "state": "KY",
+      "zip": "42303",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/daviess-county-detention-center",
+      "facility_id": "013d79f3188630b0",
+      "ice_list_name": "Daviess County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "a60f8a995d99c05d": {
+      "name": "Delaney Hall Detention Facility",
+      "ice_field_office": "Newark Field Office",
+      "address_line": "451 Doremus Avenue",
+      "city": "Newark",
+      "state": "NJ",
+      "zip": "07105",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/delaney-hall-detention-facility",
+      "facility_id": "a60f8a995d99c05d",
+      "ice_list_name": "Delaney Hall Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "a10df133e63d2412": {
+      "name": "Denver Contract Detention Facility (Aurora)",
+      "ice_field_office": "Denver Field Office",
+      "address_line": "3130 North Oakland Street",
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80010",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/aurora-contract-detention-facility",
+      "facility_id": "a10df133e63d2412",
+      "ice_list_name": "Denver Contract Detention Facility (Aurora)",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "0c43a4a0901d6cb1": {
+      "name": "Desert View Annex",
+      "ice_field_office": "Los Angeles Field Office",
+      "address_line": "10450 Rancho Road",
+      "city": "Adelanto",
+      "state": "CA",
+      "zip": "92301",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/desert-view-annex",
+      "facility_id": "0c43a4a0901d6cb1",
+      "ice_list_name": "Desert View Annex",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "1b1b8d4b45313c3f": {
+      "name": "Diamondback Correctional Facility",
+      "ice_field_office": "Dallas Field Office",
+      "address_line": "1000 Diamondback Road",
+      "city": "Watonga",
+      "state": "OK",
+      "zip": "73772",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/diamondback-correctional-facility",
+      "facility_id": "1b1b8d4b45313c3f",
+      "ice_list_name": "Diamondback Correctional Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "d22d56f9a65c2c2c": {
+      "name": "Dilley Immigration Processing Center",
+      "ice_field_office": "San Antonio Field Office",
+      "address_line": "",
+      "city": "",
+      "state": "",
+      "zip": "",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/dilley-immigration-processing-center",
+      "facility_id": "d22d56f9a65c2c2c",
+      "ice_list_name": "Dilley Immigration Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "0917849f152c2b1d": {
+      "name": "Dodge Detention Facility",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "216 W. Center Street",
+      "city": "Juneau",
+      "state": "WI",
+      "zip": "53039",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/dodge-detention-facility",
+      "facility_id": "0917849f152c2b1d",
+      "ice_list_name": "Dodge Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "787304b772e201de": {
+      "name": "Douglas County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "1310 N. 14th Street 7",
+      "city": "Superior",
+      "state": "WI",
+      "zip": "54880",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/douglas-county-jail",
+      "facility_id": "787304b772e201de",
+      "ice_list_name": "Douglas County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "ca49fd76f2c3fb86": {
+      "name": "East Hidalgo Detention Center",
+      "ice_field_office": "Harlingen Field Office",
+      "address_line": "1300 E Hwy 107",
+      "city": "La Villa",
+      "state": "TX",
+      "zip": "78562",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/east-hidalgo-detention-center",
+      "facility_id": "ca49fd76f2c3fb86",
+      "ice_list_name": "East Hidalgo Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "b71018cc164c12a5": {
+      "name": "Eden Detention Center",
+      "ice_field_office": "Dallas Field Office",
+      "address_line": "704 E Broadway Street",
+      "city": "Eden",
+      "state": "TX",
+      "zip": "76837",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/eden-detention-center",
+      "facility_id": "b71018cc164c12a5",
+      "ice_list_name": "Eden Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "c8e2d50647f718af": {
+      "name": "El Paso Service Processing Center",
+      "ice_field_office": "El Paso Field Office",
+      "address_line": "8915 Montana Avenue",
+      "city": "El Paso",
+      "state": "TX",
+      "zip": "79925",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/el-paso-service-processing-center",
+      "facility_id": "c8e2d50647f718af",
+      "ice_list_name": "El Paso Service Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "72aaf96017375d93": {
+      "name": "El Valle Detention Facility",
+      "ice_field_office": "Harlingen Field Office",
+      "address_line": "1800 Industrial Drive",
+      "city": "Raymondville",
+      "state": "TX",
+      "zip": "78580",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/el-valle-detention-facility",
+      "facility_id": "72aaf96017375d93",
+      "ice_list_name": "El Valle Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "5292822b09e62f02": {
+      "name": "Elizabeth Contract Detention Facility",
+      "ice_field_office": "Newark Field Office",
+      "address_line": "625 Evans Street",
+      "city": "Elizabeth",
+      "state": "NJ",
+      "zip": "07201",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/elizabeth-contract-detention-facility",
+      "facility_id": "5292822b09e62f02",
+      "ice_list_name": "Elizabeth Contract Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "d3bc51f4a3734abf": {
+      "name": "Elmore County Detention Center (Elmore County Jail)",
+      "ice_field_office": "Salt Lake City Field Office",
+      "address_line": "2255 East 8th North",
+      "city": "Mountain Home",
+      "state": "ID",
+      "zip": "83647",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/elmore-county-detention-center-elmore-county-jail",
+      "facility_id": "d3bc51f4a3734abf",
+      "ice_list_name": "Elmore County Detention Center (Elmore County Jail)",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "489b6d76bb6edb16": {
+      "name": "Eloy Detention Center",
+      "ice_field_office": "Phoenix Field Office",
+      "address_line": "1705 E Hanna Road",
+      "city": "Eloy",
+      "state": "AZ",
+      "zip": "85131",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/eloy-detention-center",
+      "facility_id": "489b6d76bb6edb16",
+      "ice_list_name": "Eloy Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "cf7f095b21685197": {
+      "name": "ERO El Paso Camp East Montana",
+      "ice_field_office": "El Paso Field Office",
+      "address_line": "6920 Digital Road",
+      "city": "El Paso",
+      "state": "TX",
+      "zip": "79936",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/camp-east-montana",
+      "facility_id": "cf7f095b21685197",
+      "ice_list_name": "ERO El Paso Camp East Montana",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "aa5aeefd9c42cc1f": {
+      "name": "Farmville Detention Center",
+      "ice_field_office": "Washington Field Office",
+      "address_line": "508 Waterworks Road",
+      "city": "Farmville",
+      "state": "VA",
+      "zip": "23901",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/farmville-detention-center",
+      "facility_id": "aa5aeefd9c42cc1f",
+      "ice_list_name": "Farmville Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "77770b2329a8897b": {
+      "name": "FCI Atlanta",
+      "ice_field_office": "Atlanta Field Office",
+      "address_line": "601 McDonough Blvd SE",
+      "city": "Atlanta",
+      "state": "GA",
+      "zip": "30315",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/fci-atlanta",
+      "facility_id": "77770b2329a8897b",
+      "ice_list_name": "FCI Atlanta",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=2",
+      "ice_list_updated": "03/23/2026"
+    },
+    "cad1750e973b6ca2": {
+      "name": "FCI Leavenworth",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "1300 Metropolitan",
+      "city": "Leavenworth",
+      "state": "KS",
+      "zip": "66048",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/fci-leavenworth",
+      "facility_id": "cad1750e973b6ca2",
+      "ice_list_name": "FCI Leavenworth",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "1f8dba0bf27584af": {
+      "name": "FCI Lewisburg",
+      "ice_field_office": "Philadelphia Field Office",
+      "address_line": "2400 Robert F. Miller Drive",
+      "city": "Lewisburg",
+      "state": "PA",
+      "zip": "17837",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/fci-lewisburg",
+      "facility_id": "1f8dba0bf27584af",
+      "ice_list_name": "FCI Lewisburg",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "733217afacaaca91": {
+      "name": "FDC Miami",
+      "ice_field_office": "Miami Field Office",
+      "address_line": "33 NE 4th Street",
+      "city": "Miami",
+      "state": "FL",
+      "zip": "33132",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/fdc-miami",
+      "facility_id": "733217afacaaca91",
+      "ice_list_name": "FDC Miami",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "7e745a847cd63b2f": {
+      "name": "FDC Philadelphia",
+      "ice_field_office": "Philadelphia Field Office",
+      "address_line": "700 Arch Street",
+      "city": "Philadelphia",
+      "state": "PA",
+      "zip": "19106",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/fdc-philadelphia",
+      "facility_id": "7e745a847cd63b2f",
+      "ice_list_name": "FDC Philadelphia",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "ad3ae0e7b7f3904d": {
+      "name": "Federal Correctional Institution - Berlin, NH",
+      "ice_field_office": "Boston Field Office",
+      "address_line": "1 Success Loop Rd",
+      "city": "Berlin",
+      "state": "NH",
+      "zip": "03570",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/federal-correctional-institution-berlin-nh",
+      "facility_id": "ad3ae0e7b7f3904d",
+      "ice_list_name": "Federal Correctional Institution - Berlin, NH",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "9da390b7fae560a7": {
+      "name": "Federal Detention Center, Honolulu (FDC Honolulu)",
+      "ice_field_office": "San Francisco Field Office",
+      "address_line": "351 Elliott Street",
+      "city": "Honolulu",
+      "state": "HI",
+      "zip": "96819",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/federal-detention-center-honolulu-fdc-honolulu",
+      "facility_id": "9da390b7fae560a7",
+      "ice_list_name": "Federal Detention Center, Honolulu (FDC Honolulu)",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "69b500f374cecb41": {
+      "name": "Flagler County Detention Facility",
+      "ice_field_office": "Miami Field Office",
+      "address_line": "1002 Justice Lane",
+      "city": "Bunnell",
+      "state": "FL",
+      "zip": "32110",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/flagler-county-detention-facility",
+      "facility_id": "69b500f374cecb41",
+      "ice_list_name": "Flagler County Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "3af30731726810fb": {
+      "name": "Florence Service Processing Center",
+      "ice_field_office": "Phoenix Field Office",
+      "address_line": "3250 N. Pinal Parkway",
+      "city": "Florence",
+      "state": "AZ",
+      "zip": "85132",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/florence-spc",
+      "facility_id": "3af30731726810fb",
+      "ice_list_name": "Florence Service Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "34aad7d12bd64995": {
+      "name": "Folkston D Ray ICE Processing Center",
+      "ice_field_office": "Atlanta Field Office",
+      "address_line": "3262 Hwy 252E P.O. Box 548",
+      "city": "Folkston",
+      "state": "GA",
+      "zip": "31537",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/folkston-d-ray-ice-processing-center",
+      "facility_id": "34aad7d12bd64995",
+      "ice_list_name": "Folkston D Ray ICE Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "7dec422b2949eb62": {
+      "name": "Folkston ICE Processing Center (Annex)",
+      "ice_field_office": "Atlanta Field Office",
+      "address_line": "3424 Hwy 252 E P.O. Box 248",
+      "city": "Folkston",
+      "state": "GA",
+      "zip": "31537",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/folkston-ice-processing-center-annex",
+      "facility_id": "7dec422b2949eb62",
+      "ice_list_name": "Folkston ICE Processing Center (Annex)",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "2d57d2db23604197": {
+      "name": "Folkston ICE Processing Center (Main)",
+      "ice_field_office": "Atlanta Field Office",
+      "address_line": "3026 Hwy 252 East PO Box 248",
+      "city": "Folkston",
+      "state": "GA",
+      "zip": "31537",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/folkston-ice-processing-center-main",
+      "facility_id": "2d57d2db23604197",
+      "ice_list_name": "Folkston ICE Processing Center (Main)",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "5808cb599b9e4d20": {
+      "name": "Freeborn County Jail Services",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "411 S. Broadway Avenue",
+      "city": "Albert Lea",
+      "state": "MN",
+      "zip": "56007",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/freeborn-county-jail-services",
+      "facility_id": "5808cb599b9e4d20",
+      "ice_list_name": "Freeborn County Jail Services",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "23e9e66a2e54345d": {
+      "name": "Geauga County Safety Center",
+      "ice_field_office": "Detroit Field Office",
+      "address_line": "12450 Merritt Road",
+      "city": "Chardon",
+      "state": "OH",
+      "zip": "44024",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/geauga-county-safety-center",
+      "facility_id": "23e9e66a2e54345d",
+      "ice_list_name": "Geauga County Safety Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "79cc382b8a2de81a": {
+      "name": "Glades County Detention Center",
+      "ice_field_office": "Miami Field Office",
+      "address_line": "1297 East SR 78",
+      "city": "Moore Haven",
+      "state": "FL",
+      "zip": "33471",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/glades-county-detention-center",
+      "facility_id": "79cc382b8a2de81a",
+      "ice_list_name": "Glades County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "9ba3de3ee7dc38bf": {
+      "name": "Golden State Annex",
+      "ice_field_office": "San Francisco Field Office",
+      "address_line": "611 Frontage Road",
+      "city": "McFarland",
+      "state": "CA",
+      "zip": "93250",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/golden-state-annex",
+      "facility_id": "9ba3de3ee7dc38bf",
+      "ice_list_name": "Golden State Annex",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "c8fbea301f04027a": {
+      "name": "Grand Forks County Correctional Center",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "1701 North Washington",
+      "city": "Grand Forks",
+      "state": "ND",
+      "zip": "58203",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/grand-forks-county-correctional-center",
+      "facility_id": "c8fbea301f04027a",
+      "ice_list_name": "Grand Forks County Correctional Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "86f7ae4d928cde8b": {
+      "name": "Grayson County Detention Center",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "320 Shaw Station Road",
+      "city": "Leachfield",
+      "state": "KY",
+      "zip": "42754",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/grayson-county-detention-center",
+      "facility_id": "86f7ae4d928cde8b",
+      "ice_list_name": "Grayson County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "7541f3e855f065e3": {
+      "name": "Greene County Jail",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "1199 N Haseltine Road",
+      "city": "Springfield",
+      "state": "MO",
+      "zip": "65802",
+      "phone": "(417) 868-4040",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/greene-county-jail",
+      "facility_id": "7541f3e855f065e3",
+      "ice_list_name": "Greene County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "bf094291636e195b": {
+      "name": "Guam Department of Corrections, Hagatna Detention Facility",
+      "ice_field_office": "San Francisco Field Office",
+      "address_line": "203 Aspinall Avenue",
+      "city": "Hagatna",
+      "state": "GU",
+      "zip": "96910",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/guam-department-corrections-hagatna-detention-facility",
+      "facility_id": "bf094291636e195b",
+      "ice_list_name": "Guam Department of Corrections, Hagatna Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "aa2c8c9ae5853411": {
+      "name": "Hall County Department of Corrections",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "110 Public Safety Drive",
+      "city": "Grand Island",
+      "state": "NE",
+      "zip": "68801",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/hall-county-department-corrections",
+      "facility_id": "aa2c8c9ae5853411",
+      "ice_list_name": "Hall County Department of Corrections",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=3",
+      "ice_list_updated": "03/23/2026"
+    },
+    "f1dc2861e29264a5": {
+      "name": "Hardin County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "1116 14th Avenue",
+      "city": "Eldora",
+      "state": "IA",
+      "zip": "50627",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/hardin-county-jail",
+      "facility_id": "f1dc2861e29264a5",
+      "ice_list_name": "Hardin County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "959d89c6e92e825c": {
+      "name": "Henderson County Detention Center",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "380 Borax Drive",
+      "city": "Henderson",
+      "state": "KY",
+      "zip": "42420",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/henderson-county-detention-center",
+      "facility_id": "959d89c6e92e825c",
+      "ice_list_name": "Henderson County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "54308251bba3d69a": {
+      "name": "Henderson Detention Center",
+      "ice_field_office": "Salt Lake City Field Office",
+      "address_line": "18 E. Basic Road",
+      "city": "Henderson",
+      "state": "NV",
+      "zip": "89015",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/henderson-detention-center",
+      "facility_id": "54308251bba3d69a",
+      "ice_list_name": "Henderson Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "2c83e3852e4bd9b6": {
+      "name": "Hopkins County Jail",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "2250 Laffoon Trl",
+      "city": "Madisonville",
+      "state": "KY",
+      "zip": "42431",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/hopkins-county",
+      "facility_id": "2c83e3852e4bd9b6",
+      "ice_list_name": "Hopkins County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "d37e92203e851cc9": {
+      "name": "Houston Contract Detention Facility",
+      "ice_field_office": "Houston Field Office",
+      "address_line": "15850 Export Plaza Drive",
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77032",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/houston-contract-detention-facility",
+      "facility_id": "d37e92203e851cc9",
+      "ice_list_name": "Houston Contract Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "091cd93dbb9e756c": {
+      "name": "IAH Polk Adult Detention Facility",
+      "ice_field_office": "Houston Field Office",
+      "address_line": "3400 FM 350 South",
+      "city": "Livingston",
+      "state": "TX",
+      "zip": "77351",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/iah-polk-adult-detention-facility",
+      "facility_id": "091cd93dbb9e756c",
+      "ice_list_name": "IAH Polk Adult Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "18b0e6f5e822db8e": {
+      "name": "Imperial Regional Detention Facility",
+      "ice_field_office": "San Diego Field Office",
+      "address_line": "1572 Gateway Road",
+      "city": "Calexico",
+      "state": "CA",
+      "zip": "92231",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/imperial-regional-detention-facility",
+      "facility_id": "18b0e6f5e822db8e",
+      "ice_list_name": "Imperial Regional Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "655654ca68f2ab02": {
+      "name": "Irwin County Detention Center",
+      "ice_field_office": "Atlanta Field Office",
+      "address_line": "132 Cotton Drive",
+      "city": "Ocilla",
+      "state": "GA",
+      "zip": "31774",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/irwin-county-detention-center",
+      "facility_id": "655654ca68f2ab02",
+      "ice_list_name": "Irwin County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "366e9694e2551159": {
+      "name": "Jackson Parish Correctional Center",
+      "ice_field_office": "New Orleans Field Office",
+      "address_line": "287 Industrial Drive",
+      "city": "Jonesboro",
+      "state": "LA",
+      "zip": "71251",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/jackson-parish-correctional-center",
+      "facility_id": "366e9694e2551159",
+      "ice_list_name": "Jackson Parish Correctional Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "a8b771f33e8d06c2": {
+      "name": "Joe Corley Processing Center",
+      "ice_field_office": "Houston Field Office",
+      "address_line": "500 Hilbig Road",
+      "city": "Conroe",
+      "state": "TX",
+      "zip": "77301",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/joe-corley-processing-center",
+      "facility_id": "a8b771f33e8d06c2",
+      "ice_list_name": "Joe Corley Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "d1c987847b12eb9e": {
+      "name": "Kandiyohi County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "2201 23rd St. NE",
+      "city": "Willmar",
+      "state": "MN",
+      "zip": "56201",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/kandiyohi-county-jail",
+      "facility_id": "d1c987847b12eb9e",
+      "ice_list_name": "Kandiyohi County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "e91f54b146087780": {
+      "name": "Karnes County Immigration Processing Center",
+      "ice_field_office": "San Antonio Field Office",
+      "address_line": "409 FM 1144",
+      "city": "Karnes City",
+      "state": "TX",
+      "zip": "78118",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/karnes-county-ipc",
+      "facility_id": "e91f54b146087780",
+      "ice_list_name": "Karnes County Immigration Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "26f8d693e7506a15": {
+      "name": "Kay County Detention Center",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "1101 West Dry Road",
+      "city": "Newkirk",
+      "state": "OK",
+      "zip": "74647",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/kay-county-detention-center",
+      "facility_id": "26f8d693e7506a15",
+      "ice_list_name": "Kay County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "d6d3b40df0d00017": {
+      "name": "Kenton County Detention Center",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "3000 Decker Crane Lane",
+      "city": "Covington",
+      "state": "KY",
+      "zip": "41017",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/kenton-county-detention-center",
+      "facility_id": "d6d3b40df0d00017",
+      "ice_list_name": "Kenton County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "ab149f45f8ab0044": {
+      "name": "Krome North Service Processing Center",
+      "ice_field_office": "Miami Field Office",
+      "address_line": "18201 SW 12th Street",
+      "city": "Miami",
+      "state": "FL",
+      "zip": "33194",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/krome-north-service-processing-center",
+      "facility_id": "ab149f45f8ab0044",
+      "ice_list_name": "Krome North Service Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "76618c84ba6fcca6": {
+      "name": "La Salle County Regional Detention Center",
+      "ice_field_office": "San Antonio Field Office",
+      "address_line": "832 East Texas HWY 44",
+      "city": "Encinal",
+      "state": "TX",
+      "zip": "78019",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/la-salle-county-regional-detention-center",
+      "facility_id": "76618c84ba6fcca6",
+      "ice_list_name": "La Salle County Regional Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "a7b09953cfd3c4ca": {
+      "name": "Lake County Jail",
+      "ice_field_office": "Miami Field Office",
+      "address_line": "551 W. Main Street",
+      "city": "Tavares",
+      "state": "FL",
+      "zip": "32778",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/lake-county-jail",
+      "facility_id": "a7b09953cfd3c4ca",
+      "ice_list_name": "Lake County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "604a3d47f6f7b0db": {
+      "name": "Lawrence County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "50 Tatanka Drive",
+      "city": "Deadwood",
+      "state": "SD",
+      "zip": "57732",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/lawrence-county-jail",
+      "facility_id": "604a3d47f6f7b0db",
+      "ice_list_name": "Lawrence County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "050a77ab4f220212": {
+      "name": "Liberty County Sheriff’s Office",
+      "ice_field_office": "Miami Field Office",
+      "address_line": "12422 NW Revell Road",
+      "city": "Bristol",
+      "state": "FL",
+      "zip": "32321",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/liberty-county-sheriffs-office",
+      "facility_id": "050a77ab4f220212",
+      "ice_list_name": "Liberty County Sheriff’s Office",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "ebdc2f3d7799e613": {
+      "name": "Limestone County Detention Center",
+      "ice_field_office": "Houston Field Office",
+      "address_line": "910 North Tyus Street",
+      "city": "Groesbeck",
+      "state": "TX",
+      "zip": "76642",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/limestone-county-detention-center",
+      "facility_id": "ebdc2f3d7799e613",
+      "ice_list_name": "Limestone County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=4",
+      "ice_list_updated": "03/23/2026"
+    },
+    "afb39a6d6e530d29": {
+      "name": "Lincoln County Detention Center",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "302 N Jeffers Street",
+      "city": "North Platte",
+      "state": "NE",
+      "zip": "69101",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/lincoln-county-detention-center",
+      "facility_id": "afb39a6d6e530d29",
+      "ice_list_name": "Lincoln County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "e4c39de4f6b1dda0": {
+      "name": "Linn County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "53 3rd Avenue Bridge",
+      "city": "Cedar Rapids",
+      "state": "IA",
+      "zip": "52401",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/linn-county-jail",
+      "facility_id": "e4c39de4f6b1dda0",
+      "ice_list_name": "Linn County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "2824b236c75f8cef": {
+      "name": "Louisiana ICE Processing Center",
+      "ice_field_office": "New Orleans Field Office",
+      "address_line": "17544 Tunica Trace",
+      "city": "Angola",
+      "state": "LA",
+      "zip": "70712",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/louisiana-ice-processing-center",
+      "facility_id": "2824b236c75f8cef",
+      "ice_list_name": "Louisiana ICE Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "4ee3b481a4e75447": {
+      "name": "Mahoning County Justice Center",
+      "ice_field_office": "Detroit Field Office",
+      "address_line": "110 Fifth Avenue",
+      "city": "Youngstown",
+      "state": "OH",
+      "zip": "44503",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/mahoning-county-justice-center",
+      "facility_id": "4ee3b481a4e75447",
+      "ice_list_name": "Mahoning County Justice Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "db22daa024e47959": {
+      "name": "McCook Detention Center",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "2309 US-83 N",
+      "city": "McCook",
+      "state": "NE",
+      "zip": "69001",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/mccook-detention-center",
+      "facility_id": "db22daa024e47959",
+      "ice_list_name": "McCook Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "7d6b0edc03c7e112": {
+      "name": "MDC Brooklyn",
+      "ice_field_office": "New York City Field Office",
+      "address_line": "80 29th Street",
+      "city": "Brooklyn",
+      "state": "NY",
+      "zip": "11232",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/mdc-brooklyn",
+      "facility_id": "7d6b0edc03c7e112",
+      "ice_list_name": "MDC Brooklyn",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "4fb59c368b1e8ef5": {
+      "name": "Mesa Verde ICE Processing Center",
+      "ice_field_office": "San Francisco Field Office",
+      "address_line": "425 Golden State Avenue",
+      "city": "Bakersfield",
+      "state": "CA",
+      "zip": "93301",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/mesa-verde-ice-processing-facility",
+      "facility_id": "4fb59c368b1e8ef5",
+      "ice_list_name": "Mesa Verde ICE Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "ab0ff2ca9b89d596": {
+      "name": "Miami Correctional Facility (MCF)",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "3038 West 850S",
+      "city": "Bunker Hill",
+      "state": "IN",
+      "zip": "46914",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/miami-correctional-facility-mcf",
+      "facility_id": "ab0ff2ca9b89d596",
+      "ice_list_name": "Miami Correctional Facility (MCF)",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "0018c73e00442fdf": {
+      "name": "Midwest Regional Reception Center",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "100 Highway Terrace",
+      "city": "Leavenworth",
+      "state": "KS",
+      "zip": "66048",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/midwest-regional-reception-center",
+      "facility_id": "0018c73e00442fdf",
+      "ice_list_name": "Midwest Regional Reception Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "bce7f094dd1b16fb": {
+      "name": "Monroe County Jail",
+      "ice_field_office": "Detroit Field Office",
+      "address_line": "7000 East Dunbar Road",
+      "city": "Monroe",
+      "state": "MI",
+      "zip": "48161",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/monroe-county-jail",
+      "facility_id": "bce7f094dd1b16fb",
+      "ice_list_name": "Monroe County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "ad77ff29529f0267": {
+      "name": "Montgomery Processing Center",
+      "ice_field_office": "Houston Field Office",
+      "address_line": "806 Hilbig Road",
+      "city": "Conroe",
+      "state": "TX",
+      "zip": "77301",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/montgomery-processing-center",
+      "facility_id": "ad77ff29529f0267",
+      "ice_list_name": "Montgomery Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "b387eb55f448bf4f": {
+      "name": "Moshannon Valley Processing Center",
+      "ice_field_office": "Philadelphia Field Office",
+      "address_line": "555 GEO Drive",
+      "city": "Philipsburg",
+      "state": "PA",
+      "zip": "16866",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/moshannon-valley-processing-center",
+      "facility_id": "b387eb55f448bf4f",
+      "ice_list_name": "Moshannon Valley Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "7989b9e65a5c1d67": {
+      "name": "Muscatine County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "400 Walnut Street",
+      "city": "Muscatine",
+      "state": "IA",
+      "zip": "52761",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/muscatine-county-jail",
+      "facility_id": "7989b9e65a5c1d67",
+      "ice_list_name": "Muscatine County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "a385d0a872d7232c": {
+      "name": "Natrona County Detention Center",
+      "ice_field_office": "Denver Field Office",
+      "address_line": "1100 Bruce Lane",
+      "city": "Casper",
+      "state": "WY",
+      "zip": "82601",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/natrona-county-detention-center",
+      "facility_id": "a385d0a872d7232c",
+      "ice_list_name": "Natrona County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "9a4151334cbd2c5c": {
+      "name": "Naval Station Guantanamo Bay (JTF Camp Six and Migrant Ops Center Main A)",
+      "ice_field_office": "Miami Field Office",
+      "address_line": "",
+      "city": "",
+      "state": "",
+      "zip": "",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/naval-station-guantanamo-bay",
+      "facility_id": "9a4151334cbd2c5c",
+      "ice_list_name": "Naval Station Guantanamo Bay (JTF Camp Six and Migrant Ops Center Main A)",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "2a016a4c0a382d9b": {
+      "name": "Nevada Southern Detention Center",
+      "ice_field_office": "Salt Lake City Field Office",
+      "address_line": "2190 E Mesquite Avenue",
+      "city": "Pahrump",
+      "state": "NV",
+      "zip": "89048",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/nevada-southern-detention-center",
+      "facility_id": "2a016a4c0a382d9b",
+      "ice_list_name": "Nevada Southern Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "5d597398ccdb7890": {
+      "name": "North Lake Processing Center",
+      "ice_field_office": "Detroit Field Office",
+      "address_line": "1805 W 32nd Street",
+      "city": "Baldwin",
+      "state": "MI",
+      "zip": "49304",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/north-lake-processing-center",
+      "facility_id": "5d597398ccdb7890",
+      "ice_list_name": "North Lake Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "84ff2c9a157fc5d8": {
+      "name": "Northeast Ohio Correctional Center",
+      "ice_field_office": "Detroit Field Office",
+      "address_line": "2240 Hubbard Road",
+      "city": "Youngstown",
+      "state": "OH",
+      "zip": "44505",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/northeast-ohio-correctional-center",
+      "facility_id": "84ff2c9a157fc5d8",
+      "ice_list_name": "Northeast Ohio Correctional Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "422feaebef58e43c": {
+      "name": "Northwest ICE Processing Center (NWIPC)",
+      "ice_field_office": "Seattle Field Office",
+      "address_line": "1623 E J Street, Suite 2",
+      "city": "Tacoma",
+      "state": "WA",
+      "zip": "98421-1615",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/northwest-ice-processing-center-nwipc",
+      "facility_id": "422feaebef58e43c",
+      "ice_list_name": "Northwest ICE Processing Center (NWIPC)",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "a058e1c727568b27": {
+      "name": "Northwest Regional Corrections Center (NWRCC)",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "816 Marin Avenue",
+      "city": "Crookston",
+      "state": "MN",
+      "zip": "56716",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/northwest-regional-corrections-center-nwrcc",
+      "facility_id": "a058e1c727568b27",
+      "ice_list_name": "Northwest Regional Corrections Center (NWRCC)",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=5",
+      "ice_list_updated": "03/23/2026"
+    },
+    "2a079f6473941f6e": {
+      "name": "Northwest State Correctional Facility",
+      "ice_field_office": "Boston Field Office",
+      "address_line": "3649 Lower Newton Road",
+      "city": "Swanton",
+      "state": "VT",
+      "zip": "05488",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/northwest-state-correctional-facility",
+      "facility_id": "2a079f6473941f6e",
+      "ice_list_name": "Northwest State Correctional Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "a04d1fcffb3517bd": {
+      "name": "Oldham County Detention Center",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "3405 West Highway 146",
+      "city": "LaGrange",
+      "state": "KY",
+      "zip": "40031",
+      "phone": "(502) 222-3500",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/oldham-county-detention-center",
+      "facility_id": "a04d1fcffb3517bd",
+      "ice_list_name": "Oldham County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "119df921482a3ce9": {
+      "name": "Orange County Jail",
+      "ice_field_office": "New York City Field Office",
+      "address_line": "110 Wells Farm Road",
+      "city": "Goshen",
+      "state": "NY",
+      "zip": "10924",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/orange-county-jail",
+      "facility_id": "119df921482a3ce9",
+      "ice_list_name": "Orange County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "06ec7b94574668c9": {
+      "name": "Otay Mesa Detention Center",
+      "ice_field_office": "San Diego Field Office",
+      "address_line": "7488 Calzada de la Fuente",
+      "city": "San Diego",
+      "state": "CA",
+      "zip": "92154",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/otay-mesa-detention-center",
+      "facility_id": "06ec7b94574668c9",
+      "ice_list_name": "Otay Mesa Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "fb7efb9db1cb8011": {
+      "name": "Otero County Processing Center",
+      "ice_field_office": "El Paso Field Office",
+      "address_line": "26 McGregor Range Road",
+      "city": "Chaparral",
+      "state": "NM",
+      "zip": "88081",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/otero-county-processing-center",
+      "facility_id": "fb7efb9db1cb8011",
+      "ice_list_name": "Otero County Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "7fdd2799622d7551": {
+      "name": "Ozark County Jail",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "1818 County Road 806",
+      "city": "Gainesville",
+      "state": "MO",
+      "zip": "65655",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/ozark-county-jail",
+      "facility_id": "7fdd2799622d7551",
+      "ice_list_name": "Ozark County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "5d0a4706ae12129b": {
+      "name": "Pennington County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "307 Saint Joseph St",
+      "city": "Rapid City",
+      "state": "SD",
+      "zip": "57701",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/pennington-county-jail",
+      "facility_id": "5d0a4706ae12129b",
+      "ice_list_name": "Pennington County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "48961fa977473859": {
+      "name": "Phelps County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "715 5th Avenue",
+      "city": "Holdrege",
+      "state": "NE",
+      "zip": "68949",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/phelps-county-jail",
+      "facility_id": "48961fa977473859",
+      "ice_list_name": "Phelps County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "325fc51f28e32b2c": {
+      "name": "Phelps County Jail",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "500 W. 2nd Street",
+      "city": "Rolla",
+      "state": "MO",
+      "zip": "65401",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/phelps-county-jail-0",
+      "facility_id": "325fc51f28e32b2c",
+      "ice_list_name": "Phelps County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "0edc5a18590f1589": {
+      "name": "Pike County Correctional Facility",
+      "ice_field_office": "Philadelphia Field Office",
+      "address_line": "175 Pike County Blvd.",
+      "city": "Lords Valley",
+      "state": "PA",
+      "zip": "18428",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/pike-county-correctional-facility",
+      "facility_id": "0edc5a18590f1589",
+      "ice_list_name": "Pike County Correctional Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "9ece89b119d73a5e": {
+      "name": "Pine Prairie ICE Processing Center",
+      "ice_field_office": "New Orleans Field Office",
+      "address_line": "1133 Hampton Dupre Road",
+      "city": "Pine Prairie",
+      "state": "LA",
+      "zip": "70576",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/pine-prairie-ice-processing-center",
+      "facility_id": "9ece89b119d73a5e",
+      "ice_list_name": "Pine Prairie ICE Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "5faf9258534f11f3": {
+      "name": "Plymouth County Correctional Facility",
+      "ice_field_office": "Boston Field Office",
+      "address_line": "26 Long Pond Road",
+      "city": "Plymouth",
+      "state": "MA",
+      "zip": "02360",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/plymouth-county-correctional-facility",
+      "facility_id": "5faf9258534f11f3",
+      "ice_list_name": "Plymouth County Correctional Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "0023617930622358": {
+      "name": "Polk County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "1985 NE 51st Place",
+      "city": "Des Moines",
+      "state": "IA",
+      "zip": "50313",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/polk-county-jail",
+      "facility_id": "0023617930622358",
+      "ice_list_name": "Polk County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "bf5b523b7bd516f2": {
+      "name": "Port Isabel Service Processing Center",
+      "ice_field_office": "Harlingen Field Office",
+      "address_line": "27991 Buena Vista Blvd.",
+      "city": "Los Fresnos",
+      "state": "TX",
+      "zip": "78566",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/port-isabel-service-processing-center",
+      "facility_id": "bf5b523b7bd516f2",
+      "ice_list_name": "Port Isabel Service Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "1b8938b6f7ae7c88": {
+      "name": "Pottawattamie County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "1400 Big Lake Road",
+      "city": "Council Bluffs",
+      "state": "IA",
+      "zip": "51501",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/pottawattamie-county-jail",
+      "facility_id": "1b8938b6f7ae7c88",
+      "ice_list_name": "Pottawattamie County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "2218793744fc1117": {
+      "name": "Prairieland Detention Facility",
+      "ice_field_office": "Dallas Field Office",
+      "address_line": "1209 Sunflower Lane",
+      "city": "Alvarado",
+      "state": "TX",
+      "zip": "76009",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/prairieland-detention-facility",
+      "facility_id": "2218793744fc1117",
+      "ice_list_name": "Prairieland Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "e3108d083f8fa1a3": {
+      "name": "Richwood Correctional Center",
+      "ice_field_office": "New Orleans Field Office",
+      "address_line": "180 Pine Bayou Circle",
+      "city": "Monroe",
+      "state": "LA",
+      "zip": "71202",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/richwood-correctional-center",
+      "facility_id": "e3108d083f8fa1a3",
+      "ice_list_name": "Richwood Correctional Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "2c13c9248b75df18": {
+      "name": "Rio Grande Processing Center",
+      "ice_field_office": "Harlingen Field Office",
+      "address_line": "1001 San Rio Boulevard",
+      "city": "Laredo",
+      "state": "TX",
+      "zip": "78046",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/rio-grande-detention-center",
+      "facility_id": "2c13c9248b75df18",
+      "ice_list_name": "Rio Grande Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "d2325f5c27e73622": {
+      "name": "River Correctional Center",
+      "ice_field_office": "New Orleans Field Office",
+      "address_line": "26362 Highway 15",
+      "city": "Ferriday",
+      "state": "LA",
+      "zip": "71334",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/river-correctional-center",
+      "facility_id": "d2325f5c27e73622",
+      "ice_list_name": "River Correctional Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "2d20d09b39ed38ea": {
+      "name": "Rolling Plains Detention Center",
+      "ice_field_office": "Dallas Field Office",
+      "address_line": "118 County Road 206",
+      "city": "Haskell",
+      "state": "TX",
+      "zip": "79521",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/rolling-plains-detention-center",
+      "facility_id": "2d20d09b39ed38ea",
+      "ice_list_name": "Rolling Plains Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=6",
+      "ice_list_updated": "03/23/2026"
+    },
+    "4711e0f6ab44adf1": {
+      "name": "San Luis Regional Detention Center",
+      "ice_field_office": "San Diego Field Office",
+      "address_line": "406 North Avenue D",
+      "city": "San Luis",
+      "state": "AZ",
+      "zip": "85349",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/san-luis-regional-detention-center",
+      "facility_id": "4711e0f6ab44adf1",
+      "ice_list_name": "San Luis Regional Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "515c518b679b3a75": {
+      "name": "Sarpy County Department of Corrections",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "1206 Golden Gate Drive",
+      "city": "Papillion",
+      "state": "NE",
+      "zip": "68046",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/sarpy-county-department-corrections",
+      "facility_id": "515c518b679b3a75",
+      "ice_list_name": "Sarpy County Department of Corrections",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "db6af3aa424c0665": {
+      "name": "Seneca County Jail",
+      "ice_field_office": "Detroit Field Office",
+      "address_line": "3040 South State Route 100",
+      "city": "Tiffin",
+      "state": "OH",
+      "zip": "44883",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/seneca-county-jail",
+      "facility_id": "db6af3aa424c0665",
+      "ice_list_name": "Seneca County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "99cc72c0b26e0489": {
+      "name": "Sherburne County Jail Services",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "13880 Business Center Drive NW",
+      "city": "Elk River",
+      "state": "MN",
+      "zip": "55330",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/sherburne-county-jail-services",
+      "facility_id": "99cc72c0b26e0489",
+      "ice_list_name": "Sherburne County Jail Services",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "5470ca1da4ab5ae4": {
+      "name": "Sioux County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "4363 Ironwood Avenue",
+      "city": "Orange City",
+      "state": "IA",
+      "zip": "51041",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/sioux-county-jail",
+      "facility_id": "5470ca1da4ab5ae4",
+      "ice_list_name": "Sioux County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "0dd04e6c47dbae28": {
+      "name": "South Louisiana ICE Processing Center",
+      "ice_field_office": "New Orleans Field Office",
+      "address_line": "3843 Stagg Ave",
+      "city": "Basile",
+      "state": "LA",
+      "zip": "70515",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/south-louisiana-ice-processing-center",
+      "facility_id": "0dd04e6c47dbae28",
+      "ice_list_name": "South Louisiana ICE Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "6b10cb095fcecc8f": {
+      "name": "South Texas ICE Processing Center",
+      "ice_field_office": "San Antonio Field Office",
+      "address_line": "566 Veterans Drive",
+      "city": "Pearsall",
+      "state": "TX",
+      "zip": "78061",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/south-texas-ice-processing-center",
+      "facility_id": "6b10cb095fcecc8f",
+      "ice_list_name": "South Texas ICE Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "f6e3bb26596b65e8": {
+      "name": "St. Clair County Jail",
+      "ice_field_office": "Detroit Field Office",
+      "address_line": "1170 Michigan Road",
+      "city": "Port Huron",
+      "state": "MI",
+      "zip": "48060",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/st-clair-county-jail",
+      "facility_id": "f6e3bb26596b65e8",
+      "ice_list_name": "St. Clair County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "182b305a10755568": {
+      "name": "Ste. Genevieve County Detention Center",
+      "ice_field_office": "Chicago Field Office",
+      "address_line": "5 Basler Drive",
+      "city": "Ste. Genevieve",
+      "state": "MO",
+      "zip": "63670",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/ste-genevieve-county-detention-center",
+      "facility_id": "182b305a10755568",
+      "ice_list_name": "Ste. Genevieve County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "1bffc3d58074407b": {
+      "name": "Stewart Detention Center",
+      "ice_field_office": "Atlanta Field Office",
+      "address_line": "146 CCA Road",
+      "city": "Lumpkin",
+      "state": "GA",
+      "zip": "31815",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/stewart-detention-center",
+      "facility_id": "1bffc3d58074407b",
+      "ice_list_name": "Stewart Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "4fb594f13183228e": {
+      "name": "Strafford County Corrections",
+      "ice_field_office": "Boston Field Office",
+      "address_line": "266 County Farm Road",
+      "city": "Dover",
+      "state": "NH",
+      "zip": "03820",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/strafford-county-corrections",
+      "facility_id": "4fb594f13183228e",
+      "ice_list_name": "Strafford County Corrections",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "56da20f27dd4f250": {
+      "name": "Sweetwater County Detention Center",
+      "ice_field_office": "Denver Field Office",
+      "address_line": "50140 US Highway 191 South",
+      "city": "Rock Springs",
+      "state": "WY",
+      "zip": "82901",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/sweetwater-county-detention-center",
+      "facility_id": "56da20f27dd4f250",
+      "ice_list_name": "Sweetwater County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "8a14110033f6e257": {
+      "name": "T. Don Hutto Detention Center",
+      "ice_field_office": "San Antonio Field Office",
+      "address_line": "1001 Welch Street",
+      "city": "Taylor",
+      "state": "TX",
+      "zip": "76574",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/t-don-hutto-detention-center",
+      "facility_id": "8a14110033f6e257",
+      "ice_list_name": "T. Don Hutto Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "6f0eeab80a1babaa": {
+      "name": "Torrance County Detention Facility",
+      "ice_field_office": "El Paso Field Office",
+      "address_line": "209 County Road A049",
+      "city": "Estancia",
+      "state": "NM",
+      "zip": "87016",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/torrance-county-detention-facility",
+      "facility_id": "6f0eeab80a1babaa",
+      "ice_list_name": "Torrance County Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "afd98336de932a1a": {
+      "name": "Two Bridges Regional Jail",
+      "ice_field_office": "Boston Field Office",
+      "address_line": "522 Bath Road",
+      "city": "Wiscasset",
+      "state": "ME",
+      "zip": "04578",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/two-bridges-regional-jail",
+      "facility_id": "afd98336de932a1a",
+      "ice_list_name": "Two Bridges Regional Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "3641126e40b5e382": {
+      "name": "Uinta County Detention Center",
+      "ice_field_office": "Salt Lake City Field Office",
+      "address_line": "77 County Road #109",
+      "city": "Evanston",
+      "state": "WY",
+      "zip": "82930",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/uinta-county-detention-center",
+      "facility_id": "3641126e40b5e382",
+      "ice_list_name": "Uinta County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "84252fd66976cfd3": {
+      "name": "Ward County Detention Center",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "204 Front Street SE",
+      "city": "Minot",
+      "state": "ND",
+      "zip": "58701",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/ward-county-detention-center",
+      "facility_id": "84252fd66976cfd3",
+      "ice_list_name": "Ward County Detention Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "675746506b8393aa": {
+      "name": "Washoe County Jail",
+      "ice_field_office": "Salt Lake City Field Office",
+      "address_line": "911 E Parr Blvd",
+      "city": "Reno",
+      "state": "NV",
+      "zip": "89512",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/washoe-county-jail",
+      "facility_id": "675746506b8393aa",
+      "ice_list_name": "Washoe County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "45a243b227fb2475": {
+      "name": "West Tennessee Detention Facility",
+      "ice_field_office": "New Orleans Field Office",
+      "address_line": "6299 Finde Naifeh Drive",
+      "city": "Mason",
+      "state": "TN",
+      "zip": "38049",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/west-tennessee-detention-facility",
+      "facility_id": "45a243b227fb2475",
+      "ice_list_name": "West Tennessee Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "277dfcd19982c371": {
+      "name": "Winn Correctional Center",
+      "ice_field_office": "New Orleans Field Office",
+      "address_line": "560 Gum Springs Road",
+      "city": "Winnfield",
+      "state": "LA",
+      "zip": "71483",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/winn-correctional-center",
+      "facility_id": "277dfcd19982c371",
+      "ice_list_name": "Winn Correctional Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=7",
+      "ice_list_updated": "03/23/2026"
+    },
+    "eba4f1170c71d879": {
+      "name": "Winton ICE Processing Center",
+      "ice_field_office": "Washington Field Office",
+      "address_line": "145 Parkers Fishery Road",
+      "city": "Winton",
+      "state": "NC",
+      "zip": "27986",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/winton-ice-processing-center",
+      "facility_id": "eba4f1170c71d879",
+      "ice_list_name": "Winton ICE Processing Center",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=8",
+      "ice_list_updated": "03/23/2026"
+    },
+    "8177f5d37c7e5339": {
+      "name": "Woodbury County Jail",
+      "ice_field_office": "St. Paul Field Office",
+      "address_line": "3701 28th Street",
+      "city": "Sioux City",
+      "state": "IA",
+      "zip": "51101",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/woodbury-county-jail",
+      "facility_id": "8177f5d37c7e5339",
+      "ice_list_name": "Woodbury County Jail",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=8",
+      "ice_list_updated": "03/23/2026"
+    },
+    "62ff3a4ce737b468": {
+      "name": "Wyatt Detention Facility",
+      "ice_field_office": "Boston Field Office",
+      "address_line": "950 High Street",
+      "city": "Central Falls",
+      "state": "RI",
+      "zip": "02863",
+      "phone": "",
+      "ice_facility_page_url": "https://www.ice.gov/detain/detention-facilities/wyatt-detention-facility",
+      "facility_id": "62ff3a4ce737b468",
+      "ice_list_name": "Wyatt Detention Facility",
+      "source_type": [
+        "ICE list"
+      ],
+      "address_source": "ICE detention facilities page",
+      "source_retrieved": "2026-12-12",
+      "source_url": "https://www.ice.gov/detention-facilities?page=8",
+      "ice_list_updated": "03/23/2026"
+    }
+  }
+}

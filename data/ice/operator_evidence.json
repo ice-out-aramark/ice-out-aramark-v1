@@ -1,0 +1,1893 @@
+[
+ {
+  "url": "https://www.bop.gov/locations/list.jsp",
+  "retrieved": "2026-12-12",
+  "name": "Federal Bureau of Prisons",
+  "type": "Federal (BOP)",
+  "facilities": [
+   "FCI Atlanta",
+   "FCI Leavenworth",
+   "FCI Lewisburg",
+   "FDC Miami",
+   "FDC Philadelphia",
+   "Federal Correctional Institution - Berlin, NH",
+   "Federal Detention Center, Honolulu (FDC Honolulu)",
+   "MDC Brooklyn"
+  ]
+ },
+ {
+  "url": "https://www.corecivic.com/facilities",
+  "retrieved": "2026-12-12",
+  "name": "CoreCivic",
+  "type": "Private contractor",
+  "facilities": [
+   "Adams County Correctional Center",
+   "Appleton Detention Facility",
+   "Cibola County Correctional Center",
+   "Diamondback Correctional Facility",
+   "Dilley Immigration Processing Center",
+   "Eden Detention Center",
+   "Eloy Detention Center",
+   "Farmville Detention Center",
+   "Midwest Regional Reception Center",
+   "Nevada Southern Detention Center",
+   "Northeast Ohio Correctional Center",
+   "Otay Mesa Detention Center",
+   "Stewart Detention Center",
+   "T. Don Hutto Detention Center",
+   "Torrance County Detention Facility",
+   "West Tennessee Detention Facility"
+  ]
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/adelantoWest_CL_11-18-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Adelanto ICE Processing Center"
+  ],
+  "facility_ids": [
+   "7a221f6235444c8d"
+  ],
+  "quote": "The facility is owned and operated by The Geo Group, Inc.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-11-18"
+ },
+ {
+  "url": "https://www.oag.ca.gov/system/files/media/immigration-detention-2026.pdf",
+  "retrieved": "2026-12-12",
+  "name": "CoreCivic",
+  "type": "Private contractor",
+  "facilities": [
+   "California City Detention Facility"
+  ],
+  "facility_ids": [
+   "c8986aa57897db9e"
+  ],
+  "quote": "California City Detention Facility (Cal City) operated by CoreCivic in California City.",
+  "publisher": "California Department of Justice",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/brooksCoDetCtrTX_CL_02-21-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Brooks County Detention Center"
+  ],
+  "facility_ids": [
+   "6839e4e001314fa6"
+  ],
+  "quote": "The facility is owned and operated by The Geo Group, Inc. (GEO) with headquarters in Boca Raton, Florida.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-02-21"
+ },
+ {
+  "url": "https://broomecountyny.gov/sheriff/corrections/",
+  "retrieved": "2026-12-12",
+  "name": "Broome County Sheriff’s Corrections Division",
+  "type": "Local government",
+  "facilities": [
+   "Broome County Correctional Facility"
+  ],
+  "facility_ids": [
+   "62e9da6c4796de80"
+  ],
+  "quote": "The Broome County Sheriff’s Corrections Division is currently operating a 536-bed direct supervision correctional facility in the Town of Dickinson.",
+  "publisher": "Broome County",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/calhounCoCorrCenterMI_CL_03-05-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Office of the Sheriff of Calhoun County",
+  "type": "Local government",
+  "facilities": [
+   "Calhoun County Correctional Center"
+  ],
+  "facility_ids": [
+   "2e959d1d8f7ac5c1"
+  ],
+  "quote": "facility operated by the Office of the Sheriff of Calhoun County.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-03-05"
+ },
+ {
+  "url": "https://www.in.gov/counties/cass/files/Council-Ord-2026-01.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Cass County Sheriff",
+  "type": "Local government",
+  "facilities": [
+   "Cass County Detention Center"
+  ],
+  "facility_ids": [
+   "ee4a7a26bc7dc3e0"
+  ],
+  "quote": "Cass County, by and through its County Sheriff, operates and maintains a County Detention Center/ Jail for housing inmates charged and or convicted of crimes;",
+  "publisher": "Cass County, Indiana",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.allenparishso.org/page.php?id=3",
+  "retrieved": "2026-12-12",
+  "name": "Allen Parish Sheriff's Office",
+  "type": "Local government",
+  "facilities": [
+   "Allen Parish Public Safety Complex"
+  ],
+  "facility_ids": [
+   "44aad995a73711c3"
+  ],
+  "quote": "Our corrections facility is managed by the Allen Parish Sheriff's Department personnel, and all operations are supervised by Warden Mike Manuel.",
+  "publisher": "Allen Parish Sheriff's Office",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/booneCoJailKY_CL_03-05-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Boone County Jailer",
+  "type": "Local government",
+  "facilities": [
+   "Boone County Jail"
+  ],
+  "facility_ids": [
+   "2ffcdc7da8f7871e"
+  ],
+  "quote": "The Boone County Jail is owned by Boone County and operated under the jurisdiction of a jailer, an elected public entity. The jailer is responsible for daily operations",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-03-05"
+ },
+ {
+  "url": "https://carolinedf.org/peumansend-creek-regional-jail-authority/",
+  "retrieved": "2026-12-12",
+  "name": "Peumansend Creek Regional Jail Authority",
+  "type": "Local government",
+  "facilities": [
+   "Caroline Detention Facility"
+  ],
+  "facility_ids": [
+   "2861ae52cd30f119"
+  ],
+  "quote": "Peumansend Creek Regional Jail Authority ## Operator of the Caroline Detention Facility",
+  "publisher": "Caroline Detention Facility",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.docr.nd.gov/sites/default/files/documents/jails/Burleigh%20Morton%20County%20Inspection.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Burleigh County Sheriff Kelly Leben",
+  "type": "Local government",
+  "facilities": [
+   "Burleigh County Detention Center"
+  ],
+  "facility_ids": [
+   "6f77256486604395"
+  ],
+  "quote": "BMDC is operated under the Burleigh County Sheriff Kelly Leben, Assistant Jail Administrator Trent Wangen, and the Burleigh and Morton County Commission governing authority.",
+  "publisher": "North Dakota Department of Corrections and Rehabilitation",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/news/releases/ice-dallas-office-opening-its-newest-detention-facility-west-texas",
+  "retrieved": "2026-12-12",
+  "name": "Management and Training Corporation (MTC)",
+  "type": "Private contractor",
+  "facilities": [
+   "Bluebonnet Detention Facility"
+  ],
+  "facility_ids": [
+   "09131c96596b78dd"
+  ],
+  "quote": "The facility is managed by Management and Training Corporation (MTC), which will be overseen by ICE officers.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/irwinCoGA_CL_06-13-2019.pdf",
+  "retrieved": "2026-12-12",
+  "name": "LaSalle Corrections Southeast",
+  "type": "Private contractor",
+  "facilities": [
+   "Irwin County Detention Center"
+  ],
+  "facility_ids": [
+   "655654ca68f2ab02"
+  ],
+  "quote": "The Irwin County Detention Center is a facility owned and operated by LaSalle Corrections Southeast and governed by the Irwin County Commissioners.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2019-06-13"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/jacksonParishCC_CL_11-20-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "LaSalle Corrections",
+  "type": "Private contractor",
+  "facilities": [
+   "Jackson Parish Correctional Center"
+  ],
+  "facility_ids": [
+   "366e9694e2551159"
+  ],
+  "quote": "The Jackson Parish Correctional Center located in Jonesboro, Louisiana is owned and operated by LaSalle Corrections via a contract with the Jackson Parish Sheriff’s Office.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-11-20"
+ },
+ {
+  "url": "https://www.freeborncountymn.gov/296/Adult-Detention-Center",
+  "retrieved": "2026-12-12",
+  "name": "Freeborn County Sheriff's Office",
+  "type": "Local government",
+  "facilities": [
+   "Freeborn County Jail Services"
+  ],
+  "facility_ids": [
+   "5808cb599b9e4d20"
+  ],
+  "quote": "A Jail Administrator and an Assistant Jail Administrator supervise a staff of 5 Jail Sergeants, 30 Line Staff, 2 Programmers and one ICE Contract Administrator.",
+  "publisher": "Freeborn County, Minnesota",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/KayCoJusticeFac_NewkirkOK_Aug4-6_2026.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Kay County Justice Authority",
+  "type": "Local government",
+  "facilities": [
+   "Kay County Detention Center"
+  ],
+  "facility_ids": [
+   "26f8d693e7506a15"
+  ],
+  "quote": "The facility opened in 2010 and is owned and operated by the Kay County Justice Authority.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": ""
+ },
+ {
+  "url": "https://oag.my.site.com/cdr/VIPForm__VIP_FormWizardPDF?id=a2Ct0000000fYCzEAM&templateId=a2x5A000001M2UWQA0",
+  "retrieved": "2026-12-12",
+  "name": "LaSalle Corrections",
+  "type": "Private contractor",
+  "facilities": [
+   "Limestone County Detention Center"
+  ],
+  "facility_ids": [
+   "ebdc2f3d7799e613"
+  ],
+  "quote": "The Limestone County Detention Center is a county owned facility that is operated by Lasalle Corrections.",
+  "publisher": "Texas Office of the Attorney General",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/hallCoDOCNE_CL_07-11-2019.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Hall County Board of Supervisors",
+  "type": "Local government",
+  "facilities": [
+   "Hall County Department of Corrections"
+  ],
+  "facility_ids": [
+   "aa2c8c9ae5853411"
+  ],
+  "quote": "The Hall County Department of Corrections, located in Grand Island, Nebraska, is owned and operated by the Hall County Board of Supervisors.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2019-07-11"
+ },
+ {
+  "url": "https://www.oag.ca.gov/system/files/media/immigration-detention-2026.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Mesa Verde ICE Processing Center"
+  ],
+  "facility_ids": [
+   "4fb59c368b1e8ef5"
+  ],
+  "quote": "Mesa Verde ICE Processing Facility (Mesa Verde) operated by GEO Group in Bakersfield;",
+  "publisher": "California Department of Justice",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.dhs.gov/sites/default/files/2024-12/24_1120_oido_inspection-report-northwest-ice-processing-center.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Northwest ICE Processing Center (NWIPC)"
+  ],
+  "facility_ids": [
+   "422feaebef58e43c"
+  ],
+  "quote": "NWIPC is a contract detention facility located in Tacoma, Washington. The facility opened in 2004 and is owned and operated by The Geo Group, Inc. (GEO).",
+  "publisher": "U.S. Department of Homeland Security",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.dhs.gov/sites/default/files/2024-01/23_0920_OIDO_Final-Inspection-Report-Pine-Prairie-ICE-Processing-Center_0.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Pine Prairie ICE Processing Center"
+  ],
+  "facility_ids": [
+   "9ece89b119d73a5e"
+  ],
+  "quote": "PPIPC, located in Pine Prairie, Louisiana, is owned and operated by The GEO Group, Inc. (GEO) pursuant to an Intergovernmental Service Agreement with ICE.",
+  "publisher": "Department of Homeland Security",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.dhs.gov/sites/default/files/2024-12/24_1120_oido_inspection-report-richwood-correctional-center.pdf",
+  "retrieved": "2026-12-12",
+  "name": "LaSalle Corrections",
+  "type": "Private contractor",
+  "facilities": [
+   "Richwood Correctional Center"
+  ],
+  "facility_ids": [
+   "e3108d083f8fa1a3"
+  ],
+  "quote": "The RCC, located in Monroe, Louisiana, is owned and operated by LaSalle Corrections pursuant to an Intergovernmental Service Agreement (IGSA).",
+  "publisher": "U.S. Department of Homeland Security",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/RiverCorrCntr_FerridayLA_Jul21%20-%2023_2026.pdf",
+  "retrieved": "2026-12-12",
+  "name": "LaSalle Corrections",
+  "type": "Private contractor",
+  "facilities": [
+   "River Correctional Center"
+  ],
+  "facility_ids": [
+   "d2325f5c27e73622"
+  ],
+  "quote": "The facility opened in 2001 and is owned and operated by LaSalle Corrections.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.pcsdma.org/abouthistory.html",
+  "retrieved": "2026-12-12",
+  "name": "Plymouth County Sheriff's Office",
+  "type": "Local government",
+  "facilities": [
+   "Plymouth County Correctional Facility"
+  ],
+  "facility_ids": [
+   "5faf9258534f11f3"
+  ],
+  "quote": "The primary responsibilities of the sheriff are to operate the Plymouth County Correctional Facility;",
+  "publisher": "Plymouth County Sheriff's Office",
+  "as_of": ""
+ },
+ {
+  "url": "https://butlersheriff.org/history",
+  "retrieved": "2026-12-12",
+  "name": "Butler County Sheriff’s Office",
+  "type": "Local government",
+  "facilities": [
+   "Butler County Sheriff’s Office"
+  ],
+  "facility_ids": [
+   "ce17e5d34c63721a"
+  ],
+  "quote": "The Butler County Operational Headquarters and Corrections Center completely opened in August of the year 2002 and now houses all Departmental Headquarters and the Butler County Jail.",
+  "publisher": "Butler County Sheriff’s Office",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/senecaCountyJailTiffinOhJun16-18-2015.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Seneca County Sheriff’s Office",
+  "type": "Local government",
+  "facilities": [
+   "Seneca County Jail"
+  ],
+  "facility_ids": [
+   "db6af3aa424c0665"
+  ],
+  "quote": "SCJ opened in 1994 and is owned and operated by the Seneca County Sheriff’s Office.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/southLAPC_LA_CL_12-11-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "South Louisiana ICE Processing Center"
+  ],
+  "facility_ids": [
+   "0dd04e6c47dbae28"
+  ],
+  "quote": "The South Louisiana ICE Processing Center (SLIPC) is owned and operated by The Geo Group, Inc. (GEO) who has an intergovernmental services agreement (IGSA) with Evangeline Parish.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-12-11"
+ },
+ {
+  "url": "https://www.kentoncountysheriff.org/144/Find",
+  "retrieved": "2026-12-12",
+  "name": "Kenton County Jailer",
+  "type": "Local government",
+  "facilities": [
+   "Kenton County Detention Center"
+  ],
+  "facility_ids": [
+   "d6d3b40df0d00017"
+  ],
+  "quote": "The Kenton County Detention Center is operated by the Kenton County Jailer.",
+  "publisher": "Kenton County Sheriff's Office",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/SaintClairCoPortHuronMIJuly2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "St. Clair County, Michigan",
+  "type": "Local government",
+  "facilities": [
+   "St. Clair County Jail"
+  ],
+  "facility_ids": [
+   "f6e3bb26596b65e8"
+  ],
+  "quote": "The facility opened in 1991 and is owned and operated by the county of Saint Clair.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": ""
+ },
+ {
+  "url": "https://house.louisiana.gov/housefiscal/DOCS_APP_BDGT_MEETINGS/DOCS_AppBudgetMeetings2026/FY%2026%20Department%20of%20Corrections.pdf",
+  "retrieved": "2026-12-12",
+  "name": "LaSalle Corrections",
+  "type": "Private contractor",
+  "facilities": [
+   "Winn Correctional Center"
+  ],
+  "facility_ids": [
+   "277dfcd19982c371"
+  ],
+  "quote": "Winn Correctional Center is a privately managed state correctional facility operated by LaSalle Corrections, primarily housing federal ICE detainees",
+  "publisher": "Louisiana House Fiscal Division",
+  "as_of": ""
+ },
+ {
+  "url": "https://governor.nebraska.gov/nebraska-publishes-contract-ice-use-work-ethic-camp-ice-detention-facility",
+  "retrieved": "2026-12-12",
+  "name": "Nebraska Department of Correctional Services (NDCS)",
+  "type": "State",
+  "facilities": [
+   "McCook Detention Center"
+  ],
+  "facility_ids": [
+   "db22daa024e47959"
+  ],
+  "quote": "the center, known as the Cornhusker Clink, managed by the Nebraska Department of Correctional Services (NDCS)",
+  "publisher": "Office of Governor Jim Pillen",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/southTexasIPC_CL_02-27-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "South Texas ICE Processing Center"
+  ],
+  "facility_ids": [
+   "6b10cb095fcecc8f"
+  ],
+  "quote": "The South Texas ICE Processing Center is owned and operated by The GEO Group, Inc. (GEO).",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-02-27"
+ },
+ {
+  "url": "https://www.docr.nd.gov/sites/www/files/documents/jails/Ward%20County%20Inspection.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Ward County (Sheriff and County Commission)",
+  "type": "Local government",
+  "facilities": [
+   "Ward County Detention Center"
+  ],
+  "facility_ids": [
+   "84252fd66976cfd3"
+  ],
+  "quote": "WCDC is operated under the authority of the Ward County Sheriff Robert Roed, Jail Commander Paul Olthoff, and the Ward County Commission.",
+  "publisher": "North Dakota Department of Corrections and Rehabilitation",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.sweetwatercountywy.gov/departments/sheriff/index.php",
+  "retrieved": "2026-12-12",
+  "name": "Sweetwater County Sheriff's Office",
+  "type": "Local government",
+  "facilities": [
+   "Sweetwater County Detention Center"
+  ],
+  "facility_ids": [
+   "56da20f27dd4f250"
+  ],
+  "quote": "The detention section is primarily tasked with managing the day-to-day operations of Sweetwater County Detention Center",
+  "publisher": "Sweetwater County, Wyoming",
+  "as_of": ""
+ },
+ {
+  "url": "https://washoesheriff.com/what-we-do.php",
+  "retrieved": "2026-12-12",
+  "name": "Washoe County Sheriff's Office",
+  "type": "Local government",
+  "facilities": [
+   "Washoe County Jail"
+  ],
+  "facility_ids": [
+   "675746506b8393aa"
+  ],
+  "quote": "The Washoe County Sheriff's Office operates the only adult detention facility for pretrial detainees within Washoe County.",
+  "publisher": "Washoe County Sheriff's Office",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/cassCoNE_CL_09-19-2019.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Cass County Sheriff’s Office",
+  "type": "Local government",
+  "facilities": [
+   "Cass County Jail"
+  ],
+  "facility_ids": [
+   "9f45262afa40fc31"
+  ],
+  "quote": "The facility is owned by Cass County and operated by the Cass County Sheriff’s Office.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2019-09-19"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/2012browardtransitioncenter-pompanobeach-fl-feb28-mar1-2012.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Broward Transitional Center"
+  ],
+  "facility_ids": [
+   "a6bda6cbc40cb4d9"
+  ],
+  "quote": "The facility is owned and operated by the Global Expertise in Outsourcing (GEO) Group, Inc.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2012"
+ },
+ {
+  "url": "https://sam.gov/opp/0d64648bfb7343d79aeb3bacac55aa83/view",
+  "retrieved": "2026-12-12",
+  "name": "Akima Global Services, LLC",
+  "type": "Private contractor",
+  "facilities": [
+   "Buffalo (Batavia) Service Processing Center"
+  ],
+  "facility_ids": [
+   "540d7513ecf9d4ac"
+  ],
+  "quote": "This is a follow-on requirement to contract number HSCEDM-15-D-00002 with Akima Global Services, LLC (AGS). Under this contract, AGS manages and operates the BFDF.",
+  "publisher": "SAM.gov",
+  "as_of": "2024-10-22"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/2013-baker_county_detention_center_compliance_inspection_report_8-6-13_to_8-8-13.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Baker County Sheriff’s Office",
+  "type": "Local government",
+  "facilities": [
+   "Baker County Detention Center"
+  ],
+  "facility_ids": [
+   "81572f591d200e28"
+  ],
+  "quote": "BCDC, which opened in September 2009, is owned by Baker County Correctional Development Corporation and operated by the Baker County Sheriff’s Office.",
+  "publisher": "U.S. Immigration and Customs Enforcement",
+  "as_of": "2013"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/centralLouisianaIPC_JenaLA_Jun11-13_2024_followup.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Central Louisiana ICE Processing Center"
+  ],
+  "facility_ids": [
+   "c20f8b395ec82a1f"
+  ],
+  "quote": "The facility opened in 2007 and is owned and operated by The Geo Group, Inc. (GEO).",
+  "publisher": "U.S. Immigration and Customs Enforcement",
+  "as_of": "2024"
+ },
+ {
+  "url": "https://www.geogroup.com/facilities/central-valley-annex/",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Central Valley Annex"
+  ],
+  "facility_ids": [
+   "c73ccc7e47c89040"
+  ],
+  "quote": "The facility was financed, designed and built by The GEO Group.",
+  "publisher": "The GEO Group, Inc.",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/chaseCoDetCntrKS_CL_01-27-2021.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Chase County",
+  "type": "Local government",
+  "facilities": [
+   "Chase County Jail"
+  ],
+  "facility_ids": [
+   "5b059b2520f3c087"
+  ],
+  "quote": "The facility is owned and operated by the County of Chase.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2021-01-27"
+ },
+ {
+  "url": "https://www.dhs.gov/sites/default/files/2023-05/OIDO%20Final%20Inspection%20Report%20-%20Central%20Arizona%20Florence%20Correctional%20Center.pdf",
+  "retrieved": "2026-12-12",
+  "name": "CoreCivic",
+  "type": "Private contractor",
+  "facilities": [
+   "Central Arizona Florence Correctional Center"
+  ],
+  "facility_ids": [
+   "ce9d5fa25b717aa5"
+  ],
+  "quote": "FCC is a contract facility located in Florence, Arizona. It is owned and operated by CoreCivic.",
+  "publisher": "Department of Homeland Security",
+  "as_of": "2023-04-18"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/ClayCoJCBrazilINMarch2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Clay County Sheriff’s Office",
+  "type": "Local government",
+  "facilities": [
+   "Clay County Jail"
+  ],
+  "facility_ids": [
+   "4c96de51226b27a7"
+  ],
+  "quote": "The facility opened in 2006 and is owned by Clay County and operated by the Clay County Sheriff’s Office.",
+  "publisher": "U.S. Immigration and Customs Enforcement",
+  "as_of": "2020"
+ },
+ {
+  "url": "https://www.corecivic.com/facilities/cimarron-facility",
+  "retrieved": "2026-12-12",
+  "name": "CoreCivic",
+  "type": "Private contractor",
+  "facilities": [
+   "Cimarron Correctional Facility"
+  ],
+  "facility_ids": [
+   "d91d9120f082e551"
+  ],
+  "quote": "Managed by: CoreCivic",
+  "publisher": "CoreCivic",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/nuecesCoTX_CL_01-09-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Coastal Bend Detention Center"
+  ],
+  "facility_ids": [
+   "931903a67bb5c64c"
+  ],
+  "quote": "The Coastal Bend Detention Center is owned and operated by The Geo Group, Inc.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-01-09"
+ },
+ {
+  "url": "https://www.corecivic.com/facilities/laredo-processing-center",
+  "retrieved": "2026-12-12",
+  "name": "CoreCivic",
+  "type": "Private contractor",
+  "facilities": [
+   "CoreCivic Laredo Processing Center"
+  ],
+  "facility_ids": [
+   "2adf77d30dbbdf1f"
+  ],
+  "quote": "Managed by: CoreCivic",
+  "publisher": "CoreCivic",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.corecivic.com/facilities/webb-county-detention-facility",
+  "retrieved": "2026-12-12",
+  "name": "CoreCivic",
+  "type": "Private contractor",
+  "facilities": [
+   "CoreCivic Webb County Detention Center"
+  ],
+  "facility_ids": [
+   "45c8027f23f2f8be"
+  ],
+  "quote": "Managed by: CoreCivic",
+  "publisher": "CoreCivic",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/clintonCoPA_CL_11-25-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Clinton County Prison Board",
+  "type": "Local government",
+  "facilities": [
+   "Clinton County Correctional Facility"
+  ],
+  "facility_ids": [
+   "54e6755282be233d"
+  ],
+  "quote": "facility owned and operated by the Clinton County Prison Board.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-11-25"
+ },
+ {
+  "url": "https://opa.cnmi.gov/wp-content/uploads/2026/03/Department-of-Corrections-FY-2025-CCR.pdf",
+  "retrieved": "2026-12-12",
+  "name": "CNMI Department of Corrections",
+  "type": "State",
+  "facilities": [
+   "CNMI Department of Corrections"
+  ],
+  "facility_ids": [
+   "94c9f77a9a6c5166"
+  ],
+  "quote": "The Northern Mariana Islands Department of Corrections (DOC), pursuant to Public Law 14-25, has primary responsibility for all adult correctional services and adult offender detention throughout the Commonwealth.",
+  "publisher": "Office of the Public Auditor, CNMI",
+  "as_of": "2025"
+ },
+ {
+  "url": "https://ccnoregionaljail.org/Operations/GetAnnRepFile",
+  "retrieved": "2026-12-12",
+  "name": "Five member counties (joint owners and operators)",
+  "type": "Local government",
+  "facilities": [
+   "Corrections Center of Northwest Ohio (CCNO)"
+  ],
+  "facility_ids": [
+   "4cc8415ac0639e18"
+  ],
+  "quote": "CCNO is jointly owned and operated by five counties.",
+  "publisher": "Corrections Commission of Northwest Ohio",
+  "as_of": "2025"
+ },
+ {
+  "url": "https://www.njoag.gov/attorney-general-davenport-announces-civil-rights-investigation-into-practices-at-delaney-hall",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Delaney Hall Detention Facility"
+  ],
+  "facility_ids": [
+   "a60f8a995d99c05d"
+  ],
+  "quote": "a private immigration detention facility owned and operated by The GEO Group, Inc.",
+  "publisher": "New Jersey Office of the Attorney General",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.oag.ca.gov/system/files/media/immigration-detention-2026.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Desert View Annex"
+  ],
+  "facility_ids": [
+   "0c43a4a0901d6cb1"
+  ],
+  "quote": "Desert View Annex (Desert View) operated by GEO Group in Adelanto;",
+  "publisher": "California Department of Justice",
+  "as_of": "2026"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/dodgeCoDetFac_CL_04_18_2019.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Dodge County Sheriff's Office",
+  "type": "Local government",
+  "facilities": [
+   "Dodge Detention Facility"
+  ],
+  "facility_ids": [
+   "0917849f152c2b1d"
+  ],
+  "quote": "The facility is operated by the Dodge County Sheriff's Office.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2019-04-18"
+ },
+ {
+  "url": "https://dakotacosheriffne.org/about-us/",
+  "retrieved": "2026-12-12",
+  "name": "Dakota County Sheriff's Office",
+  "type": "Local government",
+  "facilities": [
+   "Dakota County Sheriff Office"
+  ],
+  "facility_ids": [
+   "5058da302903bca5"
+  ],
+  "quote": "It also made the Sheriff as the official responsible for maintaining the county jail located in the county seat, Dakota City.",
+  "publisher": "Dakota County Sheriff's Office",
+  "as_of": ""
+ },
+ {
+  "url": "https://crow.house.gov/sites/evo-subsites/crow-evo.house.gov/files/evo-media-document/08.19.2026-co-delegation-geo-phos.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Denver Contract Detention Facility (Aurora)"
+  ],
+  "facility_ids": [
+   "a10df133e63d2412"
+  ],
+  "quote": "Denver Contract Detention Facility in Aurora, Colorado, operated by the GEO Group.",
+  "publisher": "Office of Congressman Jason Crow",
+  "as_of": "2026-08-19"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/ELZICDF_CL_10-3-2019.pdf",
+  "retrieved": "2026-12-12",
+  "name": "CoreCivic",
+  "type": "Private contractor",
+  "facilities": [
+   "Elizabeth Contract Detention Facility"
+  ],
+  "facility_ids": [
+   "5292822b09e62f02"
+  ],
+  "quote": "The facility is operated by CoreCivic.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2019-10-03"
+ },
+ {
+  "url": "https://www.ice.gov/news/releases/ice-el-paso-processing-center-selected-r-scott-chavez-program-year",
+  "retrieved": "2026-12-12",
+  "name": "U.S. Immigration and Customs Enforcement’s Enforcement and Removal Operations",
+  "type": "Federal (ICE)",
+  "facilities": [
+   "El Paso Service Processing Center"
+  ],
+  "facility_ids": [
+   "c8e2d50647f718af"
+  ],
+  "quote": "The El Paso Processing Center, owned and operated by U.S. Immigration and Customs Enforcement’s Enforcement and Removal Operations, was named the 2024 Program of the Year by the National Commission on Correctional Health Care.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2024-10-22"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/EastHidalgoDC_CL_10-09-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "East Hidalgo Detention Center"
+  ],
+  "facility_ids": [
+   "ca49fd76f2c3fb86"
+  ],
+  "quote": "The East Hidalgo Detention Center owned and operated by the Geo Group, Inc. is in La Villa, Texas,",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-10-09"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/ELVDFTX_CL_10-24-2019.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Management and Training Corporation (MTC)",
+  "type": "Private contractor",
+  "facilities": [
+   "El Valle Detention Facility"
+  ],
+  "facility_ids": [
+   "72aaf96017375d93"
+  ],
+  "quote": "The facility is owned and operated by Management and Training Corporation (MTC), a private corrections company.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2019-10-24"
+ },
+ {
+  "url": "https://sam.gov/opp/94923e9f10ea44fc981c33b32b73afef/view",
+  "retrieved": "2026-12-12",
+  "name": "Amentum Services Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "ERO El Paso Camp East Montana"
+  ],
+  "facility_ids": [
+   "cf7f095b21685197"
+  ],
+  "quote": "Amentum Services Inc. will provide comprehensive detention and facility management services at Camp East Montana, including secure housing, medical care, transportation, and compliance with ICE National Detention Standards 2025.",
+  "publisher": "SAM.gov",
+  "as_of": "2026-03-11"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/FIPCAGA20_CL_10-09-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Folkston ICE Processing Center (Annex)"
+  ],
+  "facility_ids": [
+   "7dec422b2949eb62"
+  ],
+  "quote": "The Folkston ICE Processing Center Annex is located in Folkston, Georgia and is owned and operated by The Geo Group, Inc. (GEO).",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-10-09"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/florenceSPCAZ_CL_04_11_2019.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Immigration and Customs Enforcement (ICE)",
+  "type": "Federal (ICE)",
+  "facilities": [
+   "Florence Service Processing Center"
+  ],
+  "facility_ids": [
+   "3af30731726810fb"
+  ],
+  "quote": "The Florence Detention Center (FDC), a Service Processing Center (SPC) is a facility owned and operated by Immigration and Customs Enforcement.",
+  "publisher": "U.S. Immigration and Customs Enforcement",
+  "as_of": "2019-04-11"
+ },
+ {
+  "url": "https://elmorecounty.org/wp-content/uploads/2018/03/elmore-2017-prea-final-audit-report.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Elmore County Sheriff’s Office",
+  "type": "Local government",
+  "facilities": [
+   "Elmore County Detention Center (Elmore County Jail)"
+  ],
+  "facility_ids": [
+   "d3bc51f4a3734abf"
+  ],
+  "quote": "The Elmore County Sheriff’s Office operates the Elmore County Detention Center which is an indirect supervision detention facility with a rated capacity of 127.",
+  "publisher": "Elmore County",
+  "as_of": "2018-01-22"
+ },
+ {
+  "url": "https://www.warnock.senate.gov/wp-content/uploads/2026/10/10.20.2026-Letter-to-DHSGEO-re-Hunger-Strike-at-Folkston-.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Folkston ICE Processing Center (Main)"
+  ],
+  "facility_ids": [
+   "2d57d2db23604197"
+  ],
+  "quote": "We request that the Department of Homeland Security (DHS) investigate conditions at the Folkston ICE Processing Center (Folkston) in Folkston, Georgia, operated by GEO Group, Inc., and provide our offices with a briefing no later than November 3, 2026.",
+  "publisher": "Office of Senator Raphael Warnock",
+  "as_of": "2026-10-20"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/gladesCountyDetentionCenterMooreHavenFl_Jun_8-11_2015.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Glades County Sheriff’s Office",
+  "type": "Local government",
+  "facilities": [
+   "Glades County Detention Center"
+  ],
+  "facility_ids": [
+   "79cc382b8a2de81a"
+  ],
+  "quote": "GCDC opened in 2007 and is owned by Glades County Development Corporation and operated by the Glades County Sheriff’s Office.",
+  "publisher": "U.S. Immigration and Customs Enforcement",
+  "as_of": "2015"
+ },
+ {
+  "url": "https://www.docr.nd.gov/sites/www/files/documents/jails/Grand%20Forks%20Correctional%20Center%20Inspection.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Grand Forks County Sheriff",
+  "type": "Local government",
+  "facilities": [
+   "Grand Forks County Correctional Center"
+  ],
+  "facility_ids": [
+   "c8fbea301f04027a"
+  ],
+  "quote": "The GFCCC is operated under the authority of the Grand Forks County Sheriff Andrew Schneider, Captain Jodi Hilde, and under the governing authority of the Grand Forks County Commission.",
+  "publisher": "North Dakota Department of Corrections and Rehabilitation",
+  "as_of": "2025"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/hardinCoIA_CL_09-12-2019.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Hardin County Sheriff’s Office",
+  "type": "Local government",
+  "facilities": [
+   "Hardin County Jail"
+  ],
+  "facility_ids": [
+   "f1dc2861e29264a5"
+  ],
+  "quote": "The Hardin County Jail is operated by the Hardin County Sheriff’s Office.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2019-09-12"
+ },
+ {
+  "url": "https://www.geogroup.com/facilities/golden-state-annex/",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Golden State Annex"
+  ],
+  "facility_ids": [
+   "9ba3de3ee7dc38bf"
+  ],
+  "quote": "The facility was financed, designed, and built by The GEO Group.",
+  "publisher": "The GEO Group",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/hendersonDetCTR_CL_07-18-2019.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Henderson Police Department",
+  "type": "Local government",
+  "facilities": [
+   "Henderson Detention Center"
+  ],
+  "facility_ids": [
+   "54308251bba3d69a"
+  ],
+  "quote": "The Henderson Detention Center is owned by the city of Henderson, Nevada, and operated by the Henderson Police Department.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2019-07-18"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/foia/prea_audit/iahSecureAdultFacPolk_Aug3-5_2021.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Management and Training Corporation (MTC)",
+  "type": "Private contractor",
+  "facilities": [
+   "IAH Polk Adult Detention Facility"
+  ],
+  "facility_ids": [
+   "091cd93dbb9e756c"
+  ],
+  "quote": "This facility is operated by Management & Training Corporation (MTC) and contracted by U. S. Immigration and Customs Enforcement (ICE)",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2021"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/houstonCDF_CL_01-09-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "CoreCivic",
+  "type": "Private contractor",
+  "facilities": [
+   "Houston Contract Detention Facility"
+  ],
+  "facility_ids": [
+   "d37e92203e851cc9"
+  ],
+  "quote": "The Houston CDF is a contract detention facility operated by CoreCivic and located near Bush Intercontinental Airport in Houston, Texas.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-01-09"
+ },
+ {
+  "url": "https://www.geogroup.com/facilities/joe-corley-processing-center/",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Joe Corley Processing Center"
+  ],
+  "facility_ids": [
+   "a8b771f33e8d06c2"
+  ],
+  "quote": "The GEO Group, Inc. © 1997 - 2026. All Rights Reserved.",
+  "publisher": "The GEO Group, Inc.",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/LaSalleCoRegDetCntr_CL_10-21-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "LaSalle County Sheriff's Department",
+  "type": "Local government",
+  "facilities": [
+   "La Salle County Regional Detention Center"
+  ],
+  "facility_ids": [
+   "76618c84ba6fcca6"
+  ],
+  "quote": "The LaSalle County Regional Detention Center is owned by the County of LaSalle and operated under the jurisdiction of the LaSalle County Sheriff’s Department.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-10-21"
+ },
+ {
+  "url": "https://www.oig.dhs.gov/sites/default/files/assets/2024-04/OIG-24-21-Apr24.pdf",
+  "retrieved": "2026-12-12",
+  "name": "U.S. Immigration and Customs Enforcement (ICE), through ICE officers and contract employees",
+  "type": "Federal (ICE)",
+  "facilities": [
+   "Krome North Service Processing Center"
+  ],
+  "facility_ids": [
+   "ab149f45f8ab0044"
+  ],
+  "quote": "Krome is owned by ICE and operated by ICE officers and contract employees.",
+  "publisher": "U.S. Department of Homeland Security Office of Inspector General",
+  "as_of": "2024-04-16"
+ },
+ {
+  "url": "https://investors.geogroup.com/news-releases/news-release-details/geo-group-announces-contract-modification-company-owned-1328-bed",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Karnes County Immigration Processing Center"
+  ],
+  "facility_ids": [
+   "e91f54b146087780"
+  ],
+  "quote": "GEO provides support services for ICE at the Center under an IGSA between Karnes County and ICE, that is effective through August 2029. GEO’s support services include the exclusive use of the Center by ICE, along with security, maintenance, and food services",
+  "publisher": "The GEO Group, Inc.",
+  "as_of": "2025-03-10"
+ },
+ {
+  "url": "https://www.lawrence.sd.us/Archive/ViewFile/Item/132",
+  "retrieved": "2026-12-12",
+  "name": "Lawrence County Sheriff",
+  "type": "Local government",
+  "facilities": [
+   "Lawrence County Jail"
+  ],
+  "facility_ids": [
+   "604a3d47f6f7b0db"
+  ],
+  "quote": "The Lawrence County Sheriff is the chief officer responsible for the operation of the county jail.",
+  "publisher": "Lawrence County, South Dakota",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/kandiyohiCoMN_CL_12-06-2018.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Kandiyohi County Sheriff’s Office",
+  "type": "Local government",
+  "facilities": [
+   "Kandiyohi County Jail"
+  ],
+  "facility_ids": [
+   "d1c987847b12eb9e"
+  ],
+  "quote": "The Kandiyohi County Jail is owned and funded by Kandiyohi County and managed under the jurisdiction of the Kandiyohi County Sheriff’s Office.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2018-12-06"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/foia/prea_audit/imperialRegDetFac_Oct24-26_2023.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Management and Training Corporation (MTC)",
+  "type": "Private contractor",
+  "facilities": [
+   "Imperial Regional Detention Facility"
+  ],
+  "facility_ids": [
+   "18b0e6f5e822db8e"
+  ],
+  "quote": "IRDF is operated by Management and Training Corporation (MTC) and is located in Calexico, CA.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2023"
+ },
+ {
+  "url": "https://www.geogroup.com/facilities/montgomery-processing-center/",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Montgomery Processing Center"
+  ],
+  "facility_ids": [
+   "ad77ff29529f0267"
+  ],
+  "quote": "The support services GEO provides on behalf of U.S. Immigration and Customs Enforcement include around-the-clock access to medical care, in-person and virtual legal and family visitation, general and legal library access, dietician-approved meals, religious and specialty diets, recreational amenities, and opportunities to practice their religious beliefs.",
+  "publisher": "The GEO Group",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.muscatinecountyiowa.gov/files/sheriff/muscatine_county_audit_report_2016_19638.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Muscatine County Sheriff's Office",
+  "type": "Local government",
+  "facilities": [
+   "Muscatine County Jail"
+  ],
+  "facility_ids": [
+   "7989b9e65a5c1d67"
+  ],
+  "quote": "The Muscatine County Jail is located at 400 Walnut St. in Muscatine, Iowa and is under the operational control of the Muscatine County Sheriff’s Office.",
+  "publisher": "Muscatine County, Iowa",
+  "as_of": "2017-01-06"
+ },
+ {
+  "url": "https://www.geogroup.com/facilities/north-lake-processing-center/",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "North Lake Processing Center"
+  ],
+  "facility_ids": [
+   "5d597398ccdb7890"
+  ],
+  "quote": "GEO’s support services include the exclusive use of the Facility by ICE, along with security, maintenance, and food services, as well as access to recreational amenities, medical care, and legal counsel.",
+  "publisher": "The GEO Group, Inc.",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.nmlegis.gov/handouts/REOTF%20100721%20Item%206%20--%20Otero%20County%20Prison%20and%20Processing%20Center.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Management and Training Corporation (MTC)",
+  "type": "Private contractor",
+  "facilities": [
+   "Otero County Processing Center"
+  ],
+  "facility_ids": [
+   "fb7efb9db1cb8011"
+  ],
+  "quote": "Facilities are operated by MTC, a mission- focused organization",
+  "publisher": "New Mexico Legislature",
+  "as_of": "2021-10-07"
+ },
+ {
+  "url": "https://dean.house.gov/_cache/files/b/b/bb7b9076-0677-4041-aca3-8816775999c2/801CC091D7BA3B1080DE2F9E11226492B45EA431D69FFA2CEE18D3EA08D37B21.congressional-oversight-letter-to-geo.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Moshannon Valley Processing Center"
+  ],
+  "facility_ids": [
+   "b387eb55f448bf4f"
+  ],
+  "quote": "MVPC is owned and operated by the publicly traded, for-profit prison corporation, The GEO Group, Inc. (“GEO”)",
+  "publisher": "Office of Congresswoman Madeleine Dean",
+  "as_of": "2026-08-05"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/phelpsCoJail_CL_07-18-2019.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Phelps County Sheriff’s Office",
+  "type": "Local government",
+  "facilities": [
+   "Phelps County Jail"
+  ],
+  "facility_ids": [
+   "48961fa977473859"
+  ],
+  "quote": "The facility is owned by Phelps County and operated under the jurisdiction of the Phelps County Sheriff’s Office.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2019-07-18"
+ },
+ {
+  "url": "https://polkcountymn.gov/ArchiveCenter/ViewFile/Item/91",
+  "retrieved": "2026-12-12",
+  "name": "Tri-County Corrections",
+  "type": "Local government",
+  "facilities": [
+   "Northwest Regional Corrections Center (NWRCC)"
+  ],
+  "facility_ids": [
+   "a058e1c727568b27"
+  ],
+  "quote": "The $23.7 million project includes the $17.5 million, 218-bed jail that will be operated by Tri-County Corrections",
+  "publisher": "Polk County",
+  "as_of": "2006"
+ },
+ {
+  "url": "https://johnblackjudgeexecutive.com/our-detention-center",
+  "retrieved": "2026-12-12",
+  "name": "Oldham County Jailer, Jeff Tindle",
+  "type": "Local government",
+  "facilities": [
+   "Oldham County Detention Center"
+  ],
+  "facility_ids": [
+   "a04d1fcffb3517bd"
+  ],
+  "quote": "the county detention center is operated by the elected county jailer, currently Jailer Jeff Tindle.",
+  "publisher": "Oldham County Judge/Executive",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.pottcounty-ia.gov/sheriff/jail",
+  "retrieved": "2026-12-12",
+  "name": "Pottawattamie County Sheriff's Office",
+  "type": "Local government",
+  "facilities": [
+   "Pottawattamie County Jail"
+  ],
+  "facility_ids": [
+   "1b8938b6f7ae7c88"
+  ],
+  "quote": "The Jail Division of the Pottawattamie County Sheriff's Office operates a 288 bed direct supervision jail facility.",
+  "publisher": "Pottawattamie County Sheriff's Office",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/polkCoJailIA_CL_08_02_2018.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Polk County Sheriff's Office",
+  "type": "Local government",
+  "facilities": [
+   "Polk County Jail"
+  ],
+  "facility_ids": [
+   "0023617930622358"
+  ],
+  "quote": "The Polk County Jail is operated under the jurisdiction of the Polk County Sheriff’s Office.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2018-08-02"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/PRLDCTX21-PrairielandDetCtr-CoverLtr.pdf",
+  "retrieved": "2026-12-12",
+  "name": "LaSalle Corrections",
+  "type": "Private contractor",
+  "facilities": [
+   "Prairieland Detention Facility"
+  ],
+  "facility_ids": [
+   "2218793744fc1117"
+  ],
+  "quote": "The city of Alvarado has a contract with LaSalle Corrections to manage and operate the facility.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2021-02-10"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/rioGrandeProcCntrTX_CL_03-12-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Rio Grande Processing Center"
+  ],
+  "facility_ids": [
+   "2c13c9248b75df18"
+  ],
+  "quote": "The Rio Grande Processing Center is operated by The GEO Group, Inc.",
+  "publisher": "U.S. Immigration and Customs Enforcement",
+  "as_of": "2020-03-12"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/RollingPlainsDetCtrTX_CL_10-21-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "LaSalle Corrections",
+  "type": "Private contractor",
+  "facilities": [
+   "Rolling Plains Detention Center"
+  ],
+  "facility_ids": [
+   "2d20d09b39ed38ea"
+  ],
+  "quote": "The facility is owned and operated by LaSalle Corrections",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-10-21"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/yumaCoAZ_CL_11-25-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "LaSalle Corrections",
+  "type": "Private contractor",
+  "facilities": [
+   "San Luis Regional Detention Center"
+  ],
+  "facility_ids": [
+   "4711e0f6ab44adf1"
+  ],
+  "quote": "The facility, an IGSA owned by the city of San Luis and operated by LaSalle Corrections",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2020-11-25"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/odo-2014SherburneJuly2014.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Sherburne County Sheriff’s Office",
+  "type": "Local government",
+  "facilities": [
+   "Sherburne County Jail Services"
+  ],
+  "facility_ids": [
+   "99cc72c0b26e0489"
+  ],
+  "quote": "SCJ, which opened in 1979, is owned by Sherburne County and operated by the Sherburne County Sheriff’s Office.",
+  "publisher": "U.S. Immigration and Customs Enforcement",
+  "as_of": "2014"
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/straffordCoCorrNH_CL_12-10-2020.pdf",
+  "retrieved": "2026-12-12",
+  "name": "Strafford County Board of Commissioners",
+  "type": "Local government",
+  "facilities": [
+   "Strafford County Corrections"
+  ],
+  "facility_ids": [
+   "4fb594f13183228e"
+  ],
+  "quote": "The facility is owned by Strafford County and operated under the jurisdiction of the Strafford County Board of Commissioners.",
+  "publisher": "U.S. Immigration and Customs Enforcement",
+  "as_of": "2020-12-10"
+ },
+ {
+  "url": "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=197866",
+  "retrieved": "2026-12-12",
+  "name": "Lincoln and Sagadahoc Counties",
+  "type": "Local government",
+  "facilities": [
+   "Two Bridges Regional Jail"
+  ],
+  "facility_ids": [
+   "afd98336de932a1a"
+  ],
+  "quote": "Two Bridges Regional Jail, which is operated by Lincoln and Sagadahoc Counties, has been",
+  "publisher": "Maine Legislature",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.papillion.org/DocumentCenter/View/8616/F7-R21-0082-County-Jail-Interlocal",
+  "retrieved": "2026-12-12",
+  "name": "Sarpy County Department of Corrections",
+  "type": "Local government",
+  "facilities": [
+   "Sarpy County Department of Corrections"
+  ],
+  "facility_ids": [
+   "515c518b679b3a75"
+  ],
+  "quote": "Such Correctional Facility shall be administered through the Department of Corrections.",
+  "publisher": "City of Papillion",
+  "as_of": "2021-05-04"
+ },
+ {
+  "url": "https://www.uintacountywy.gov/DocumentCenter/View/8595/UCDC-Final-PREA-Report-042021",
+  "retrieved": "2026-12-12",
+  "name": "Uinta County Sheriff's Office",
+  "type": "Local government",
+  "facilities": [
+   "Uinta County Detention Center"
+  ],
+  "facility_ids": [
+   "3641126e40b5e382"
+  ],
+  "quote": "The Uinta County Detention Center is operated through the parent agency Uinta County Sheriff Office",
+  "publisher": "Uinta County, Wyoming",
+  "as_of": "2021-04-01"
+ },
+ {
+  "url": "https://www.wyattdetention.com/",
+  "retrieved": "2026-12-12",
+  "name": "Central Falls Detention Facility Corporation (CFDFC)",
+  "type": "Local government",
+  "facilities": [
+   "Wyatt Detention Facility"
+  ],
+  "facility_ids": [
+   "62ff3a4ce737b468"
+  ],
+  "quote": "The Donald W. Wyatt Detention Facility, located in Central Falls, RI, is operated by the Central Falls Detention Facility Corporation (CFDFC).",
+  "publisher": "Central Falls Detention Facility Corporation",
+  "as_of": "2024-07-01"
+ },
+ {
+  "url": "https://www.geogroup.com/facilities/winton-ice-processing-center/",
+  "retrieved": "2026-12-12",
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facilities": [
+   "Winton ICE Processing Center"
+  ],
+  "facility_ids": [
+   "eba4f1170c71d879"
+  ],
+  "quote": "GEO’s support services at the Center include the exclusive use of the Facility by ICE, along with security, maintenance, and food services, as well as access to recreational amenities, medical care, and legal counsel.",
+  "publisher": "The GEO Group, Inc.",
+  "as_of": ""
+ },
+ {
+  "url": "https://www.ice.gov/doclib/facilityInspections/PIC19_CL_1-31-2019.pdf",
+  "retrieved": "2026-12-12",
+  "name": "ICE and Ahtna",
+  "type": "Federal (ICE)",
+  "facilities": [
+   "Port Isabel Service Processing Center"
+  ],
+  "facility_ids": [
+   "bf5b523b7bd516f2"
+  ],
+  "quote": "The Port Isabel Detention Center is a Service Processing Center operated by ICE personnel and contract Ahtna security/detention personnel under the general oversight of the OIC, who is employed by ICE.",
+  "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+  "as_of": "2019-01-31"
+ },
+ {
+  "name": "Pike County Prison Board",
+  "type": "Local government",
+  "facility_ids": [
+   "0edc5a18590f1589"
+  ],
+  "facilities": [
+   "Pike County Correctional Facility"
+  ],
+  "url": "https://www.ice.gov/doclib/facilityInspections/pikeCountyPenn_CL_04_25_2019.pdf",
+  "retrieved": "2026-12-12",
+  "quote": ", constructed in 1995, is owned by Pike County and operates under the authority of the Pike County Prison Board. Pike County has an IGSA with Homeland Security ICE. The facility is a one-story building consisting of three primary buildings i"
+ },
+ {
+  "name": "Orange County",
+  "type": "Local government",
+  "facility_ids": [
+   "119df921482a3ce9"
+  ],
+  "facilities": [
+   "Orange County Jail"
+  ],
+  "url": "https://www.ice.gov/doclib/foia/reports/ddr-Carela.pdf",
+  "retrieved": "2026-12-12",
+  "quote": "emained there until the time of his death on July 28, 2016. OCJ is owned and operated by Orange County under an Intergovernmental Service Agreement (IGSA), which requires the facility to comply with the ICE National"
+ },
+ {
+  "name": "State of Vermont",
+  "type": "State",
+  "facility_ids": [
+   "2a079f6473941f6e"
+  ],
+  "facilities": [
+   "Northwest State Correctional Facility"
+  ],
+  "url": "https://www.vtcourts.gov/sites/default/files/documents/ecrt2691100doamsj.pdf",
+  "retrieved": "2026-12-12",
+  "quote": "ent that the notices of violation should be overturned. The State owns and operates the Northwest State Correctional Facility (NWSCF) in St. Albans. The facility was originally constructed in 1969, and was convert"
+ },
+ {
+  "name": "Hopkins County Jailer’s Office",
+  "type": "Local government",
+  "facility_ids": [
+   "2c83e3852e4bd9b6"
+  ],
+  "facilities": [
+   "Hopkins County Jail"
+  ],
+  "url": "https://hopkinscounty.ky.gov/index.php/elected-officials/county-jailer",
+  "retrieved": "2026-12-12",
+  "quote": "County Jailer ### Hopkins County Jailer **Jailer Mike Lewis** Website: http://www.hopkinscountyjail.com The Hopkins County Jail protects the citizens of Hopkins County a"
+ },
+ {
+  "name": "The GEO Group, Inc.",
+  "type": "Private contractor",
+  "facility_ids": [
+   "34aad7d12bd64995"
+  ],
+  "facilities": [
+   "Folkston D Ray ICE Processing Center"
+  ],
+  "url": "https://www.geogroup.com/facilities/d-ray-james-processing-center/",
+  "retrieved": "2026-12-12",
+  "quote": "essing Center # Locations ## D. Ray James Processing Center 3262 Highway 252, Folkston , GA 31537 (912) 496-6242 Fax: (912) 496-6255 **Capacity:** 1868 **Client:** U.S. Immigration and Customs Enforcement ("
+ },
+ {
+  "name": "Mesa Police Department",
+  "type": "Local government",
+  "facility_ids": [
+   "3ace6c59dd2cfc9d"
+  ],
+  "facilities": [
+   "Mesa Police Holding Facility"
+  ],
+  "url": "https://www.mesaaz.gov/Public-Safety/Mesa-Police/About-Mesa-Police/Holding-Facility-Jail?OC_EA_EmergencyAnnouncementList_Dismiss=b21aa022-a6c8-449b-bea4-384faece0d50",
+  "retrieved": "2026-12-12",
+  "quote": " Mesa Police Holding Facility serves as a processing center staffed by dedicated members of the Mesa Police Department. Working in partnership with stakeholders across the criminal justice system and community-"
+ },
+ {
+  "name": "Clark County Sheriff's Office",
+  "type": "Local government",
+  "facility_ids": [
+   "3e86b0f413d3b8ac"
+  ],
+  "facilities": [
+   "Clark County Jail"
+  ],
+  "url": "https://clarkcosheriff.com/about",
+  "retrieved": "2026-12-12",
+  "quote": "iles of the Ohio River along with 110,000 citizens. It also operates a jail that houses up to 700 inmates and supports eight other local law enforcement agencies.** **The Sheriff is chosen by popular vote "
+ },
+ {
+  "name": "Mahoning County Sheriff's Office",
+  "type": "Local government",
+  "facility_ids": [
+   "4ee3b481a4e75447"
+  ],
+  "facilities": [
+   "Mahoning County Justice Center"
+  ],
+  "url": "https://sheriff.mahoningcountyoh.gov/",
+  "retrieved": "2026-12-12",
+  "quote": "ed annually. Division Commanders 1. Mahoning County Sheriff Jail Administration: 330-480-4920"
+ },
+ {
+  "name": "Sioux County Sheriff's Office",
+  "type": "Local government",
+  "facility_ids": [
+   "5470ca1da4ab5ae4"
+  ],
+  "facilities": [
+   "Sioux County Jail"
+  ],
+  "url": "https://siouxcountysheriff.com/about/",
+  "retrieved": "2026-12-12",
+  "quote": "nd trust to the justice system and the people we represent. Adult Corrections is a large part of the Sioux County Sheriff's Office. The jail is staffed with 14 full time and five part time detention officers"
+ },
+ {
+  "name": "Bowie County Sheriff's Office",
+  "type": "Local government",
+  "facility_ids": [
+   "613fbf05e17fe1a6"
+  ],
+  "facilities": [
+   "Bi-State Jail"
+  ],
+  "url": "https://arkpolice.txkusa.org/city-jail/",
+  "retrieved": "2026-12-12",
+  "quote": "t the miller county detention center. ### Bi-State Jail The Bi-State Jail is operated by the Bowie County, Texas sheriff. Bi-State Jail Inmate Search. ### Miller County Detention Center Individuals charged through t"
+ },
+ {
+  "name": "Polk County Sheriff's Office",
+  "type": "Local government",
+  "facility_ids": [
+   "6dbdc38dd199256a"
+  ],
+  "facilities": [
+   "Sheriff's Processing Center (also known as Book-In)"
+  ],
+  "url": "https://www.polksheriff.org/about/departments",
+  "retrieved": "2026-12-12",
+  "quote": " Board of County Commissioners, of administration and daily operation of the Central County Jail, South County Jail, Sheriff's Processing Center (booking), the transportation of inmates, and the housing of pre-adjudicated yout"
+ },
+ {
+  "name": "Clinton County Sheriff's Office",
+  "type": "Local government",
+  "facility_ids": [
+   "6dc0b3e069d6ee6a"
+  ],
+  "facilities": [
+   "Clinton County Jail"
+  ],
+  "url": "https://www.clintoncountyny.gov/sheriff",
+  "retrieved": "2026-12-12",
+  "quote": "tance and not necessarily law enforcement assistance. The **Corrections division** of the Sheriff’s office is the largest component consisting of 96 correction officers including the Captain who is the Jail Adm"
+ },
+ {
+  "name": "Douglas County Sheriff's Department",
+  "type": "Local government",
+  "facility_ids": [
+   "787304b772e201de"
+  ],
+  "facilities": [
+   "Douglas County Jail"
+  ],
+  "url": "https://www.governmentjobs.com/careers/douglascountywi",
+  "retrieved": "2026-12-12",
+  "quote": "nforcement / Criminology - Department: Sheriff's Department/Jail Division Full-time, and limited-term opportunities at full-time hours, are currently available to fill staffing shortages. Limited-term ca"
+ },
+ {
+  "name": "Ozark County Sheriff's Office",
+  "type": "Local government",
+  "facility_ids": [
+   "7fdd2799622d7551"
+  ],
+  "facilities": [
+   "Ozark County Jail"
+  ],
+  "url": "https://www.ky3.com/2025/03/12/ozark-county-jail-signs-contract-house-ice-detainees",
+  "retrieved": "2026-12-12",
+  "quote": "SPRINGFIELD, Mo. (KY3) - The Ozark County Sheriff's Office will soon house detainees for Immigration and Customs Enforcement. 'We can maintain a source of revenue that the sheriff's department has never seen before"
+ },
+ {
+  "name": "Woodbury County Sheriff's Office",
+  "type": "Local government",
+  "facility_ids": [
+   "8177f5d37c7e5339"
+  ],
+  "facilities": [
+   "Woodbury County Jail"
+  ],
+  "url": "https://www.woodburycountyiowa.gov/sheriff/jail",
+  "retrieved": "2026-12-12",
+  "quote": "Jail Division - Sheriff - Woodbury County Government - Iowa # Jail Information The new Law Enforcement Center and Jail were completed in 2024. "
+ },
+ {
+  "name": "Chippewa County Sheriff's Department",
+  "type": "Local government",
+  "facility_ids": [
+   "858607592dceb941"
+  ],
+  "facilities": [
+   "Chippewa County Correctional Facility"
+  ],
+  "url": "https://www.ice.gov/doclib/facilityInspections/chippewaCo_CL_03-29-2019.pdf",
+  "retrieved": "2026-12-12",
+  "quote": "egation) – 1 The Chippewa County Correctional Facility is a facility owned and operated by the Chippewa County Sheriff's Department. The Chippewa County Correctional Facility physical plant is comprised of a two-story"
+ },
+ {
+  "name": "Campbell County Jailer",
+  "type": "Local government",
+  "facility_ids": [
+   "9487c01ac35ad265"
+  ],
+  "facilities": [
+   "Campbell County Detention Center"
+  ],
+  "url": "https://ccdc.ky.gov/Pages/index.aspx",
+  "retrieved": "2026-12-12",
+  "quote": "bout the Detention Center. CAMPBELL COUNTY DETENTION CENTER JAMES A. DALEY, JAILER A request for public records of the Campbell County Detention Center and its departments may be obtained by submitting a "
+ },
+ {
+  "name": "Henderson County Jailer",
+  "type": "Local government",
+  "facility_ids": [
+   "959d89c6e92e825c"
+  ],
+  "facilities": [
+   "Henderson County Detention Center"
+  ],
+  "url": "https://www.hendersoncountyky.gov/AgendaCenter/ViewFile/ArchivedMinutes/_06232026-173",
+  "retrieved": "2026-12-12",
+  "quote": "s held with all voting in favor and the motion carried. ### Detention Center Quarterly Reports – Jailer Bruce Todd Jailer Todd submitted his quarterly report to the court. He mentioned they currently have an air conditioning"
+ },
+ {
+  "name": "Collier County Sheriff's Office",
+  "type": "Local government",
+  "facility_ids": [
+   "9bb03d40d9e7625b"
+  ],
+  "facilities": [
+   "Immokalee Jail Center"
+  ],
+  "url": "https://www.colliersheriff.org/my-ccso/corrections-department/corrections-jail-information",
+  "retrieved": "2026-12-12",
+  "quote": "er 3347 Tamiami Trail E. Naples, FL 34112-4434 239.252.9504|Immokalee Jail Center 302 Stockade Road Immokalee, Florida 34142 239.657.2878| ### JAIL FAQS **Q. How can I bond someone out of jail?** A. Some inmates"
+ },
+ {
+  "name": "Cumberland County Sheriff's Office",
+  "type": "Local government",
+  "facility_ids": [
+   "adc0f25ff4473801"
+  ],
+  "facilities": [
+   "Cumberland County Jail"
+  ],
+  "url": "https://www.maine.gov/audit/county/Cumberland/2023-24%20Budget%20Book%20(1).pdf",
+  "retrieved": "2026-12-12",
+  "quote": "ncy ## Sheriff-Administration ## Sheriff-Law Enforcement ## Sheriff-Jail ## Sheriff- Civil Operations **County** **Manager**  Manages County Operations and implements policies **Jail**  Maintain a saf"
+ },
+ {
+  "name": "Lincoln County Sheriff's Office",
+  "type": "Local government",
+  "facility_ids": [
+   "afb39a6d6e530d29"
+  ],
+  "facilities": [
+   "Lincoln County Detention Center"
+  ],
+  "url": "https://lincolncountysheriff.us/detention-center/",
+  "retrieved": "2026-12-12",
+  "quote": "ing the highest levels of ethics, honor, and integrity, the Lincoln County Detention Center will provide a secure and safe environment for the Community, Staff and Inmates. Also provide Inmates with basic human needs, in "
+ },
+ {
+  "name": "Monroe County Sheriff’s Office",
+  "type": "Local government",
+  "facility_ids": [
+   "bce7f094dd1b16fb"
+  ],
+  "facilities": [
+   "Monroe County Jail"
+  ],
+  "url": "https://www.ice.gov/doclib/foia/odo-compliance-inspections/MonroeCoDetDorm_MonroeMI_Jul14-16_2026.pdf",
+  "retrieved": "2026-12-12",
+  "quote": "e facility opened in 2000 and is owned by Monroe County and operated by the Monroe County Sheriff’s Office. The ICE Office of Enforcement and Removal Operations (ERO) began housing detainees at MCDD in 19951F2 under the"
+ },
+ {
+  "name": "Guam Department of Corrections",
+  "type": "State",
+  "facility_ids": [
+   "bf094291636e195b"
+  ],
+  "facilities": [
+   "Guam Department of Corrections, Hagatna Detention Facility"
+  ],
+  "url": "https://doc.guam.gov/prison-security/",
+  "retrieved": "2026-12-12",
+  "quote": "ation of four facilities – The Adult Correctional Facility, Hagåtña Detention Facility, Women’s Facility, and Community Corrections Center. **Adult Correctional Facility (ACF)** The Adult Correctional Facility (ACF) "
+ },
+ {
+  "name": "Clinton County Sheriff's Office",
+  "type": "Local government",
+  "facility_ids": [
+   "c95af496ea9d7767"
+  ],
+  "facilities": [
+   "Clinton County Sheriff's Office"
+  ],
+  "url": "https://www.ice.gov/detain/detention-facilities/clinton-county-so",
+  "retrieved": "2026-12-12",
+  "quote": "ts by email at: ndouglass@clintonco.com. The Clinton County Sheriff’s Office Jail Commander will email back with a confirmed date and time. The email should include: - Legal representative’s full name - Legal representati"
+ },
+ {
+  "name": "Linn County Sheriff's Office",
+  "type": "Local government",
+  "facility_ids": [
+   "e4c39de4f6b1dda0"
+  ],
+  "facilities": [
+   "Linn County Jail"
+  ],
+  "url": "https://www.linncountyiowa.gov/322/3111/Correctional-Center",
+  "retrieved": "2026-12-12",
+  "quote": "ounty Correctional Center is a state-mandated jail facility operated by the Linn County Sheriff to confine all inmates arrested in Linn County. It is also used to house federal, state, and out-of-county inmates. The C"
+ },
+ {
+  "name": "St. Charles County Department of Corrections",
+  "type": "Local government",
+  "facility_ids": [
+   "edc38bb1d109379a"
+  ],
+  "facilities": [
+   "St. Charles County Department of Corrections (SCCDOC) adult detention facility"
+  ],
+  "url": "https://sccmo.org/219/Custody-and-Security",
+  "retrieved": "2026-12-12",
+  "quote": "ns The Custody and Security Division is responsible for the overall activity within the Adult Detention Facility. - Correctional Officer - Correctional Peace Officer Officers assigned to Booking are respons"
+ },
+ {
+  "name": "Christian County Jailer",
+  "type": "Local government",
+  "facility_ids": [
+   "f1b7c869272d4f36"
+  ],
+  "facilities": [
+   "Christian County Jail"
+  ],
+  "url": "https://christiancountyky.gov/county-jailer",
+  "retrieved": "2026-12-12",
+  "quote": "# County Jailer Jailer Adam Smith was elected and took office in January 2023. Prior to becoming Jailer, he worked at the Hopkinsville Police Department for thirte"
+ }
+]

@@ -1,0 +1,144 @@
+{
+  "pages_scraped": 9,
+  "cards_per_page": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    3
+  ],
+  "listing_files": [
+    "archive/ice_listing/2026-12-12_page-1.html",
+    "archive/ice_listing/2026-12-12_page-2.html",
+    "archive/ice_listing/2026-12-12_page-3.html",
+    "archive/ice_listing/2026-12-12_page-4.html",
+    "archive/ice_listing/2026-12-12_page-5.html",
+    "archive/ice_listing/2026-12-12_page-6.html",
+    "archive/ice_listing/2026-12-12_page-7.html",
+    "archive/ice_listing/2026-12-12_page-8.html",
+    "archive/ice_listing/2026-12-12_page-9.html"
+  ],
+  "retrieved": "2026-12-12",
+  "ice_list_updated": "03/23/2026",
+  "standards": {
+    "Family Residential Standards": "https://www.ice.gov/detain/detention-management/family-residential",
+    "2019 NDS": "https://www.ice.gov/detain/detention-management/2019",
+    "2011 PBNDS": "https://www.ice.gov/detain/detention-management/2011"
+  },
+  "duplicates": [],
+  "total_ice_facilities": 163,
+  "last_updated": "2026-12-12",
+  "facility_page_failures": [],
+  "workbook": "data/ice/raw/participatingAgencies_2026-12-12.xlsx",
+  "workbook_url": "https://www.ice.gov/doclib/about/offices/ero/287g/participatingAgencies.xlsx",
+  "workbook_retrieved": "2026-12-12",
+  "spreadsheet_rows": 2864,
+  "by_model": {
+    "JEM": 185,
+    "TFM": 2096,
+    "WSO": 583
+  },
+  "distinct_agencies": 2469,
+  "date_range": [
+    "2019-04-24",
+    "2026-12-12"
+  ],
+  "published": {
+    "url": "https://www.ice.gov/identify-and-arrest/287g",
+    "retrieved": "2026-12-12",
+    "as_of": "2026-12-12 06:45",
+    "total": 2864,
+    "JEM": 185,
+    "WSO": 583,
+    "TFM": 2096,
+    "signed_range": null
+  },
+  "unmatched": 2454,
+  "matched": 15,
+  "map_points": 164,
+  "source_c": [
+    [
+      "https://acso.us/",
+      "2026-12-12"
+    ],
+    [
+      "https://doc.arkansas.gov/correction/facilities/",
+      "2026-12-12"
+    ],
+    [
+      "https://flaglersheriff.com/divisions/court-and-detention/",
+      "2026-12-12"
+    ],
+    [
+      "https://gcdetention.com/",
+      "2026-12-12"
+    ],
+    [
+      "https://jacksoncountyfl.gov/services/correctional-facility/",
+      "2026-12-12"
+    ],
+    [
+      "https://libertycountysheriff.org/jail/",
+      "2026-12-12"
+    ],
+    [
+      "https://miamidade.gov/global/corrections/contact.page",
+      "2026-12-12"
+    ],
+    [
+      "https://occjajail.org/contact",
+      "2026-12-12"
+    ],
+    [
+      "https://teamhcso.com/Home/Locations",
+      "2026-12-12"
+    ],
+    [
+      "https://www.alamancecountync.gov/public_safety/sheriffs_office/detention_center/index.php",
+      "2026-12-12"
+    ],
+    [
+      "https://www.ice.gov/detain/detention-facilities/oldham-county-detention-center",
+      "2026-12-12"
+    ],
+    [
+      "https://www.lcso.org/bureaus/corrections_operations/",
+      "2026-12-12"
+    ],
+    [
+      "https://www.osceola.org/Government/Agencies-and-Departments-Directory/Corrections-Department/Corrections-Department-Contact-Information",
+      "2026-12-12"
+    ],
+    [
+      "https://www.pinellassheriff.gov/InmateInfo",
+      "2026-12-12"
+    ],
+    [
+      "https://www.polksheriff.org/about/departments/department-of-detention/Security-Division",
+      "2026-12-12"
+    ]
+  ],
+  "differences": {
+    "TFM": 0,
+    "JEM": 0,
+    "WSO": 0
+  },
+  "reconciliation": {
+    "TFM": {
+      "matched": 7,
+      "unmatched": 2089
+    },
+    "JEM": {
+      "matched": 4,
+      "unmatched": 181
+    },
+    "WSO": {
+      "matched": 15,
+      "unmatched": 568
+    }
+  }
+}

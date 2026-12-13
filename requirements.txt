@@ -1,0 +1,8 @@
+# Playwright controls the browser. Pin its version so all computers use the same one.
+playwright==1.66.0
+# Fetch public files and read Excel workbooks without installing Excel.
+requests==2.34.2
+# crossref.py reuses requests for Census places. Its other tools come with Python.
+openpyxl==3.1.5
+# Windows may not supply the New York and Zurich time-zone rules used for dates.
+tzdata; sys_platform == "win32"

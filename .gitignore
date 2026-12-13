@@ -1,0 +1,13 @@
+# Keep local Python tools and unfinished writes out of the public archive.
+.venv/
+__pycache__/
+*.tmp
+.DS_Store
+.env
+_site/
+# A large original bundle contains private computer paths and active pages.
+# Keep it for local review, never in a public commit or Pages deployment.
+/legacy/
+/data/legacy/raw/*
+!/data/legacy/raw/SHA256SUMS
+/legacy.zip

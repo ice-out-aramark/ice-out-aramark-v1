@@ -1,0 +1,115 @@
+<!doctype html>
+<!-- The table remains useful even if a map server is unavailable. -->
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Aramark may be serving people detained by ICE | Public records</title>
+<!-- A CDN is a network that delivers shared files. Pin version numbers for repeatable builds. -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="style.css">
+<!-- Load the map library before its clustering extension and our controls. -->
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script defer src="crossref.js"></script>
+</head><body class="ice cross">
+<header><nav aria-label="Main">
+  <a href="index.html">Aramark jobs</a>
+  <a href="facilities.html">ICE facilities</a>
+  <a aria-current="page" href="crossref.html">Where Aramark may be serving ICE detainees</a>
+  <a href="how-to.html">How to build this</a>
+</nav></header>
+<main>
+<!-- Show the narrower ICE count first. This card works independently of map tiles. -->
+<section class="panel" aria-labelledby="cardTitle">
+<h1 id="cardTitle">Aramark sites on ICE's detention facility list</h1>
+<div id="card">Loading the ICE list comparison…</div>
+</section>
+<!-- A live region lets assistive technology announce a filter without re-reading the page. -->
+<p id="notice" role="status" aria-live="polite" aria-atomic="true"></p>
+<!-- Explain the evidence tier (strength category) before readers see broader results. -->
+<section class="panel">
+<h2>How to read this page</h2>
+<!-- The capture date describes the copy, not the duration of a contract. -->
+<!-- A note records someone else's observation, not text we can quote ourselves. -->
+<p>“Archived posting” means a saved copy supports the name. “Researcher note, no archived copy” means the researcher reported the name in the title or posting, but we cannot check that text here. “Location only” is a place lead, not an identification. The spreadsheet checked listings on 2026-10-22, not today.</p>
+<p>“Legacy import” means a copy from the earlier project. A legacy posting or researcher note alone never qualifies as documented food service.</p>
+<!-- Make the difference between an unidentified job and a conflicting name explicit. -->
+<p>A named workplace takes priority over a shared town or a short distance. For example, a job naming Arapahoe Justice Complex is not evidence for the Denver Contract Detention Facility. Use “Earlier links” to inspect excluded comparisons and why they changed.</p>
+<p>Where Aramark may be serving people detained by ICE is a research question. A posting shows hiring for correctional work in a place, not which agency’s prisoners eat the food. Some roles involve commissary sales rather than meals. A 287(g) agreement links ICE to an agency, not to everyone in a jail.</p>
+<ol>
+<li><b>Documented:</b> a dated public source identifies Aramark food service at a site named in the posting. This may be historical, not current.</li>
+<li><b>Posting names facility:</b> a name, alias or sheriff’s office appears in the posting. Check approximate matches and shared agencies.</li>
+<li><b>Same place:</b> only the city and state or county and state agree. The posting may name another institution.</li>
+<li><b>Nearby:</b> distance from a town’s representative point, not a work address. Open the separate Nearby view to see these leads.</li>
+</ol>
+<p>“Needs review” flags possible confusion, including cities with multiple facilities. Open the evidence before citing a lead. <a href="data/crossref/matching_notes.md">Read the matching rules</a>.</p>
+<!-- This separate table shows possible names without counting them as evidence. -->
+<details id="aliasPanel">
+<summary>Review facility names and possible matches</summary>
+<p>A verified alias is another name for a facility, not proof of an Aramark contract. The review covers names left unresolved by the spreadsheet import. A job may still have separate evidence in the main table.</p>
+<p><a href="data/crossref/ALIAS_REVIEW.md">Before-and-after report</a> · <a download href="data/crossref/alias_review.csv">Download the full review (CSV)</a></p>
+<div class="line">
+<label>Decision<select id="aliasStatus"><option>Needs review</option><option>Verified alias</option><option>Insufficient evidence</option><option>No candidate in register</option><option value="">All decisions</option></select></label>
+<label>Search names, towns or job IDs<input type="search" id="aliasQuery"></label>
+</div>
+<p role="status" id="aliasCount">Loading decisions…</p>
+<div class="scroll" role="region" aria-label="Facility name decisions" tabindex="0">
+<table id="aliasTable"><thead><tr><th scope="col">Spreadsheet name and jobs</th><th scope="col">Decision</th><th scope="col">Facilities checked and public sources</th></tr></thead><tbody></tbody></table>
+</div>
+</details>
+</section>
+<!-- These counts include 287(g)-only sites and are not the top card's denominator. -->
+<h2>All linked facilities</h2>
+<div id="metrics" class="totals"></div>
+<p id="failure" role="alert"></p>
+<!-- Native buttons, search and selection fields support both mouse and keyboard. -->
+<section id="results" tabindex="-1" aria-label="Explore leads">
+<div class="line" id="views">
+<button aria-pressed="true" id="mainView">Tiers 1 to 3</button>
+<button aria-pressed="false" id="near">Nearby · Tier 4</button>
+<button aria-pressed="false" id="past">Earlier links</button>
+<button id="reset">Clear filters</button>
+</div>
+<div class="panel"><div id="filters">
+<label>Search<input type="search" id="query" placeholder="Site, job, agency"></label>
+<label>Facility state<select id="state"></select></label>
+<label>Evidence tier<select id="tier"></select></label>
+<label>Source type<select id="source"></select></label>
+<label>287(g) model<select id="model"></select></label>
+<label>Job status<select id="status"></select></label>
+<label>Needs review<select id="review"></select></label>
+</div></div>
+<p id="count" role="status"></p>
+<!-- Old comparisons remain auditable but must not look like active evidence. -->
+<p id="historyNotice" class="flag" hidden>These are earlier comparisons, not current leads. Their original tiers are shown for context. They do not count toward the ICE list or appear on the map.</p>
+<!-- Marker numbers and shapes repeat the labels, not just their colors. -->
+<div class="legend" id="key"></div>
+<div id="map" role="region" aria-label="Facilities with matching jobs"></div>
+<p id="mapnote"></p>
+<!-- Column buttons are created from the same definitions as the cells. -->
+<h2>Facilities</h2>
+<p>Counts and strongest evidence reflect visible pairs. Open a posting list for the underlying records. Select a site name to locate it on the map.</p>
+<div class="scroll" role="region" aria-label="Facility rows" tabindex="0"><table id="sites"><thead></thead><tbody></tbody></table></div>
+<h2>Job and facility pairs</h2>
+<p>A job can appear more than once. Select a column heading to sort. Download <a href="data/crossref/current_matches.csv">current leads</a> or <a href="data/crossref/excluded_matches.csv">excluded comparisons with reasons</a>.</p>
+<div class="scroll" role="region" aria-label="Individual leads" tabindex="0"><table id="pairs"><thead></thead><tbody></tbody></table></div>
+</section>
+<!-- Keep failures and unknowns visible even when filters are active. -->
+<section class="panel"><h2>Limits and gaps</h2>
+<!-- Explain why a historical yes or no is not a current listing check. -->
+<p>For a researcher note with no archived copy, the original link may be offline. The 2026-10-22 observation does not show when a job opened or closed. Researcher flags never determine ICE listing or agreement status. See the <a href="data/legacy/PRIOR_POSTINGS_REPORT.md">researcher list report</a> and <a href="data/legacy/facility_crosswalk.json">facility comparisons</a>.</p>
+<!-- A listing can have several earlier titles or locations. -->
+<p>Archived jobs may no longer be online. Compare the capture date shown with each piece of evidence to the dates of any documents. We searched saved versions, not the live careers site, during the <a href="data/legacy/IMPORT_REPORT.md">legacy import</a>.</p>
+<p>Hiring does not prove a contract or service to ICE detainees. Many correctional jobs concern county jails that may or may not hold anyone in ICE custody at a given time. ICE and 287(g) lists change. Some contracts are not public. A dated document does not establish continuing service. Missing coordinates, incomplete agency links, town spelling and unavailable postings can hide leads.</p>
+<!-- Some government pages move. Keep the cited excerpts available for comparison. -->
+<p>External pages can move or block automated requests. If a link fails, use the dated posting copies, <a href="data/ice/link_evidence.json">saved agency excerpts</a> or <a href="data/ice/matching_notes.md">agency source notes</a>. Recheck the original before citing it.</p>
+<div id="gaps"></div>
+</section>
+<!-- Offer original machine-readable data so readers can reproduce the totals. -->
+<h2>Downloads</h2>
+<p id="downloads"></p>
+</main>
+<footer>Compare <a href="index.html">Aramark postings</a> with <a href="facilities.html">facility sources</a>. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</footer>
+</body></html>

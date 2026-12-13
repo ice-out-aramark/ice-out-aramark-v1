@@ -1,0 +1,72 @@
+<!doctype html>
+<!-- The page supplies structure; style.css supplies appearance and app.js supplies behavior. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aramark | Correctional Facilities Job Archive</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- defer waits until the controls below exist before running our instructions. -->
+  <script defer src="app.js"></script>
+</head>
+<body>
+<!-- aria-current tells a screen reader which page is open. -->
+<header><nav aria-label="Main">
+  <a aria-current="page" href="index.html">Aramark jobs</a>
+  <a href="facilities.html">ICE facilities</a>
+  <a href="crossref.html">Where Aramark may be serving ICE detainees</a>
+  <a href="how-to.html">How to build this</a>
+</nav></header>
+<main>
+  <!-- Keep the date and the two kinds of download near the archive title. -->
+  <h1>Correctional Facilities Job Archive</h1>
+  <div class="line"><span id="date">Loading register…</span>
+    <div class="line"><a class="action" download href="data/jobs.csv">↓ CSV</a>
+      <a class="action" download href="data/jobs.json">↓ JSON</a></div></div>
+  <!-- Labels stay visible when someone types. Native menus work with a keyboard. -->
+  <section class="panel line" aria-label="Filter postings">
+    <label class="wide">Search jobs<input id="query" type="search" placeholder="Title, facility, city or ID"></label>
+    <!-- A named workplace is separate from a geographic lead in the ICE table. -->
+    <label>Facility name<select id="named"><option value="">All jobs</option>
+      <option value="yes">Name found</option><option value="title">In title</option>
+      <option value="posting">In posting text</option><option value="no">No name found</option></select></label>
+    <label>State<select id="state"><option value="">All states</option></select></label>
+    <!-- Origin means how we first obtained this record, not its current status. -->
+    <label>Origin<select id="origin"><option value="">All origins</option>
+      <option>live scrape</option><option>legacy import</option><option>researcher list</option></select></label>
+    <!-- A web address alone is not a saved copy. Let readers select either format. -->
+    <label>Archive<select id="archive"><option value="">All formats</option>
+      <option>HTML + PDF</option><option>HTML only</option><option>PDF only</option><option>no archived copy</option></select></label>
+    <label>Status<select id="status"><option value="">All statuses</option>
+      <option>listed</option><option>no longer listed</option></select></label>
+    <button id="reset">Reset</button>
+  </section>
+  <!-- Announce changes to readers who cannot see the results refresh. -->
+  <p id="count" role="status"></p>
+  <!-- Explain what an empty cell means without implying that no site exists. -->
+  <p class="nameNote">Detention center names come from the job title or saved posting, not from a nearby address. A blank means no name was identified. Open a title to check the wording.</p>
+  <div class="scroll" tabindex="0" role="region" aria-label="Job records, scroll across for dates and links">
+    <table><caption>Choose a title for evidence and saved copies. Researcher-only statuses are observations from 2026-10-22, not current checks. <a href="data/legacy/PRIOR_POSTINGS_REPORT.md">Researcher list report</a> · <a href="data/legacy/IMPORT_REPORT.md">Legacy import report</a></caption>
+      <thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table>
+  </div>
+  <!-- A dialog keeps keyboard focus inside the viewer until Escape or Close. -->
+  <dialog id="viewer" aria-labelledby="title">
+    <div class="line"><h2 id="title"></h2><button id="close" autofocus>Close</button></div>
+    <!-- Show the source even when the researcher has no saved posting. -->
+    <!-- Show only the wording for the selected version, not a different capture. -->
+    <div id="workplace" aria-live="polite"></div>
+    <div id="provenance"></div>
+    <div class="line" id="copyControls">
+      <label>Snapshot<select id="version"></select></label>
+      <button id="html">HTML</button><button id="pdf">PDF</button>
+      <a id="open" target="_blank" rel="noopener">Open in new tab</a>
+      <a id="download" download>Download PDF</a>
+    </div>
+    <!-- Report absent formats instead of opening a blank frame. -->
+    <p id="missingCopy" role="status"></p>
+    <!-- An iframe is a window onto a second document inside this one. -->
+    <iframe id="frame" title="Saved posting"></iframe>
+  </dialog>
+</main>
+<footer>The separate ICE register uses <a href="facilities.html#credits">public sources with retrieval dates</a>.</footer>
+</body></html>

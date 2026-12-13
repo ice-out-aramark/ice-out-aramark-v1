@@ -1,0 +1,610 @@
+{
+  "total_ice_listed_facilities": 163,
+  "aramark_sites_count": 16,
+  "no_copy_count": 4,
+  "notes_only_count": 1,
+  "counts_by_tier": {
+    "1": 6,
+    "2": 2,
+    "3": 8
+  },
+  "counts_by_state": {
+    "CA": 1,
+    "FL": 3,
+    "GA": 1,
+    "IA": 1,
+    "IN": 2,
+    "KY": 1,
+    "ME": 1,
+    "NY": 1,
+    "OH": 2,
+    "PA": 1,
+    "SD": 1,
+    "WI": 1
+  },
+  "states": [
+    "CA",
+    "FL",
+    "GA",
+    "IA",
+    "IN",
+    "KY",
+    "ME",
+    "NY",
+    "OH",
+    "PA",
+    "SD",
+    "WI"
+  ],
+  "sites": [
+    {
+      "facility_id": "ab0ff2ca9b89d596",
+      "name": "Miami Correctional Facility (MCF)",
+      "operator_name": "Indiana Department of Corrections",
+      "city": "Bunker Hill",
+      "state": "IN",
+      "source_type": [
+        "ICE list",
+        "287(g) jail"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 1,
+      "evidence_label": "Documented",
+      "posting_count": 2,
+      "listed_count": 1,
+      "job_ids": [
+        "673140",
+        "692732"
+      ],
+      "evidence_url": "https://www.govinfo.gov/content/pkg/USCOURTS-insd-1_09-cv-00815/pdf/USCOURTS-insd-1_09-cv-00815-0.pdf",
+      "needs_review": false,
+      "legacy_only": false,
+      "evidence_basis": "archived posting text",
+      "researcher_note": "",
+      "no_copy": false,
+      "notes_only": false,
+      "review_reasons": [],
+      "legacy_count": 1,
+      "snapshot_date": "2026-12-12",
+      "snapshot_source": "live scrape",
+      "latitude": 40.642926907411,
+      "longitude": -86.139331599921
+    },
+    {
+      "facility_id": "afd98336de932a1a",
+      "name": "Two Bridges Regional Jail",
+      "operator_name": "Lincoln and Sagadahoc Counties",
+      "city": "Wiscasset",
+      "state": "ME",
+      "source_type": [
+        "ICE list"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 1,
+      "evidence_label": "Documented",
+      "posting_count": 1,
+      "listed_count": 1,
+      "job_ids": [
+        "689132"
+      ],
+      "evidence_url": "https://www.maine.gov/dafs/bablo/sites/maine.gov.corrections/files/boc/BOCAnnReport.pdf",
+      "needs_review": false,
+      "legacy_only": false,
+      "evidence_basis": "archived posting text",
+      "researcher_note": "",
+      "no_copy": false,
+      "notes_only": false,
+      "review_reasons": [],
+      "legacy_count": 0,
+      "snapshot_date": "2026-12-12",
+      "snapshot_source": "live scrape",
+      "latitude": 43.978258810225,
+      "longitude": -69.706267161696
+    },
+    {
+      "facility_id": "ce17e5d34c63721a",
+      "name": "Butler County Sheriff’s Office",
+      "operator_name": "Butler County Sheriff’s Office",
+      "city": "Hamilton",
+      "state": "OH",
+      "source_type": [
+        "ICE list",
+        "287(g) jail"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 1,
+      "evidence_label": "Documented",
+      "posting_count": 2,
+      "listed_count": 1,
+      "job_ids": [
+        "671707",
+        "687659"
+      ],
+      "evidence_url": "https://www.ice.gov/doclib/facilityInspections/butlerCoOH_CL_01-21-2021.pdf",
+      "needs_review": false,
+      "legacy_only": false,
+      "evidence_basis": "archived posting text",
+      "researcher_note": "",
+      "no_copy": false,
+      "notes_only": false,
+      "review_reasons": [],
+      "legacy_count": 1,
+      "snapshot_date": "2026-12-12",
+      "snapshot_source": "live scrape",
+      "latitude": 39.389827686635,
+      "longitude": -84.55554378082
+    },
+    {
+      "facility_id": "4cc8415ac0639e18",
+      "name": "Corrections Center of Northwest Ohio (CCNO)",
+      "operator_name": "Five member counties (joint owners and operators)",
+      "city": "Stryker",
+      "state": "OH",
+      "source_type": [
+        "ICE list"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 1,
+      "evidence_label": "Documented",
+      "posting_count": 4,
+      "listed_count": 1,
+      "job_ids": [
+        "675512",
+        "680937",
+        "682596",
+        "692133"
+      ],
+      "evidence_url": "https://ccnoregionaljail.org/Home/GetAccFile/1000",
+      "needs_review": false,
+      "legacy_only": false,
+      "evidence_basis": "archived posting text",
+      "researcher_note": "",
+      "no_copy": false,
+      "notes_only": false,
+      "review_reasons": [],
+      "legacy_count": 2,
+      "snapshot_date": "2026-12-12",
+      "snapshot_source": "live scrape",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "facility_id": "54e6755282be233d",
+      "name": "Clinton County Correctional Facility",
+      "operator_name": "Clinton County Prison Board",
+      "city": "McElhattan",
+      "state": "PA",
+      "source_type": [
+        "ICE list"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 1,
+      "evidence_label": "Documented",
+      "posting_count": 3,
+      "listed_count": 3,
+      "job_ids": [
+        "685565",
+        "685569",
+        "688036"
+      ],
+      "evidence_url": "https://www.clintoncountypa.gov/home/showpublisheddocument/8731/639034577614070000",
+      "needs_review": false,
+      "legacy_only": false,
+      "evidence_basis": "archived posting text",
+      "researcher_note": "In job title.",
+      "no_copy": false,
+      "notes_only": false,
+      "review_reasons": [],
+      "legacy_count": 0,
+      "snapshot_date": "2026-12-12",
+      "snapshot_source": "live scrape",
+      "latitude": 41.1511182,
+      "longitude": -77.3493663
+    },
+    {
+      "facility_id": "0917849f152c2b1d",
+      "name": "Dodge Detention Facility",
+      "operator_name": "Dodge County Sheriff's Office",
+      "city": "Juneau",
+      "state": "WI",
+      "source_type": [
+        "ICE list",
+        "287(g) jail"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 1,
+      "evidence_label": "Documented",
+      "posting_count": 4,
+      "listed_count": 2,
+      "job_ids": [
+        "672584",
+        "679250",
+        "689277",
+        "691785"
+      ],
+      "evidence_url": "https://www.ice.gov/doclib/facilityInspections/dodgeCoDetFac_CL_04_18_2019.pdf",
+      "needs_review": false,
+      "legacy_only": false,
+      "evidence_basis": "archived posting text",
+      "researcher_note": "",
+      "no_copy": false,
+      "notes_only": false,
+      "review_reasons": [],
+      "legacy_count": 2,
+      "snapshot_date": "2026-12-12",
+      "snapshot_source": "live scrape",
+      "latitude": 43.408090326284,
+      "longitude": -88.706638011802
+    },
+    {
+      "facility_id": "4fb59c368b1e8ef5",
+      "name": "Mesa Verde ICE Processing Center",
+      "operator_name": "The GEO Group, Inc.",
+      "city": "Bakersfield",
+      "state": "CA",
+      "source_type": [
+        "ICE list"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 2,
+      "evidence_label": "Posting names facility",
+      "posting_count": 1,
+      "listed_count": 0,
+      "job_ids": [
+        "668925"
+      ],
+      "evidence_url": "https://careers.aramark.com/job/commissary-delivery-rep-usg-uscs-mesa-verde/bakersfield-ca/668925/",
+      "needs_review": true,
+      "legacy_only": false,
+      "evidence_basis": "researcher note",
+      "researcher_note": "In job title.",
+      "no_copy": true,
+      "notes_only": true,
+      "review_reasons": [
+        "Delivery or commissary work does not establish meal service"
+      ],
+      "legacy_count": 0,
+      "snapshot_date": "",
+      "snapshot_source": "researcher list",
+      "latitude": 35.380568998442,
+      "longitude": -119.006105283205
+    },
+    {
+      "facility_id": "119df921482a3ce9",
+      "name": "Orange County Jail",
+      "operator_name": "Orange County",
+      "city": "Goshen",
+      "state": "NY",
+      "source_type": [
+        "ICE list"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 2,
+      "evidence_label": "Posting names facility",
+      "posting_count": 5,
+      "listed_count": 2,
+      "job_ids": [
+        "670652",
+        "677073",
+        "677074",
+        "682554",
+        "690973"
+      ],
+      "evidence_url": "archive/html/677074_2026-10-03.html",
+      "needs_review": false,
+      "legacy_only": false,
+      "evidence_basis": "archived posting text",
+      "researcher_note": "",
+      "no_copy": false,
+      "notes_only": false,
+      "review_reasons": [],
+      "legacy_count": 2,
+      "snapshot_date": "2026-10-03",
+      "snapshot_source": "legacy import",
+      "latitude": 41.404979954641,
+      "longitude": -74.356839128624
+    },
+    {
+      "facility_id": "733217afacaaca91",
+      "name": "FDC Miami",
+      "operator_name": "Federal Bureau of Prisons",
+      "city": "Miami",
+      "state": "FL",
+      "source_type": [
+        "ICE list"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 3,
+      "evidence_label": "Same place",
+      "posting_count": 1,
+      "listed_count": 0,
+      "job_ids": [
+        "672111"
+      ],
+      "evidence_url": "archive/html/672111_2026-10-03.html",
+      "needs_review": true,
+      "legacy_only": true,
+      "evidence_basis": "location only",
+      "researcher_note": "",
+      "no_copy": false,
+      "notes_only": false,
+      "review_reasons": [
+        "Place alone does not identify this ICE-listed workplace",
+        "Multiple facilities in the same city"
+      ],
+      "legacy_count": 1,
+      "snapshot_date": "2026-10-03",
+      "snapshot_source": "legacy import",
+      "latitude": 25.778061429076,
+      "longitude": -80.193451213357
+    },
+    {
+      "facility_id": "ab149f45f8ab0044",
+      "name": "Krome North Service Processing Center",
+      "operator_name": "U.S. Immigration and Customs Enforcement (ICE), through ICE officers and contract employees",
+      "city": "Miami",
+      "state": "FL",
+      "source_type": [
+        "ICE list"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 3,
+      "evidence_label": "Same place",
+      "posting_count": 1,
+      "listed_count": 0,
+      "job_ids": [
+        "672111"
+      ],
+      "evidence_url": "archive/html/672111_2026-10-03.html",
+      "needs_review": true,
+      "legacy_only": true,
+      "evidence_basis": "location only",
+      "researcher_note": "",
+      "no_copy": false,
+      "notes_only": false,
+      "review_reasons": [
+        "Place alone does not identify this ICE-listed workplace",
+        "Multiple facilities in the same city"
+      ],
+      "legacy_count": 1,
+      "snapshot_date": "2026-10-03",
+      "snapshot_source": "legacy import",
+      "latitude": 25.753433183772,
+      "longitude": -80.489710895866
+    },
+    {
+      "facility_id": "050a77ab4f220212",
+      "name": "Liberty County Sheriff’s Office",
+      "operator_name": "Liberty County Sheriff's Office",
+      "city": "Bristol",
+      "state": "FL",
+      "source_type": [
+        "ICE list",
+        "287(g) jail"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 3,
+      "evidence_label": "Same place",
+      "posting_count": 1,
+      "listed_count": 0,
+      "job_ids": [
+        "670835"
+      ],
+      "evidence_url": "https://careers.aramark.com/job/food-service-director/bristol-fl/670835/",
+      "needs_review": true,
+      "legacy_only": false,
+      "evidence_basis": "location only",
+      "researcher_note": "",
+      "no_copy": true,
+      "notes_only": false,
+      "review_reasons": [
+        "Place alone does not identify this ICE-listed workplace",
+        "Multiple facilities in the same city"
+      ],
+      "legacy_count": 0,
+      "snapshot_date": "",
+      "snapshot_source": "researcher list",
+      "latitude": 30.432986809301,
+      "longitude": -84.969168308001
+    },
+    {
+      "facility_id": "77770b2329a8897b",
+      "name": "FCI Atlanta",
+      "operator_name": "Federal Bureau of Prisons",
+      "city": "Atlanta",
+      "state": "GA",
+      "source_type": [
+        "ICE list"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 3,
+      "evidence_label": "Same place",
+      "posting_count": 1,
+      "listed_count": 1,
+      "job_ids": [
+        "666563"
+      ],
+      "evidence_url": "https://careers.aramark.com/job/food-service-worker/atlanta-ga/666563/",
+      "needs_review": true,
+      "legacy_only": false,
+      "evidence_basis": "location only",
+      "researcher_note": "",
+      "no_copy": true,
+      "notes_only": false,
+      "review_reasons": [
+        "Place alone does not identify this ICE-listed workplace",
+        "Multiple facilities in the same city"
+      ],
+      "legacy_count": 0,
+      "snapshot_date": "",
+      "snapshot_source": "researcher list",
+      "latitude": 33.713745957307,
+      "longitude": -84.368562155979
+    },
+    {
+      "facility_id": "1b8938b6f7ae7c88",
+      "name": "Pottawattamie County Jail",
+      "operator_name": "Pottawattamie County Sheriff's Office",
+      "city": "Council Bluffs",
+      "state": "IA",
+      "source_type": [
+        "ICE list"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 3,
+      "evidence_label": "Same place",
+      "posting_count": 2,
+      "listed_count": 1,
+      "job_ids": [
+        "680524",
+        "688138"
+      ],
+      "evidence_url": "archive/html/680524_2026-10-04.html",
+      "needs_review": true,
+      "legacy_only": false,
+      "evidence_basis": "location only",
+      "researcher_note": "",
+      "no_copy": false,
+      "notes_only": false,
+      "review_reasons": [
+        "Place alone does not identify this ICE-listed workplace",
+        "Unresolved researcher name. This is not a verified building match.",
+        "Council Blfs means Council Bluffs. The title names a county, not a jail."
+      ],
+      "legacy_count": 1,
+      "snapshot_date": "2026-10-04",
+      "snapshot_source": "legacy import",
+      "latitude": 41.284235081166,
+      "longitude": -95.864049229712
+    },
+    {
+      "facility_id": "3e86b0f413d3b8ac",
+      "name": "Clark County Jail",
+      "operator_name": "Clark County Sheriff's Office",
+      "city": "Jeffersonville",
+      "state": "IN",
+      "source_type": [
+        "ICE list"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 3,
+      "evidence_label": "Same place",
+      "posting_count": 1,
+      "listed_count": 0,
+      "job_ids": [
+        "666723"
+      ],
+      "evidence_url": "https://careers.aramark.com/job/corrections-oversight-worker-clark-county-jail/jeffersonville-in/666723/",
+      "needs_review": true,
+      "legacy_only": false,
+      "evidence_basis": "location only",
+      "researcher_note": "",
+      "no_copy": true,
+      "notes_only": false,
+      "review_reasons": [
+        "Place alone does not identify this ICE-listed workplace",
+        "Location only; check the researcher-supplied site or role",
+        "Check for a different institution or role"
+      ],
+      "legacy_count": 0,
+      "snapshot_date": "",
+      "snapshot_source": "researcher list",
+      "latitude": 38.276762734924,
+      "longitude": -85.737295603149
+    },
+    {
+      "facility_id": "a04d1fcffb3517bd",
+      "name": "Oldham County Detention Center",
+      "operator_name": "Oldham County Jailer, Jeff Tindle",
+      "city": "LaGrange",
+      "state": "KY",
+      "source_type": [
+        "ICE list",
+        "287(g) jail"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 3,
+      "evidence_label": "Same place",
+      "posting_count": 2,
+      "listed_count": 0,
+      "job_ids": [
+        "670453",
+        "676187"
+      ],
+      "evidence_url": "archive/html/670453_2026-10-03.html",
+      "needs_review": true,
+      "legacy_only": true,
+      "evidence_basis": "location only",
+      "researcher_note": "",
+      "no_copy": false,
+      "notes_only": false,
+      "review_reasons": [
+        "Place alone does not identify this ICE-listed workplace"
+      ],
+      "legacy_count": 2,
+      "snapshot_date": "2026-10-03",
+      "snapshot_source": "legacy import",
+      "latitude": 38.389282772272,
+      "longitude": -85.42174245618
+    },
+    {
+      "facility_id": "5d0a4706ae12129b",
+      "name": "Pennington County Jail",
+      "operator_name": "Pennington County",
+      "city": "Rapid City",
+      "state": "SD",
+      "source_type": [
+        "ICE list",
+        "287(g) jail"
+      ],
+      "status": "listed",
+      "on_ice_list": true,
+      "best_tier": 3,
+      "evidence_label": "Same place",
+      "posting_count": 1,
+      "listed_count": 0,
+      "job_ids": [
+        "670061"
+      ],
+      "evidence_url": "archive/html/670061_2026-10-03.html",
+      "needs_review": true,
+      "legacy_only": true,
+      "evidence_basis": "location only",
+      "researcher_note": "",
+      "no_copy": false,
+      "notes_only": false,
+      "review_reasons": [
+        "Place alone does not identify this ICE-listed workplace",
+        "Multiple facilities in the same city"
+      ],
+      "legacy_count": 1,
+      "snapshot_date": "2026-10-03",
+      "snapshot_source": "legacy import",
+      "latitude": 44.079035865965,
+      "longitude": -103.221540780231
+    }
+  ],
+  "share": 10,
+  "last_updated": "2026-12-13",
+  "ice_updated": "03/23/2026",
+  "jobs_retrieved": "2026-12-12",
+  "ice_retrieved": "2026-12-12",
+  "needs_review_count": 9,
+  "legacy_only_count": 4,
+  "caveat": "These are leads: even a food contract or a job in the same town does not establish whose meals Aramark prepared or whether anyone in ICE custody ate them."
+}

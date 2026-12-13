@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- The table remains useful even if a map server is unavailable. -->
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICE detention facilities | Public records</title>
+<!-- A CDN is a network that delivers shared files. Pin version numbers for repeatable builds. -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="style.css">
+<!-- Load the map library before its clustering extension and our controls. -->
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script defer src="facilities.js"></script>
+</head><body class="ice">
+<header><nav aria-label="Main">
+  <a href="index.html">Aramark jobs</a>
+  <a aria-current="page" href="facilities.html">ICE facilities</a>
+  <a href="crossref.html">Where Aramark may be serving ICE detainees</a>
+  <a href="how-to.html">How to build this</a>
+</nav></header>
+<main>
+<h1>ICE detention facilities</h1>
+<!-- Lead with the scope distinction so an agreement is not confused with actual detention. -->
+<p id="updated" role="status">Loading public records…</p>
+<p>ICE lists detention sites. A 287(g) agreement names an agency, not necessarily a jail. A verified jail link does not prove ICE placement, current occupancy or an Aramark contract.</p>
+<div class="line">
+  <div role="group" aria-label="Choose a register">
+    <button id="sites" aria-pressed="true">Facilities</button>
+    <button id="missing" aria-pressed="false">Unmatched agencies</button>
+  </div>
+  <a href="#downloads">Downloads &amp; sources ↓</a>
+</div>
+<!-- Permanent labels make the filters understandable without placeholder text. -->
+<section class="panel" aria-label="Search and filter">
+  <label>Search<input id="find" type="search" placeholder="Facility, address, operator or agency"></label>
+  <div id="filters"></div>
+  <button id="clear">Reset filters</button>
+</section>
+<p id="summary" role="status"></p>
+<section id="atlas" aria-label="Map and legend">
+  <!-- Markers use letters as well as color; provide a way past the map for keyboards. -->
+  <div class="line"><div class="legend"><span><b class="pin I">I</b> ICE list</span>
+  <span><b class="pin J">J</b> 287(g) jail</span><span><b class="pin B">B</b> Both</span></div>
+  <a href="#results">Skip map to table</a></div>
+  <div id="map" aria-label="Facility map"></div>
+  <p id="mapnote">Numbers group nearby buildings. Select a group to zoom in.</p>
+</section>
+<!-- One accessible table serves both panels. JavaScript creates scoped headings. -->
+<div id="results" class="scroll" tabindex="0" role="region" aria-label="Matching records">
+  <table><caption id="caption"></caption><thead><tr id="columns"></tr></thead><tbody id="body"></tbody></table>
+</div>
+<!-- Use native disclosure controls so keyboard users can expand long evidence lists. -->
+<h2>Source check</h2>
+<section id="check" class="panel"></section>
+<h2>Limits and gaps</h2>
+<section id="limits"></section>
+<h2 id="downloads">Downloads &amp; sources</h2>
+<div class="line">
+  <a download class="action" href="data/ice/facilities.csv">Facilities CSV</a>
+  <a download class="action" href="data/ice/facilities.json">Facilities JSON</a>
+  <a download class="action" href="data/ice/facilities.geojson">GeoJSON</a>
+  <a download class="action" href="data/ice/287g_agreements.csv">Agreements CSV</a>
+  <a download class="action" href="data/ice/287g_agreements.json">Agreements JSON</a>
+</div>
+<p id="raw"></p>
+<p><a href="data/ice/source_check.json">Count audit</a> · <a href="data/ice/matching_notes.md">Matching rules</a> · <a href="data/ice/287g_unmatched_agencies.json">Unmatched data</a></p>
+</main>
+<footer>Public sources only.
+<div id="credits"></div></footer></body></html>

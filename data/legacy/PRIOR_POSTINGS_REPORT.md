@@ -1,0 +1,1399 @@
+# Earlier Aramark job postings | 2026-12-13
+
+The [original spreadsheet](prior_postings.csv) supplied 870 rows. Added **259**, merged **611** and skipped **0**. Merge means adding the researcher's facts to an existing job, not replacing the job. The [row log](prior_postings_import_log.json) records every action.
+
+The register now has 1245 jobs: 986 with saved copies and 259 without. Among the 870 spreadsheet jobs, 611 have copies, 259 do not and 586 were reported listed on 2026-10-22. These are historical observations, not a live check. No posting page was requested.
+
+The earlier import already contributed 455 jobs with origin “legacy import”. 512 spreadsheet IDs occur in the earlier bundle log and 512 have local originals. Their registered copies were reused. No new HTML or PDF was created.
+
+## How to run this from the project folder
+
+Use the project with its existing Python installation, register, ICE data and archive. Save the unchanged comma-separated table (CSV) as data/legacy/prior_postings.csv. In the terminal, the window where you type commands, enter each line and press Enter:
+
+1. `python -m pip install -r requirements.txt` installs the libraries. Expect “Successfully installed” or “Requirement already satisfied”.
+2. `python import_prior_postings.py` adds the rows and rebuilds the comparison using local copies and, if needed, public Census town coordinates. Expect 870 rows and 1245 jobs on first import, or “Already imported” in a checkout with this report.
+3. `python import_prior_postings.py` a second time should say “No changes.” This is called idempotent: repeating the command adds nothing.
+4. `python check_crossref.py` checks the totals. Expect five numbered checks ending with agreement between the spreadsheet and map.
+5. `python -m http.server 8000` starts a local web server. Expect “Serving HTTP”. Open localhost:8000 in your browser, select researcher list and no archived copy, then choose a title. You should see its source and observation, not an empty document. Press Ctrl+C in the terminal to stop.
+
+## What each column means
+
+- job_id is the primary key, the unique text label. Its number must end the url, saved as posting_url, which may now be offline.
+- title, city and state supply the job title and place. Trim outer spaces and standardize state codes. Keep existing values and dates. Missing first_seen means no capture date.
+- facility and type are researcher_facility_name and researcher_facility_type, not facts read from Aramark. facility_id becomes legacy_facility_id only. It groups spreadsheet rows, never government records.
+- status_287g becomes researcher_287g_note. Compare to [active agreements](../ice/287g_agreements.json) through [documented facility links](../ice/agency_facility_links.json). Compare ice_detention_facility, saved as researcher_ice_listed, only with the [official-source register](../ice/facilities.json). Neither note assigns an ICE tag.
+- live_on_2026_10_22 is a listed or not-listed observation on 2026-10-22. For a job without a later check the status reflects that date only. Last observed listed means the latest positive sighting, never a guessed removal date.
+- source, how_known and comment are copied unchanged into legacy_source, legacy_how_known and legacy_comment. This is provenance: who supplied each claim and why.
+
+## Facility comparisons
+
+568 distinct spreadsheet site IDs, including placeholders. 67 matched: 66 exact and 1 approximate. 3 groups need review, including 3 accepted matches. 501 have no match. In the [crosswalk](facility_crosswalk.json), null means no accepted identifier. The 25 corporate rows without a site ID remain jobs, not a fabricated site.
+
+Ignore punctuation and case and expand common abbreviations. Require the same state and a unique normalized name, preferring the same town. An approximate match needs the same town, first word and word count, plus at least 94% similarity using Python's SequenceMatcher (shared letter sequences). Flag every approximate match. Check the named operator and linked agencies separately. A sheriff or prison department alone cannot identify a particular building.
+
+Title and posting notes can support Tier 2 only through a matched site. A copy must itself confirm the name to be called posting evidence. Location alone is Tier 3; nearby places are Tier 4. Blank, unidentified and unrecognized methods supply no name evidence. “In job description.” was not one of the approved methods. Existing archived evidence remains independent. A spreadsheet cannot establish a contract.
+
+## Before and after
+
+A separate, dated researcher import event follows the existing daily entry in the [card history](../crossref/ice_list_summary_history.json). The original daily count remains unchanged. Sites without a copy include location-only leads. The narrower notes-only count excludes location evidence.
+
+| Measure | Before | After |
+|---|---:|---:|
+| Tier 1 | 33 | 33 |
+| Tier 2 | 143 | 157 |
+| Tier 3 | 478 | 563 |
+| Tier 4 | 1033 | 1146 |
+| Top-card sites | 23 | 27 |
+| Top-card sites without a copy | 0 | 4 |
+| Top-card sites supported only by researcher notes | 0 | 0 |
+
+## How known, all distinct values (5)
+
+- In job title.: 243
+- (blank): 594
+- Only facility in job location.: 7
+- In job posting.: 23
+- In job description.: 3
+
+## Skipped rows (0)
+
+None.
+
+## Duplicate IDs and conflicts (0)
+
+None.
+
+## ICE disagreements or positive flags without confirmation (5)
+
+- 668925 · f086 · USCS - MESA VERDE: spreadsheet True; register no verified match
+- 671707 · f176 · Butler County: spreadsheet True; register no verified match
+- 672584 · f195 · Dodge County Jail: spreadsheet True; register no verified match
+- 679250 · f195 · Dodge County Jail: spreadsheet True; register no verified match
+- 680524 · f469 · Pottawattamie County: spreadsheet True; register no verified match
+
+## 287(g) differences at matched sites, not proof of countywide absence (1)
+
+- 676800 · f321 · Morgan County Correctional Complex: county_sheriff; register: state_doc (Tennessee Department of Corrections)
+
+## Accepted matches to review (3)
+
+- f005 · James Crabtree Corrections Center · James Crabtree Correctional Center, Helena, OK. Town agrees. Operator: Oklahoma Department of Corrections
+- f248 · Mike Durfee State Prison · Mike Durfee State Prison, Springfield, SD. Town differs; check the posting. Operator: South Dakota Department of Corrections
+- f249 · Smith State Prison · Smith State Prison, Glennville, GA. Town differs; check the posting. Operator: Georgia Department of Corrections
+
+## Posting notes not confirmed by a full name in the selected copy; location lead only (2)
+
+- 684445 · Chillicothe Correctional Center
+- 684446 · Chillicothe Correctional Center
+
+## 287(g) comparisons not possible (773)
+
+- 642524 · f000 · Clinton County Sheriff IA: none; no matched site
+- 646808 · f001 · Unidentified facility: county_sheriff; no matched site
+- 647764 · f002 · Unidentified facility: none; no matched site
+- 656726 · f006 · Unidentified facility: unknown; no matched site
+- 657531 · f007 · Santa Clara County Commissary: none; no matched site
+- 658973 · f014 · R.B. Dick Conner Correctional Center: state_doc; no matched site
+- 661958 · f017 · Unidentified facility: state_doc; no matched site
+- 662532 · f018 · Unidentified facility: unknown; no matched site
+- 662870 · f019 · Wayne County Detention Ctr: other_agency; no matched site
+- 663077 · f020 · Arlington County Detention Ctr: none; no matched site
+- 663163 · f021 · Alvis 180 Chillicothe: not_applicable; no matched site
+- 663178 · f022 · Hamilton County Jail: none; no matched site
+- 663727 · f023 · VOA Mansfield: not_applicable; no matched site
+- 664060 · f024 · Osceola County: county_sheriff; no matched site
+- 664344 · f025 · USG - OH WAREHOUSE - FE: not_applicable; no matched site
+- 664359 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 664371 · f026 · Unidentified facility: not_applicable; no matched site
+- 664556 · f027 · Huron County Jail: none; no matched site
+- 664643 · f026 · Unidentified facility: not_applicable; no matched site
+- 665123 · f028 · Unidentified facility: none; no matched site
+- 665136 · f029 · Unidentified facility: unknown; no matched site
+- 665608 · f030 · USG - USCS - KENTUCKY: not_applicable; no matched site
+- 665858 · f031 · USG - USCS - SOUTH DAKOTA: not_applicable; no matched site
+- 665863 · f031 · USG - USCS - SOUTH DAKOTA: not_applicable; no matched site
+- 665996 · f032 · Seminole County Jail: county_sheriff; no matched site
+- 666001 · f032 · Seminole County Jail: county_sheriff; no matched site
+- 666024 · f033 · Unidentified facility: unknown; no matched site
+- 666025 · f034 · Unidentified facility: unknown; no matched site
+- 666037 · f035 · Wicomico County Commissary: none; no matched site
+- 666040 · f036 · Charleston County, SC: county_sheriff; no matched site
+- 666068 · f037 · Ventress Correctional Facility: state_doc; no matched site
+- 666262 · f038 · Muskingum County Jail: none; no matched site
+- 666396 · f039 · Hancock County Jail: none; no matched site
+- 666406 · f040 · Haymarket Center Inc.: not_applicable; no matched site
+- 666503 · f041 · Blair County Prison: other_agency; no matched site
+- 666559 · f042 · South Dakota State Penitentiary (Sioux Falls): state_doc; no matched site
+- 666560 · f042 · South Dakota State Penitentiary (Sioux Falls): state_doc; no matched site
+- 666733 · f044 · Kent County: none; no matched site
+- 666734 · f044 · Kent County: none; no matched site
+- 666735 · f044 · Kent County: none; no matched site
+- 666793 · f045 · Harris County Sheriff Food: other_agency; no matched site
+- 666803 · f046 · Yavapai County Commissary: county_sheriff; no matched site
+- 666825 · f047 · Fairfax County: none; no matched site
+- 666840 · f046 · Yavapai County Commissary: county_sheriff; no matched site
+- 666844 · f048 · Anne Arundel County - JRDC: none; no matched site
+- 666846 · f048 · Anne Arundel County - JRDC: none; no matched site
+- 666848 · f049 · Anne Arundel County - ORCC: none; no matched site
+- 666851 · f050 · Allegany County: none; no matched site
+- 666856 · f051 · Larned Correctional: none; no matched site
+- 666877 · f053 · Bullock Correctional Facility: state_doc; no matched site
+- 666883 · f037 · Ventress Correctional Facility: state_doc; no matched site
+- 666888 · f054 · Julia Tutwiler Prison: state_doc; no matched site
+- 666891 · f055 · Childersburg Community Work Center: state_doc; no matched site
+- 666931 · f056 · Kansas Juvenile Correctional Complex: none; no matched site
+- 666984 · f057 · Ordance Road Correctional Facility: none; no matched site
+- 667106 · f058 · Wabash Valley Correctional Facility: state_doc; no matched site
+- 667180 · f059 · Yellow Medicine: none; no matched site
+- 667242 · f060 · Northpoint Training Center: none; no matched site
+- 667263 · f170 · Edinburg Correctional Facility: state_doc; no matched site
+- 667265 · f062 · Boone County Jail: none; no matched site
+- 667269 · f063 · San Bernardino Commissary: none; no matched site
+- 667387 · f065 · Franklin Medical Center: none; no matched site
+- 667415 · f066 · Alvis 180 - Columbus: not_applicable; no matched site
+- 667613 · f067 · Unidentified facility: state_doc; no matched site
+- 667621 · f068 · Alameda County Commissary: none; no matched site
+- 667714 · f069 · St John County Jail: county_sheriff; no matched site
+- 667904 · f070 · San Joaquin County Jail: none; no matched site
+- 667916 · f071 · Forsyth Correctional Center: state_doc; no matched site
+- 668118 · f072 · Sebastian County Jail: county_sheriff; no matched site
+- 668155 · f073 · Racine County Jail: none; no matched site
+- 668159 · f074 · Wyandotte County Detention Center: none; no matched site
+- 668248 · f075 · Forsyth County Jail: none; no matched site
+- 668251 · f076 · Salem Correctional Center: state_doc; no matched site
+- 668313 · f077 · Atlantic County Justice Facility: none; no matched site
+- 668497 · f078 · Madera County D.O.C.: none; no matched site
+- 668504 · f079 · Douglas County Minnesota Jail: none; no matched site
+- 668510 · f080 · Escambia County Jail: county_sheriff; no matched site
+- 668668 · f081 · Hillsborough County Jail: county_sheriff; no matched site
+- 668683 · f081 · Hillsborough County Jail: county_sheriff; no matched site
+- 668713 · f081 · Hillsborough County Jail: county_sheriff; no matched site
+- 668722 · f082 · Chillicothe Correctional Institution: none; no matched site
+- 668759 · f083 · Mansfield Correctional Institution: none; no matched site
+- 668813 · f044 · Kent County: none; no matched site
+- 668837 · f084 · Unidentified facility: unknown; no matched site
+- 668925 · f086 · USCS - MESA VERDE: ice_facility; no matched site
+- 669038 · f088 · Unidentified facility: unknown; no matched site
+- 669051 · f018 · Unidentified facility: unknown; no matched site
+- 669082 · f030 · USG - USCS - KENTUCKY: not_applicable; no matched site
+- 669096 · f089 · Northeast Reintegration Center: none; no matched site
+- 669119 · f090 · Jackson Oregon Sheriff's: none; no matched site
+- 669125 · f091 · Unidentified facility: state_doc; no matched site
+- 669131 · f093 · Shawnee County Department of Corrections: county_sheriff; no matched site
+- 669155 · f094 · Unidentified facility: county_sheriff; no matched site
+- 669227 · f095 · South Correctional Entity: none; no matched site
+- 669232 · f096 · USG - USCS - WEST VIRGINIA: not_applicable; no matched site
+- 669235 · f097 · Florida State Prison Main/ West: state_doc; no matched site
+- 669277 · f098 · Monroe County Jail: none; no matched site
+- 669325 · f099 · Unidentified facility: state_doc; no matched site
+- 669337 · f100 · Roederer Correctional Complex: none; no matched site
+- 669361 · f101 · Western Kentucky Correctional Complex: none; no matched site
+- 669369 · f102 · Allen Oakwood Correctional Facility: none; no matched site
+- 669371 · f102 · Allen Oakwood Correctional Facility: none; no matched site
+- 669486 · f103 · Unidentified facility: state_doc; no matched site
+- 669494 · f104 · Northern Regional Jail: state_doc; no matched site
+- 669522 · f105 · Colorado Commissary Warehouse: not_applicable; no matched site
+- 669531 · f099 · Unidentified facility: state_doc; no matched site
+- 669572 · f106 · St. Mary's Correctional Center: state_doc; no matched site
+- 669595 · f107 · South Bend Work Release Center: state_doc; no matched site
+- 669603 · f108 · Monroe County (PA) Jail: none; no matched site
+- 669629 · f017 · Unidentified facility: state_doc; no matched site
+- 669736 · f109 · Baltimore County Department of Corrections: none; no matched site
+- 669738 · f109 · Baltimore County Department of Corrections: none; no matched site
+- 669796 · f110 · Middleton Jail & House of Correction: none; no matched site
+- 669844 · f099 · Unidentified facility: state_doc; no matched site
+- 669858 · f111 · Louisville Jefferson County Jail: none; no matched site
+- 669872 · f067 · Unidentified facility: state_doc; no matched site
+- 669882 · f112 · Logansport Juvenile Correctional Facility: state_doc; no matched site
+- 669946 · f113 · Kent County Jail: none; no matched site
+- 669976 · f115 · Kentucky State Reformatory: none; no matched site
+- 670010 · f116 · Unidentified facility: unknown; no matched site
+- 670034 · f117 · Pinal County Jail: county_sheriff; no matched site
+- 670061 · f118 · Unidentified facility: unknown; no matched site
+- 670094 · f119 · Volunteers of America - Indiana: not_applicable; no matched site
+- 670108 · f120 · Marion Correctional Institution: none; no matched site
+- 670117 · f120 · Marion Correctional Institution: none; no matched site
+- 670134 · f119 · Volunteers of America - Indiana: not_applicable; no matched site
+- 670149 · f121 · St. Mary's County: none; no matched site
+- 670160 · f109 · Baltimore County Department of Corrections: none; no matched site
+- 670199 · f122 · Unidentified facility: not_applicable; no matched site
+- 670217 · f124 · Taylor County Jail: none; no matched site
+- 670345 · f125 · Unidentified facility: none; no matched site
+- 670354 · f126 · Unidentified facility: unknown; no matched site
+- 670357 · f127 · DM OVHD Adkins: none; no matched site
+- 670358 · f127 · DM OVHD Adkins: none; no matched site
+- 670369 · f025 · USG - OH WAREHOUSE - FE: not_applicable; no matched site
+- 670379 · f128 · Okeechobee - CI/ WC: state_doc; no matched site
+- 670407 · f129 · Davidson County Sheriff's Office: none; no matched site
+- 670418 · f130 · Kegan State Jail TDCJ: none; no matched site
+- 670443 · f131 · LaPorte Juvenile Correctional Facility: state_doc; no matched site
+- 670453 · f132 · Unidentified facility: unknown; no matched site
+- 670463 · f133 · Miami Dade Commissary: county_sheriff; no matched site
+- 670468 · f134 · Unidentified facility: state_doc; no matched site
+- 670471 · f135 · ALDOC - Birmingham: state_doc; no matched site
+- 670473 · f136 · Gateway Foundation: not_applicable; no matched site
+- 670499 · f068 · Alameda County Commissary: none; no matched site
+- 670502 · f137 · Warren County, OH: county_sheriff; no matched site
+- 670523 · f138 · Topeka Correctional: none; no matched site
+- 670577 · f140 · Unidentified facility: unknown; no matched site
+- 670633 · f141 · Warren County Corrections Center: none; no matched site
+- 670642 · f142 · Dutchess County Jail: none; no matched site
+- 670665 · f069 · St John County Jail: county_sheriff; no matched site
+- 670674 · f145 · DeKalb County Georgia Jail: none; no matched site
+- 670677 · f145 · DeKalb County Georgia Jail: none; no matched site
+- 670681 · f145 · DeKalb County Georgia Jail: none; no matched site
+- 670727 · f146 · Green River Correctional Complex: none; no matched site
+- 670813 · f147 · Unidentified facility: none; no matched site
+- 670825 · f148 · Charlotte County Food: county_sheriff; no matched site
+- 670826 · f149 · Unidentified facility: other_agency; no matched site
+- 670835 · f150 · Unidentified facility: state_doc; no matched site
+- 670850 · f151 · Liberty - CI/ SU: state_doc; no matched site
+- 670859 · f152 · Calhoun - CI: state_doc; no matched site
+- 670895 · f154 · Okaloosa - CI/ WC: state_doc; no matched site
+- 671061 · f157 · Unidentified facility: state_doc; no matched site
+- 671181 · f158 · Gulf - Annex: state_doc; no matched site
+- 671193 · f159 · Quincy - Annex: state_doc; no matched site
+- 671316 · f160 · R.M.C. - Main/ WC: state_doc; no matched site
+- 671338 · f161 · Delaware County (PA) Jail: other_agency; no matched site
+- 671355 · f162 · Hardee - CI: state_doc; no matched site
+- 671365 · f163 · Unidentified facility: none; no matched site
+- 671367 · f164 · Unidentified facility: none; no matched site
+- 671375 · f165 · Southern Regional Jail and Correctional Facility: state_doc; no matched site
+- 671389 · f166 · Boulder County Alternative Sentencing Facility: none; no matched site
+- 671472 · f167 · Wright County Jail: none; no matched site
+- 671531 · f045 · Harris County Sheriff Food: other_agency; no matched site
+- 671534 · f168 · ALDOC - Montgomery: state_doc; no matched site
+- 671535 · f168 · ALDOC - Montgomery: state_doc; no matched site
+- 671536 · f168 · ALDOC - Montgomery: state_doc; no matched site
+- 671578 · f169 · Essex County: none; no matched site
+- 671634 · f170 · Edinburg Correctional Facility: state_doc; no matched site
+- 671637 · f171 · Ross Correctional Institution: none; no matched site
+- 671661 · f172 · Oakland County Jail: none; no matched site
+- 671664 · f173 · Anoka County Jail Facility: none; no matched site
+- 671674 · f174 · Madison - CI/ WC: state_doc; no matched site
+- 671692 · f175 · Unidentified facility: state_doc; no matched site
+- 671707 · f176 · Butler County: county_sheriff; no matched site
+- 671731 · f177 · San Francisco City Commissary: none; no matched site
+- 671742 · f178 · Unidentified facility: county_sheriff; no matched site
+- 671813 · f180 · El Dorado Correctional: none; no matched site
+- 671905 · f181 · Anthony Correctional Center: state_doc; no matched site
+- 671955 · f182 · Madison Transitional Facility - (Adult/ Juvenile): none; no matched site
+- 672004 · f183 · Putnamville Correctional Facility: state_doc; no matched site
+- 672030 · f184 · Morris Correctional Facility: none; no matched site
+- 672079 · f185 · Unidentified facility: unknown; no matched site
+- 672111 · f187 · Unidentified facility: unknown; no matched site
+- 672142 · f188 · Unidentified facility: state_doc; no matched site
+- 672149 · f189 · Unidentified facility: none; no matched site
+- 672209 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 672225 · f190 · Unidentified facility: state_doc; no matched site
+- 672243 · f122 · Unidentified facility: not_applicable; no matched site
+- 672260 · f191 · Alameda County-Santa Rita: none; no matched site
+- 672420 · f193 · Unidentified facility: county_sheriff; no matched site
+- 672479 · f194 · El Paso County Commissary (TX): none; no matched site
+- 672582 · f018 · Unidentified facility: unknown; no matched site
+- 672584 · f195 · Dodge County Jail: county_sheriff; no matched site
+- 672619 · f196 · Yavapai County Sheriff's Office: county_sheriff; no matched site
+- 672658 · f197 · Unidentified facility: none; no matched site
+- 672661 · f197 · Unidentified facility: none; no matched site
+- 672671 · f198 · Catawba County, NC: county_sheriff; no matched site
+- 672672 · f121 · St. Mary's County: none; no matched site
+- 672688 · f199 · Unidentified facility: unknown; no matched site
+- 672698 · f200 · South Dakota Women's Prison: state_doc; no matched site
+- 672706 · f201 · Unidentified facility: other_agency; no matched site
+- 672707 · f202 · Dauphin County Prison: other_agency; no matched site
+- 672730 · f203 · Unidentified facility: none; no matched site
+- 672814 · f204 · Talbert House OH: not_applicable; no matched site
+- 672816 · f204 · Talbert House OH: not_applicable; no matched site
+- 672865 · f205 · Oriana House: not_applicable; no matched site
+- 672868 · f206 · Unidentified facility: state_doc; no matched site
+- 672887 · f207 · Unidentified facility: none; no matched site
+- 672897 · f208 · Erie County Care Facility: none; no matched site
+- 672930 · f209 · Jefferson County Detention Facility: none; no matched site
+- 672981 · f210 · Unidentified facility: unknown; no matched site
+- 672997 · f211 · Unidentified facility: state_doc; no matched site
+- 672999 · f212 · Medina County Jail: other_agency; no matched site
+- 673004 · f213 · Unidentified facility: unknown; no matched site
+- 673009 · f214 · Vicki Douglas Juvenile Ctr: state_doc; no matched site
+- 673017 · f215 · Bowling Green Commissary (KY): none; no matched site
+- 673087 · f216 · Gulf CI - Gulf - CI: state_doc; no matched site
+- 673138 · f218 · Unidentified facility: other_agency; no matched site
+- 673142 · f220 · London Correctional Institution: none; no matched site
+- 673192 · f221 · Pinellas County Food: county_sheriff; no matched site
+- 673219 · f026 · Unidentified facility: not_applicable; no matched site
+- 673224 · f222 · Unidentified facility: none; no matched site
+- 673258 · f078 · Madera County D.O.C.: none; no matched site
+- 673271 · f096 · USG - USCS - WEST VIRGINIA: not_applicable; no matched site
+- 673285 · f223 · Unidentified facility: state_doc; no matched site
+- 673292 · f026 · Unidentified facility: not_applicable; no matched site
+- 673294 · f224 · Unidentified facility: county_sheriff; no matched site
+- 673328 · f225 · Vanderburgh County Sheriff: none; no matched site
+- 673331 · f096 · USG - USCS - WEST VIRGINIA: not_applicable; no matched site
+- 673355 · f226 · Unidentified facility: other_agency; no matched site
+- 673425 · f041 · Blair County Prison: other_agency; no matched site
+- 673432 · f227 · Gainesville - WC: state_doc; no matched site
+- 673458 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 673619 · f222 · Unidentified facility: none; no matched site
+- 673627 · f228 · Mecklenburg County Jail: none; no matched site
+- 673630 · f228 · Mecklenburg County Jail: none; no matched site
+- 673633 · f218 · Unidentified facility: other_agency; no matched site
+- 673674 · f229 · Unidentified facility: unknown; no matched site
+- 673715 · f230 · Unidentified facility: county_sheriff; no matched site
+- 673716 · f231 · Hamilton County Jail (TN): county_sheriff; no matched site
+- 673726 · f232 · Indiana State Prison: state_doc; no matched site
+- 673763 · f233 · Wicomico County Detention: none; no matched site
+- 673783 · f177 · San Francisco City Commissary: none; no matched site
+- 673857 · f234 · Unidentified facility: unknown; no matched site
+- 673878 · f235 · Ohio State Penitentiary: none; no matched site
+- 673881 · f235 · Ohio State Penitentiary: none; no matched site
+- 673898 · f236 · Jacksonville City Detention Center: county_sheriff; no matched site
+- 673902 · f237 · Unidentified facility: state_doc; no matched site
+- 673907 · f238 · Unidentified facility: other_agency; no matched site
+- 673924 · f236 · Jacksonville City Detention Center: county_sheriff; no matched site
+- 673934 · f236 · Jacksonville City Detention Center: county_sheriff; no matched site
+- 673978 · f239 · Lucas County Juvenile Court: none; no matched site
+- 674003 · f240 · Unidentified facility: none; no matched site
+- 674007 · f241 · Unidentified facility: none; no matched site
+- 674009 · f242 · Suwannee - CI/ Annex: state_doc; no matched site
+- 674030 · f243 · Harrison County MS: county_sheriff; no matched site
+- 674040 · f244 · Belmont Correctional Institution: none; no matched site
+- 674041 · f034 · Unidentified facility: unknown; no matched site
+- 674115 · f245 · ASPC - Safford Fort Grant: state_doc; no matched site
+- 674142 · f246 · Richmond City Justice Ctr: none; no matched site
+- 674155 · f247 · Bell County Forestry Camp: other_agency; no matched site
+- 674224 · f250 · Valdosta Correctional Institution: state_doc; no matched site
+- 674230 · f030 · USG - USCS - KENTUCKY: not_applicable; no matched site
+- 674256 · f251 · Southeastern Correctional Facility: none; no matched site
+- 674299 · f252 · Cross City - CI/ East/ WC (211/ 269/ 262): state_doc; no matched site
+- 674309 · f253 · Unidentified facility: unknown; no matched site
+- 674339 · f161 · Delaware County (PA) Jail: other_agency; no matched site
+- 674352 · f254 · Unidentified facility: unknown; no matched site
+- 674445 · f255 · Unidentified facility: none; no matched site
+- 674448 · f256 · Unidentified facility: unknown; no matched site
+- 674471 · f257 · Unidentified facility: unknown; no matched site
+- 674494 · f258 · Unidentified facility: none; no matched site
+- 674521 · f260 · Unidentified facility: county_sheriff; no matched site
+- 674538 · f261 · Branchville Correctional Facility: state_doc; no matched site
+- 674540 · f262 · Southern Ohio Correctional Facility: none; no matched site
+- 674543 · f082 · Chillicothe Correctional Institution: none; no matched site
+- 674550 · f263 · Ohio Department of Rehabilitation and Corrections: none; no matched site
+- 674563 · f264 · Lorain Correctional Institution - Ohio DRC: none; no matched site
+- 674625 · f265 · Arlington County Detention Center: none; no matched site
+- 674638 · f074 · Wyandotte County Detention Center: none; no matched site
+- 674642 · f074 · Wyandotte County Detention Center: none; no matched site
+- 674696 · f266 · Brevard County Food: county_sheriff; no matched site
+- 674767 · f267 · Iredell County Jail: none; no matched site
+- 674819 · f030 · USG - USCS - KENTUCKY: not_applicable; no matched site
+- 674871 · f269 · Pitt County: none; no matched site
+- 674879 · f096 · USG - USCS - WEST VIRGINIA: not_applicable; no matched site
+- 674880 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 674903 · f270 · Unidentified facility: state_doc; no matched site
+- 674919 · f271 · Richland Correctional Institution: none; no matched site
+- 674940 · f098 · Monroe County Jail: none; no matched site
+- 675009 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 675014 · f272 · Unidentified facility: state_doc; no matched site
+- 675015 · f272 · Unidentified facility: state_doc; no matched site
+- 675096 · f273 · Unidentified facility: unknown; no matched site
+- 675134 · f274 · Marion CI/WC: state_doc; no matched site
+- 675149 · f275 · Multnomah/ Inverness: none; no matched site
+- 675263 · f276 · Baker - Re-Entry/ WC: state_doc; no matched site
+- 675284 · f277 · Unidentified facility: none; no matched site
+- 675313 · f278 · Ellsworth Correctional: none; no matched site
+- 675336 · f279 · Southeastern Ohio Regional Jail: none; no matched site
+- 675341 · f280 · Lucas County Jail: none; no matched site
+- 675382 · f191 · Alameda County-Santa Rita: none; no matched site
+- 675465 · f201 · Unidentified facility: other_agency; no matched site
+- 675510 · f281 · Polk - CI/ WC: state_doc; no matched site
+- 675525 · f283 · Arlington County - Laundry: none; no matched site
+- 675577 · f121 · St. Mary's County: none; no matched site
+- 675578 · f285 · USG - OH WAREHOUSE - UD: not_applicable; no matched site
+- 675604 · f040 · Haymarket Center Inc.: not_applicable; no matched site
+- 675612 · f040 · Haymarket Center Inc.: not_applicable; no matched site
+- 675673 · f286 · Hamilton - CI/ Annex: state_doc; no matched site
+- 675732 · f287 · Unidentified facility: county_sheriff; no matched site
+- 675795 · f288 · Unidentified facility: none; no matched site
+- 675823 · f289 · Unidentified facility: none; no matched site
+- 675860 · f290 · Pinal County Commissary: county_sheriff; no matched site
+- 675865 · f291 · Unidentified facility: county_sheriff; no matched site
+- 675873 · f291 · Unidentified facility: county_sheriff; no matched site
+- 675878 · f040 · Haymarket Center Inc.: not_applicable; no matched site
+- 675881 · f292 · Columbia - CI/ Annex: state_doc; no matched site
+- 675901 · f293 · Unidentified facility: state_doc; no matched site
+- 675904 · f294 · Unidentified facility: none; no matched site
+- 675961 · f295 · Henrico County - Jail East: none; no matched site
+- 676121 · f298 · Unidentified facility: none; no matched site
+- 676129 · f299 · Unidentified facility: state_doc; no matched site
+- 676136 · f040 · Haymarket Center Inc.: not_applicable; no matched site
+- 676161 · f300 · Tampa Commissary Warehouse: not_applicable; no matched site
+- 676165 · f300 · Tampa Commissary Warehouse: not_applicable; no matched site
+- 676186 · f301 · Luther Luckett Correctional Complex: none; no matched site
+- 676187 · f132 · Unidentified facility: unknown; no matched site
+- 676252 · f303 · Leon County Jail: county_sheriff; no matched site
+- 676382 · f235 · Ohio State Penitentiary: none; no matched site
+- 676393 · f077 · Atlantic County Justice Facility: none; no matched site
+- 676417 · f304 · Unidentified facility: county_sheriff; no matched site
+- 676447 · f305 · Western Regional Jail and Correctional Facility: state_doc; no matched site
+- 676468 · f306 · Unidentified facility: state_doc; no matched site
+- 676481 · f307 · Winfield Correctional: none; no matched site
+- 676497 · f308 · Unidentified facility: state_doc; no matched site
+- 676577 · f309 · ALDOC - Limestone: state_doc; no matched site
+- 676589 · f310 · Summit County Juvenile Detention: none; no matched site
+- 676603 · f311 · Snohomish County Jail: none; no matched site
+- 676668 · f313 · Toledo Correctional Institution: none; no matched site
+- 676673 · f091 · Unidentified facility: state_doc; no matched site
+- 676764 · f316 · Kane County Jail: none; no matched site
+- 676765 · f001 · Unidentified facility: county_sheriff; no matched site
+- 676766 · f317 · Unidentified facility: none; no matched site
+- 676773 · f318 · Unidentified facility: county_sheriff; no matched site
+- 676775 · f318 · Unidentified facility: county_sheriff; no matched site
+- 676779 · f083 · Mansfield Correctional Institution: none; no matched site
+- 676780 · f319 · Core Civic Lee Adjustment Center: none; no matched site
+- 676790 · f320 · Unidentified facility: unknown; no matched site
+- 676798 · f150 · Unidentified facility: state_doc; no matched site
+- 676806 · f322 · Unidentified facility: none; no matched site
+- 676857 · f323 · SFRC: state_doc; no matched site
+- 676861 · f324 · SFRC - South: state_doc; no matched site
+- 676863 · f325 · Hollywood - CRC: state_doc; no matched site
+- 676879 · f326 · Eastern Regional Jail and Correctional Facility: state_doc; no matched site
+- 676910 · f327 · Solano County Detention Center: none; no matched site
+- 676920 · f327 · Solano County Detention Center: none; no matched site
+- 676923 · f328 · Norton/ Stockton Correctional: none; no matched site
+- 676944 · f313 · Toledo Correctional Institution: none; no matched site
+- 676982 · f329 · Ohio Reformatory for Women: none; no matched site
+- 676986 · f197 · Unidentified facility: none; no matched site
+- 677073 · f330 · Unidentified facility: none; no matched site
+- 677077 · f198 · Catawba County, NC: county_sheriff; no matched site
+- 677095 · f331 · Westchester County DOC: none; no matched site
+- 677129 · f333 · Santa Cruz County: none; no matched site
+- 677175 · f334 · Avon Park - CI: state_doc; no matched site
+- 677179 · f335 · Avon Park - WC: state_doc; no matched site
+- 677189 · f336 · Taylor - CI/ Annex: state_doc; no matched site
+- 677206 · f338 · Unidentified facility: unknown; no matched site
+- 677209 · f339 · Unidentified facility: none; no matched site
+- 677252 · f340 · Unidentified facility: unknown; no matched site
+- 677323 · f341 · Tygart Valley Regional Jail and Correctional Facility: state_doc; no matched site
+- 677363 · f342 · ALDOC - William E. Donaldson: state_doc; no matched site
+- 677368 · f313 · Toledo Correctional Institution: none; no matched site
+- 677416 · f236 · Jacksonville City Detention Center: county_sheriff; no matched site
+- 677454 · f343 · USG - NV WAREHOUSE - UD: not_applicable; no matched site
+- 677465 · f344 · Chain O' Lakes Correctional Facility: state_doc; no matched site
+- 677481 · f345 · Unidentified facility: state_doc; no matched site
+- 677562 · f224 · Unidentified facility: county_sheriff; no matched site
+- 677581 · f346 · Petosi Correctional Center: state_doc; no matched site
+- 677592 · f347 · Clark County Commissary: other_agency; no matched site
+- 677609 · f345 · Unidentified facility: state_doc; no matched site
+- 677661 · f348 · VOA Toledo: not_applicable; no matched site
+- 677670 · f349 · Plainfield Correctional Facility: state_doc; no matched site
+- 677712 · f350 · Denmar Correctional Center: state_doc; no matched site
+- 677780 · f351 · Unidentified facility: unknown; no matched site
+- 677847 · f090 · Jackson Oregon Sheriff's: none; no matched site
+- 677898 · f352 · Indian River County Jail: county_sheriff; no matched site
+- 677924 · f353 · Tom Green County: county_sheriff; no matched site
+- 678087 · f355 · USG - USCS - TX PICK & PACK LINE: not_applicable; no matched site
+- 678095 · f096 · USG - USCS - WEST VIRGINIA: not_applicable; no matched site
+- 678097 · f356 · Unidentified facility: none; no matched site
+- 678155 · f357 · Unidentified facility: none; no matched site
+- 678222 · f358 · OKDOC - Jackie Brannon: state_doc; no matched site
+- 678224 · f358 · OKDOC - Jackie Brannon: state_doc; no matched site
+- 678236 · f359 · Unidentified facility: unknown; no matched site
+- 678269 · f361 · ALDOC - Kilby: state_doc; no matched site
+- 678270 · f067 · Unidentified facility: state_doc; no matched site
+- 678278 · f362 · ALDOC - Julia Tutwiler: state_doc; no matched site
+- 678308 · f363 · Unidentified facility: state_doc; no matched site
+- 678309 · f342 · ALDOC - William E. Donaldson: state_doc; no matched site
+- 678311 · f364 · Unidentified facility: state_doc; no matched site
+- 678336 · f366 · ALDOC - Staton: state_doc; no matched site
+- 678355 · f368 · Unidentified facility: none; no matched site
+- 678383 · f370 · ALDOC - Bibb: state_doc; no matched site
+- 678402 · f371 · ALDOC - G. K. Fountain: state_doc; no matched site
+- 678404 · f372 · ALDOC - Hamilton A&I: state_doc; no matched site
+- 678406 · f373 · ALDOC - Easterling: state_doc; no matched site
+- 678407 · f366 · ALDOC - Staton: state_doc; no matched site
+- 678408 · f361 · ALDOC - Kilby: state_doc; no matched site
+- 678411 · f371 · ALDOC - G. K. Fountain: state_doc; no matched site
+- 678412 · f374 · ALDOC - Red Eagle: state_doc; no matched site
+- 678417 · f374 · ALDOC - Red Eagle: state_doc; no matched site
+- 678419 · f375 · ALDOC - Frank Lee: state_doc; no matched site
+- 678423 · f376 · ALDOC - North Alabama: state_doc; no matched site
+- 678426 · f370 · ALDOC - Bibb: state_doc; no matched site
+- 678427 · f377 · ALDOC - Childersburg: state_doc; no matched site
+- 678502 · f378 · Transition Center of St. Louis: state_doc; no matched site
+- 678571 · f025 · USG - OH WAREHOUSE - FE: not_applicable; no matched site
+- 678615 · f018 · Unidentified facility: unknown; no matched site
+- 678622 · f379 · James Smith Corrections Center: state_doc; no matched site
+- 678703 · f380 · Bergen County Jail: none; no matched site
+- 678716 · f381 · South Central Regional Jail and Correctional Facility: state_doc; no matched site
+- 678782 · f044 · Kent County: none; no matched site
+- 678794 · f382 · Warren Correctional Institution: none; no matched site
+- 678803 · f383 · Solano County Probation Department: none; no matched site
+- 678820 · f331 · Westchester County DOC: none; no matched site
+- 678911 · f384 · Jackson County Commissary (MS): none; no matched site
+- 678959 · f385 · New Castle Correctional Facility: state_doc; no matched site
+- 678997 · f373 · ALDOC - Easterling: state_doc; no matched site
+- 679011 · f386 · Tennessee Corrections Academy: state_doc; no matched site
+- 679017 · f373 · ALDOC - Easterling: state_doc; no matched site
+- 679028 · f387 · Vanderburgh County Commissary: none; no matched site
+- 679039 · f388 · Richmond County Sheriff's Office Jail: other_agency; no matched site
+- 679069 · f389 · Douglas County D.O.C.: none; no matched site
+- 679087 · f030 · USG - USCS - KENTUCKY: not_applicable; no matched site
+- 679088 · f024 · Osceola County: county_sheriff; no matched site
+- 679100 · f391 · Unidentified facility: none; no matched site
+- 679135 · f392 · VOA of Chesapeake: not_applicable; no matched site
+- 679136 · f026 · Unidentified facility: not_applicable; no matched site
+- 679188 · f394 · Albemarle District Jail: none; no matched site
+- 679191 · f395 · New River Valley Regional Jail: other_agency; no matched site
+- 679203 · f134 · Unidentified facility: state_doc; no matched site
+- 679213 · f396 · Unidentified facility: unknown; no matched site
+- 679216 · f396 · Unidentified facility: unknown; no matched site
+- 679217 · f397 · Cumberland County Prison: other_agency; no matched site
+- 679220 · f397 · Cumberland County Prison: other_agency; no matched site
+- 679224 · f397 · Cumberland County Prison: other_agency; no matched site
+- 679250 · f195 · Dodge County Jail: county_sheriff; no matched site
+- 679256 · f399 · Unidentified facility: unknown; no matched site
+- 679270 · f400 · Lancaster/ York Youth Intervention Centers: county_sheriff; no matched site
+- 679331 · f402 · Oklahoma City: unknown; no matched site
+- 679348 · f403 · Wichita City Jail: county_sheriff; no matched site
+- 679394 · f405 · Racine County Juvenile: none; no matched site
+- 679421 · f406 · Eastern Reception, Diagnostic and CC: state_doc; no matched site
+- 679435 · f349 · Plainfield Correctional Facility: state_doc; no matched site
+- 679439 · f407 · Unidentified facility: unknown; no matched site
+- 679440 · f408 · Dayton Correctional Institution: none; no matched site
+- 679468 · f409 · Rock County Jail: none; no matched site
+- 679473 · f409 · Rock County Jail: none; no matched site
+- 679476 · f409 · Rock County Jail: none; no matched site
+- 679505 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 679580 · f410 · Unidentified facility: none; no matched site
+- 679587 · f060 · Northpoint Training Center: none; no matched site
+- 679612 · f030 · USG - USCS - KENTUCKY: not_applicable; no matched site
+- 679634 · f331 · Westchester County DOC: none; no matched site
+- 679641 · f228 · Mecklenburg County Jail: none; no matched site
+- 679657 · f411 · Lackawanna County Prison: other_agency; no matched site
+- 679662 · f412 · Jackson County Jail: none; no matched site
+- 679678 · f413 · Sacramento County Commissary: none; no matched site
+- 679393 · f414 · Preble County Jail: other_agency; no matched site
+- 679682 · f414 · Preble County Jail: other_agency; no matched site
+- 679735 · f415 · St. Lucie County Commissary: county_sheriff; no matched site
+- 679743 · f416 · DeBerry Special Needs Facility: state_doc; no matched site
+- 679752 · f026 · Unidentified facility: not_applicable; no matched site
+- 679759 · f417 · Unidentified facility: unknown; no matched site
+- 679767 · f418 · VOA Cincinnati: not_applicable; no matched site
+- 679861 · f056 · Kansas Juvenile Correctional Complex: none; no matched site
+- 679867 · f419 · Santa Rosa - CI/ Annex/ WC: state_doc; no matched site
+- 679935 · f421 · FL Womens Reception Center: state_doc; no matched site
+- 679942 · f171 · Ross Correctional Institution: none; no matched site
+- 679951 · f400 · Lancaster/ York Youth Intervention Centers: county_sheriff; no matched site
+- 679955 · f422 · Danville Jail-Juvenile: none; no matched site
+- 679964 · f424 · Tri-County Regional Jail: none; no matched site
+- 679977 · f425 · ALDOC - St. Clair: state_doc; no matched site
+- 679985 · f425 · ALDOC - St. Clair: state_doc; no matched site
+- 679988 · f120 · Marion Correctional Institution: none; no matched site
+- 680008 · f426 · Fayette County Community Corrections: none; no matched site
+- 680021 · f427 · Nueces County Jail: county_sheriff; no matched site
+- 680073 · f428 · WV Mount Olive DOC: state_doc; no matched site
+- 680076 · f429 · Arapahoe Justice Complex: none; no matched site
+- 680342 · f431 · Apalachee - East Unit: state_doc; no matched site
+- 680359 · f030 · USG - USCS - KENTUCKY: not_applicable; no matched site
+- 681224 · f432 · Henrico County - Jail West: none; no matched site
+- 682588 · f096 · USG - USCS - WEST VIRGINIA: not_applicable; no matched site
+- 680649 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 681125 · f433 · Unidentified facility: state_doc; no matched site
+- 681111 · f076 · Salem Correctional Center: state_doc; no matched site
+- 680400 · f434 · Unidentified facility: none; no matched site
+- 680497 · f435 · Gene Spadaro Juvenile Ctr: state_doc; no matched site
+- 682865 · f096 · USG - USCS - WEST VIRGINIA: not_applicable; no matched site
+- 681010 · f017 · Unidentified facility: state_doc; no matched site
+- 682585 · f096 · USG - USCS - WEST VIRGINIA: not_applicable; no matched site
+- 682366 · f436 · Unidentified facility: none; no matched site
+- 682360 · f437 · Summit County Jail: none; no matched site
+- 680207 · f438 · Ulster County Jail: none; no matched site
+- 681403 · f089 · Northeast Reintegration Center: none; no matched site
+- 681395 · f264 · Lorain Correctional Institution - Ohio DRC: none; no matched site
+- 681199 · f271 · Richland Correctional Institution: none; no matched site
+- 681209 · f271 · Richland Correctional Institution: none; no matched site
+- 681014 · f210 · Unidentified facility: unknown; no matched site
+- 681017 · f083 · Mansfield Correctional Institution: none; no matched site
+- 682608 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 682394 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 681384 · f439 · Ross County OH: none; no matched site
+- 682934 · f027 · Huron County Jail: none; no matched site
+- 682725 · f027 · Huron County Jail: none; no matched site
+- 680411 · f440 · Unidentified facility: county_sheriff; no matched site
+- 680883 · f441 · Madison Correctional Institution: none; no matched site
+- 679908 · f222 · Unidentified facility: none; no matched site
+- 682330 · f442 · Lebanon Correctional Institution: none; no matched site
+- 681872 · f382 · Warren Correctional Institution: none; no matched site
+- 682688 · f443 · Lexington Medical Prison: not_applicable; no matched site
+- 680937 · f444 · Unidentified facility: none; no matched site
+- 682913 · f169 · Essex County: none; no matched site
+- 680991 · f110 · Middleton Jail & House of Correction: none; no matched site
+- 681697 · f445 · Unidentified facility: none; no matched site
+- 681022 · f446 · Madison Transitional Facility - (Adult/ Juvenile): state_doc; no matched site
+- 682668 · f030 · USG - USCS - KENTUCKY: not_applicable; no matched site
+- 682139 · f447 · Correctional Industrial Facility: state_doc; no matched site
+- 681734 · f036 · Charleston County, SC: county_sheriff; no matched site
+- 681400 · f036 · Charleston County, SC: county_sheriff; no matched site
+- 682136 · f344 · Chain O' Lakes Correctional Facility: state_doc; no matched site
+- 682137 · f170 · Edinburg Correctional Facility: state_doc; no matched site
+- 680030 · f448 · Indiana Women Prison: state_doc; no matched site
+- 679437 · f449 · Unidentified facility: state_doc; no matched site
+- 681976 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 681235 · f112 · Logansport Juvenile Correctional Facility: state_doc; no matched site
+- 682776 · f044 · Kent County: none; no matched site
+- 682781 · f044 · Kent County: none; no matched site
+- 680906 · f231 · Hamilton County Jail (TN): county_sheriff; no matched site
+- 680433 · f450 · Unidentified facility: none; no matched site
+- 682133 · f131 · LaPorte Juvenile Correctional Facility: state_doc; no matched site
+- 680565 · f451 · Unidentified facility: state_doc; no matched site
+- 681971 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 681480 · f452 · Unidentified facility: state_doc; no matched site
+- 682138 · f058 · Wabash Valley Correctional Facility: state_doc; no matched site
+- 680471 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 682802 · f376 · ALDOC - North Alabama: state_doc; no matched site
+- 680960 · f453 · Muscogee County Prison: county_sheriff; no matched site
+- 682777 · f236 · Jacksonville City Detention Center: county_sheriff; no matched site
+- 676377 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 680955 · f454 · Calumet County Corrections: county_sheriff; no matched site
+- 679959 · f455 · Unidentified facility: county_sheriff; no matched site
+- 682536 · f456 · ALDOC - Ventress: state_doc; no matched site
+- 680811 · f361 · ALDOC - Kilby: state_doc; no matched site
+- 680544 · f457 · Unidentified facility: state_doc; no matched site
+- 680998 · f458 · Unidentified facility: county_sheriff; no matched site
+- 682491 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 682500 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 682158 · f459 · Tomoka - CI/ WC: state_doc; no matched site
+- 681592 · f460 · NWFRC - Main/ Annex: state_doc; no matched site
+- 682527 · f150 · Unidentified facility: state_doc; no matched site
+- 682649 · f461 · ALDOC - Camden: state_doc; no matched site
+- 681650 · f462 · Shelby County TN: county_sheriff; no matched site
+- 681653 · f462 · Shelby County TN: county_sheriff; no matched site
+- 682416 · f266 · Brevard County Food: county_sheriff; no matched site
+- 682639 · f463 · Orange County Commissary (FL): county_sheriff; no matched site
+- 682483 · f124 · Taylor County Jail: none; no matched site
+- 682326 · f465 · Century - CI/ WC: state_doc; no matched site
+- 682431 · f466 · Unidentified facility: state_doc; no matched site
+- 682236 · f467 · Unidentified facility: state_doc; no matched site
+- 681152 · f081 · Hillsborough County Jail: county_sheriff; no matched site
+- 680958 · f173 · Anoka County Jail Facility: none; no matched site
+- 681064 · f173 · Anoka County Jail Facility: none; no matched site
+- 681825 · f167 · Wright County Jail: none; no matched site
+- 681989 · f138 · Topeka Correctional: none; no matched site
+- 680524 · f469 · Pottawattamie County: none; no matched site
+- 680767 · f059 · Yellow Medicine: none; no matched site
+- 681298 · f470 · Lancaster County Detention Facility (NE): none; no matched site
+- 681290 · f470 · Lancaster County Detention Facility (NE): none; no matched site
+- 680529 · f471 · Unidentified facility: state_doc; no matched site
+- 681137 · f472 · USG - USCS - KANSAS: not_applicable; no matched site
+- 681463 · f473 · Unidentified facility: state_doc; no matched site
+- 680324 · f474 · Unidentified facility: unknown; no matched site
+- 682463 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 681329 · f475 · Unidentified facility: state_doc; no matched site
+- 682662 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 681979 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 681321 · f476 · OKDOC - Charles E. "Bill" Johnson: state_doc; no matched site
+- 681477 · f477 · Unidentified facility: none; no matched site
+- 681324 · f478 · Unidentified facility: state_doc; no matched site
+- 681326 · f478 · Unidentified facility: state_doc; no matched site
+- 655503 · f479 · Unidentified facility: state_doc; no matched site
+- 681833 · f136 · Gateway Foundation: not_applicable; no matched site
+- 681834 · f480 · Harris Center for Mental Health - 419: not_applicable; no matched site
+- 682227 · f481 · Unidentified facility: unknown; no matched site
+- 681398 · f031 · USG - USCS - SOUTH DAKOTA: not_applicable; no matched site
+- 681241 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 680987 · f482 · Unidentified facility: state_doc; no matched site
+- 681912 · f483 · Unidentified facility: state_doc; no matched site
+- 682433 · f484 · Benton County Sheriff WA: none; no matched site
+- 682108 · f485 · Yakima County Dept. of Corrections Facility: none; no matched site
+- 682392 · f191 · Alameda County-Santa Rita: none; no matched site
+- 682592 · f333 · Santa Cruz County: none; no matched site
+- 681315 · f333 · Santa Cruz County: none; no matched site
+- 682692 · f486 · Unidentified facility: none; no matched site
+- 684957 · f487 · Alexandria County Jail: none; no matched site
+- 685788 · f096 · USG - USCS - WEST VIRGINIA: not_applicable; no matched site
+- 678305 · f214 · Vicki Douglas Juvenile Ctr: state_doc; no matched site
+- 680686 · f488 · Queen Anne County Detention: none; no matched site
+- 683737 · f050 · Allegany County: none; no matched site
+- 684070 · f050 · Allegany County: none; no matched site
+- 685604 · f489 · Unidentified facility: other_agency; no matched site
+- 685570 · f490 · Cumberland County Jail: other_agency; no matched site
+- 685577 · f490 · Cumberland County Jail: other_agency; no matched site
+- 685579 · f490 · Cumberland County Jail: other_agency; no matched site
+- 683317 · f491 · Cecil County Maryland: none; no matched site
+- 683318 · f161 · Delaware County (PA) Jail: other_agency; no matched site
+- 683319 · f161 · Delaware County (PA) Jail: other_agency; no matched site
+- 684667 · f391 · Unidentified facility: none; no matched site
+- 683056 · f190 · Unidentified facility: state_doc; no matched site
+- 683419 · f492 · Pruntytown Correctional Center: state_doc; no matched site
+- 685552 · f493 · Unidentified facility: none; no matched site
+- 685569 · f495 · Unidentified facility: none; no matched site
+- 685616 · f496 · Mercer County CCC: none; no matched site
+- 685580 · f497 · Western Tidewater Regional Jail: none; no matched site
+- 685392 · f497 · Western Tidewater Regional Jail: none; no matched site
+- 683321 · f108 · Monroe County (PA) Jail: none; no matched site
+- 686616 · f104 · Northern Regional Jail: state_doc; no matched site
+- 683068 · f104 · Northern Regional Jail: state_doc; no matched site
+- 685841 · f498 · Parkersburg Correctional Center: state_doc; no matched site
+- 683163 · f380 · Bergen County Jail: none; no matched site
+- 683890 · f499 · Durham County Commissary: none; no matched site
+- 682554 · f330 · Unidentified facility: none; no matched site
+- 684635 · f500 · Stark County RCCC: not_applicable; no matched site
+- 685061 · f501 · Westchester County D.O.C.: none; no matched site
+- 685494 · f502 · Unidentified facility: none; no matched site
+- 684774 · f305 · Western Regional Jail and Correctional Facility: state_doc; no matched site
+- 685223 · f503 · Medina County Home: not_applicable; no matched site
+- 685222 · f504 · Medina County Jail Commissary: other_agency; no matched site
+- 686160 · f505 · Oriana House - Cleveland: not_applicable; no matched site
+- 684885 · f506 · Lorain CBCF: not_applicable; no matched site
+- 683677 · f023 · VOA Mansfield: not_applicable; no matched site
+- 685777 · f082 · Chillicothe Correctional Institution: none; no matched site
+- 683975 · f082 · Chillicothe Correctional Institution: none; no matched site
+- 684316 · f507 · Correction Reception Center: none; no matched site
+- 684315 · f507 · Correction Reception Center: none; no matched site
+- 685365 · f198 · Catawba County, NC: county_sheriff; no matched site
+- 683401 · f030 · USG - USCS - KENTUCKY: not_applicable; no matched site
+- 684131 · f208 · Erie County Care Facility: none; no matched site
+- 683856 · f120 · Marion Correctional Institution: none; no matched site
+- 685928 · f508 · Marion Multi County Correctional Center: none; no matched site
+- 683435 · f220 · London Correctional Institution: none; no matched site
+- 683116 · f509 · Eastern Kentucky Correctional Complex: none; no matched site
+- 684016 · f329 · Ohio Reformatory for Women: none; no matched site
+- 686285 · f039 · Hancock County Jail: none; no matched site
+- 684677 · f510 · VOA Dayton: not_applicable; no matched site
+- 684873 · f511 · Unidentified facility: unknown; no matched site
+- 684918 · f426 · Fayette County Community Corrections: none; no matched site
+- 679161 · f512 · Hamilton Cnty Youth Center: none; no matched site
+- 685411 · f022 · Hamilton County Jail: none; no matched site
+- 683400 · f513 · Unidentified facility: none; no matched site
+- 684832 · f514 · Unidentified facility: none; no matched site
+- 684870 · f100 · Roederer Correctional Complex: none; no matched site
+- 685066 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 686212 · f111 · Louisville Jefferson County Jail: none; no matched site
+- 681468 · f515 · Lee Arrendale State Prison: state_doc; no matched site
+- 684764 · f119 · Volunteers of America - Indiana: not_applicable; no matched site
+- 684358 · f112 · Logansport Juvenile Correctional Facility: state_doc; no matched site
+- 685550 · f517 · Unidentified facility: state_doc; no matched site
+- 684532 · f518 · Unidentified facility: none; no matched site
+- 685634 · f519 · Kent County Commissary, MI: none; no matched site
+- 683204 · f231 · Hamilton County Jail (TN): county_sheriff; no matched site
+- 685743 · f450 · Unidentified facility: none; no matched site
+- 686293 · f183 · Putnamville Correctional Facility: state_doc; no matched site
+- 684047 · f520 · Rockville Correctional Facility: state_doc; no matched site
+- 666563 · f521 · Unidentified facility: unknown; no matched site
+- 683221 · f058 · Wabash Valley Correctional Facility: state_doc; no matched site
+- 684301 · f030 · USG - USCS - KENTUCKY: not_applicable; no matched site
+- 686102 · f522 · Kentucky State Penitentiary: none; no matched site
+- 685434 · f523 · Kenosha County Commissary: county_sheriff; no matched site
+- 685154 · f524 · Kenosha County Jail: county_sheriff; no matched site
+- 685563 · f073 · Racine County Jail: none; no matched site
+- 684654 · f525 · Racine County Behavior Health Center: not_applicable; no matched site
+- 684284 · f526 · USG - USCS - MILWAUKEE COUNTY: not_applicable; no matched site
+- 686296 · f527 · Winnebago County Commissary (IL): none; no matched site
+- 681784 · f528 · Unidentified facility: unknown; no matched site
+- 678341 · f362 · ALDOC - Julia Tutwiler: state_doc; no matched site
+- 684728 · f529 · AL Dept of Youth: none; no matched site
+- 685733 · f530 · Tallahassee - CRC: state_doc; no matched site
+- 683174 · f531 · Leon County Jail Commissary: county_sheriff; no matched site
+- 686272 · f534 · ALDOC - Elba: state_doc; no matched site
+- 684862 · f536 · Unidentified facility: unknown; no matched site
+- 684697 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 683836 · f538 · CFRC - Main/ East/ South: state_doc; no matched site
+- 683758 · f539 · Vernon County: none; no matched site
+- 684904 · f540 · Bay County Commissary: county_sheriff; no matched site
+- 684763 · f080 · Escambia County Jail: county_sheriff; no matched site
+- 684761 · f080 · Escambia County Jail: county_sheriff; no matched site
+- 683579 · f541 · Hillsborough County Commissary, FL: county_sheriff; no matched site
+- 683239 · f542 · Transition Center of Kansas City: state_doc; no matched site
+- 683817 · f543 · Unidentified facility: state_doc; no matched site
+- 685382 · f472 · USG - USCS - KANSAS: not_applicable; no matched site
+- 684644 · f544 · Unidentified facility: state_doc; no matched site
+- 685789 · f059 · Yellow Medicine: none; no matched site
+- 685268 · f470 · Lancaster County Detention Facility (NE): none; no matched site
+- 684958 · f545 · Monroe County Sheriff Office: county_sheriff; no matched site
+- 684181 · f546 · Unidentified facility: state_doc; no matched site
+- 682474 · f042 · South Dakota State Penitentiary (Sioux Falls): state_doc; no matched site
+- 682478 · f042 · South Dakota State Penitentiary (Sioux Falls): state_doc; no matched site
+- 685675 · f547 · OKDOC - Dick Conner: state_doc; no matched site
+- 684634 · f548 · Unidentified facility: none; no matched site
+- 682150 · f051 · Larned Correctional: none; no matched site
+- 684424 · f136 · Gateway Foundation: not_applicable; no matched site
+- 686748 · f479 · Unidentified facility: state_doc; no matched site
+- 685284 · f480 · Harris Center for Mental Health - 419: not_applicable; no matched site
+- 684430 · f045 · Harris County Sheriff Food: other_agency; no matched site
+- 684489 · f549 · Unidentified facility: state_doc; no matched site
+- 685220 · f550 · Williamson County Juvenile (TX): other_agency; no matched site
+- 685693 · f551 · Rapid City Correctional Facility: state_doc; no matched site
+- 682936 · f551 · Rapid City Correctional Facility: state_doc; no matched site
+- 685845 · f353 · Tom Green County: county_sheriff; no matched site
+- 685908 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 686172 · f166 · Boulder County Alternative Sentencing Facility: none; no matched site
+- 683500 · f117 · Pinal County Jail: county_sheriff; no matched site
+- 683504 · f290 · Pinal County Commissary: county_sheriff; no matched site
+- 683145 · f553 · Ada County Sheriff's Office - Commissary: county_sheriff; no matched site
+- 683111 · f554 · Battle Born Youth Challenge Academy: not_applicable; no matched site
+- 683900 · f063 · San Bernardino Commissary: none; no matched site
+- 684531 · f311 · Snohomish County Jail: none; no matched site
+- 686289 · f275 · Multnomah/ Inverness: none; no matched site
+- 685404 · f275 · Multnomah/ Inverness: none; no matched site
+- 684986 · f555 · Merced County Jail: none; no matched site
+- 684145 · f090 · Jackson Oregon Sheriff's: none; no matched site
+- 684494 · f556 · Josephine County Jail: none; no matched site
+- 684944 · f191 · Alameda County-Santa Rita: none; no matched site
+- 684942 · f191 · Alameda County-Santa Rita: none; no matched site
+- 686049 · f068 · Alameda County Commissary: none; no matched site
+- 685702 · f557 · Monterey County Commissary: none; no matched site
+- 685909 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 684484 · f558 · Monterey County: none; no matched site
+- 686346 · f559 · Union Supply: not_applicable; no matched site
+- 684680 · f034 · Unidentified facility: unknown; no matched site
+- 685858 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 685401 · f560 · Unidentified facility: none; no matched site
+- 685330 · f561 · Unidentified facility: none; no matched site
+- 685387 · f562 · Unidentified facility: other_agency; no matched site
+- 685800 · f222 · Unidentified facility: none; no matched site
+- 684372 · f563 · Unidentified facility: none; no matched site
+- 685596 · f564 · Unidentified facility: none; no matched site
+- 684496 · f565 · Unidentified facility: unknown; no matched site
+- 683568 · f566 · Unidentified facility: state_doc; no matched site
+- 683058 · f567 · Unidentified facility: county_sheriff; no matched site
+- 683539 · f368 · Unidentified facility: none; no matched site
+- 686401 · f197 · Unidentified facility: none; no matched site
+- 685461 · f473 · Unidentified facility: state_doc; no matched site
+- 683930 · f026 · Unidentified facility: not_applicable; no matched site
+- 683444 · f549 · Unidentified facility: state_doc; no matched site
+- 683011 ·  · Corporate / non-facility role: not_applicable; no matched site
+- 683771 · f568 · Unidentified facility: none; no matched site
+- 686059 · f568 · Unidentified facility: none; no matched site
+
+## Researcher facilities with no ICE/287(g) match (501)
+
+- f000 · Clinton County Sheriff IA · No qualifying name in the same state.
+- f001 · Unidentified facility · Unidentified facility; no name to verify.
+- f002 · Unidentified facility · Unidentified facility; no name to verify.
+- f006 · Unidentified facility · Unidentified facility; no name to verify.
+- f007 · Santa Clara County Commissary · No qualifying name in the same state.
+- f014 · R.B. Dick Conner Correctional Center · No qualifying name in the same state.
+- f017 · Unidentified facility · Unidentified facility; no name to verify.
+- f018 · Unidentified facility · Unidentified facility; no name to verify.
+- f019 · Wayne County Detention Ctr · No qualifying name in the same state.
+- f020 · Arlington County Detention Ctr · No qualifying name in the same state.
+- f021 · Alvis 180 Chillicothe · No qualifying name in the same state.
+- f022 · Hamilton County Jail · No qualifying name in the same state.
+- f023 · VOA Mansfield · No qualifying name in the same state.
+- f024 · Osceola County · No qualifying name in the same state.
+- f025 · USG - OH WAREHOUSE - FE · No qualifying name in the same state.
+- f026 · Unidentified facility · Unidentified facility; no name to verify.
+- f027 · Huron County Jail · No qualifying name in the same state.
+- f028 · Unidentified facility · Unidentified facility; no name to verify.
+- f029 · Unidentified facility · Unidentified facility; no name to verify.
+- f030 · USG - USCS - KENTUCKY · No qualifying name in the same state.
+- f031 · USG - USCS - SOUTH DAKOTA · No qualifying name in the same state.
+- f032 · Seminole County Jail · No qualifying name in the same state.
+- f033 · Unidentified facility · Unidentified facility; no name to verify.
+- f034 · Unidentified facility · Unidentified facility; no name to verify.
+- f035 · Wicomico County Commissary · No qualifying name in the same state.
+- f036 · Charleston County, SC · No qualifying name in the same state.
+- f037 · Ventress Correctional Facility · No qualifying name in the same state.
+- f038 · Muskingum County Jail · No qualifying name in the same state.
+- f039 · Hancock County Jail · No qualifying name in the same state.
+- f040 · Haymarket Center Inc. · No qualifying name in the same state.
+- f041 · Blair County Prison · No qualifying name in the same state.
+- f042 · South Dakota State Penitentiary (Sioux Falls) · No qualifying name in the same state.
+- f044 · Kent County · No qualifying name in the same state.
+- f045 · Harris County Sheriff Food · No qualifying name in the same state.
+- f046 · Yavapai County Commissary · No qualifying name in the same state.
+- f047 · Fairfax County · No qualifying name in the same state.
+- f048 · Anne Arundel County - JRDC · No qualifying name in the same state.
+- f049 · Anne Arundel County - ORCC · No qualifying name in the same state.
+- f050 · Allegany County · No qualifying name in the same state.
+- f051 · Larned Correctional · No qualifying name in the same state.
+- f053 · Bullock Correctional Facility · No qualifying name in the same state.
+- f054 · Julia Tutwiler Prison · No qualifying name in the same state.
+- f055 · Childersburg Community Work Center · No qualifying name in the same state.
+- f056 · Kansas Juvenile Correctional Complex · No qualifying name in the same state.
+- f057 · Ordance Road Correctional Facility · No qualifying name in the same state.
+- f058 · Wabash Valley Correctional Facility · No qualifying name in the same state.
+- f059 · Yellow Medicine · No qualifying name in the same state.
+- f060 · Northpoint Training Center · No qualifying name in the same state.
+- f062 · Boone County Jail · No qualifying name in the same state.
+- f063 · San Bernardino Commissary · No qualifying name in the same state.
+- f065 · Franklin Medical Center · No qualifying name in the same state.
+- f066 · Alvis 180 - Columbus · No qualifying name in the same state.
+- f067 · Unidentified facility · Unidentified facility; no name to verify.
+- f068 · Alameda County Commissary · No qualifying name in the same state.
+- f069 · St John County Jail · No qualifying name in the same state.
+- f070 · San Joaquin County Jail · No qualifying name in the same state.
+- f071 · Forsyth Correctional Center · No qualifying name in the same state.
+- f072 · Sebastian County Jail · No qualifying name in the same state.
+- f073 · Racine County Jail · No qualifying name in the same state.
+- f074 · Wyandotte County Detention Center · No qualifying name in the same state.
+- f075 · Forsyth County Jail · No qualifying name in the same state.
+- f076 · Salem Correctional Center · No qualifying name in the same state.
+- f077 · Atlantic County Justice Facility · No qualifying name in the same state.
+- f078 · Madera County D.O.C. · No qualifying name in the same state.
+- f079 · Douglas County Minnesota Jail · No qualifying name in the same state.
+- f080 · Escambia County Jail · No qualifying name in the same state.
+- f081 · Hillsborough County Jail · No qualifying name in the same state.
+- f082 · Chillicothe Correctional Institution · No qualifying name in the same state.
+- f083 · Mansfield Correctional Institution · No qualifying name in the same state.
+- f084 · Unidentified facility · Unidentified facility; no name to verify.
+- f086 · USCS - MESA VERDE · No qualifying name in the same state.
+- f088 · Unidentified facility · Unidentified facility; no name to verify.
+- f089 · Northeast Reintegration Center · No qualifying name in the same state.
+- f090 · Jackson Oregon Sheriff's · No qualifying name in the same state.
+- f091 · Unidentified facility · Unidentified facility; no name to verify.
+- f093 · Shawnee County Department of Corrections · No qualifying name in the same state.
+- f094 · Unidentified facility · Unidentified facility; no name to verify.
+- f095 · South Correctional Entity · No qualifying name in the same state.
+- f096 · USG - USCS - WEST VIRGINIA · No qualifying name in the same state.
+- f097 · Florida State Prison Main/ West · No qualifying name in the same state.
+- f098 · Monroe County Jail · No qualifying name in the same state.
+- f099 · Unidentified facility · Unidentified facility; no name to verify.
+- f100 · Roederer Correctional Complex · No qualifying name in the same state.
+- f101 · Western Kentucky Correctional Complex · No qualifying name in the same state.
+- f102 · Allen Oakwood Correctional Facility · No qualifying name in the same state.
+- f103 · Unidentified facility · Unidentified facility; no name to verify.
+- f104 · Northern Regional Jail · No qualifying name in the same state.
+- f105 · Colorado Commissary Warehouse · No qualifying name in the same state.
+- f106 · St. Mary's Correctional Center · No qualifying name in the same state.
+- f107 · South Bend Work Release Center · No qualifying name in the same state.
+- f108 · Monroe County (PA) Jail · No qualifying name in the same state.
+- f109 · Baltimore County Department of Corrections · No qualifying name in the same state.
+- f110 · Middleton Jail & House of Correction · No qualifying name in the same state.
+- f111 · Louisville Jefferson County Jail · No qualifying name in the same state.
+- f112 · Logansport Juvenile Correctional Facility · No qualifying name in the same state.
+- f113 · Kent County Jail · No qualifying name in the same state.
+- f115 · Kentucky State Reformatory · No qualifying name in the same state.
+- f116 · Unidentified facility · Unidentified facility; no name to verify.
+- f117 · Pinal County Jail · No qualifying name in the same state.
+- f118 · Unidentified facility · Unidentified facility; no name to verify.
+- f119 · Volunteers of America - Indiana · No qualifying name in the same state.
+- f120 · Marion Correctional Institution · No qualifying name in the same state.
+- f121 · St. Mary's County · No qualifying name in the same state.
+- f122 · Unidentified facility · Unidentified facility; no name to verify.
+- f124 · Taylor County Jail · No qualifying name in the same state.
+- f125 · Unidentified facility · Unidentified facility; no name to verify.
+- f126 · Unidentified facility · Unidentified facility; no name to verify.
+- f127 · DM OVHD Adkins · No qualifying name in the same state.
+- f128 · Okeechobee - CI/ WC · No qualifying name in the same state.
+- f129 · Davidson County Sheriff's Office · No qualifying name in the same state.
+- f130 · Kegan State Jail TDCJ · No qualifying name in the same state.
+- f131 · LaPorte Juvenile Correctional Facility · No qualifying name in the same state.
+- f132 · Unidentified facility · Unidentified facility; no name to verify.
+- f133 · Miami Dade Commissary · No qualifying name in the same state.
+- f134 · Unidentified facility · Unidentified facility; no name to verify.
+- f135 · ALDOC - Birmingham · No qualifying name in the same state.
+- f136 · Gateway Foundation · No qualifying name in the same state.
+- f137 · Warren County, OH · No qualifying name in the same state.
+- f138 · Topeka Correctional · No qualifying name in the same state.
+- f140 · Unidentified facility · Unidentified facility; no name to verify.
+- f141 · Warren County Corrections Center · No qualifying name in the same state.
+- f142 · Dutchess County Jail · No qualifying name in the same state.
+- f145 · DeKalb County Georgia Jail · No qualifying name in the same state.
+- f146 · Green River Correctional Complex · No qualifying name in the same state.
+- f147 · Unidentified facility · Unidentified facility; no name to verify.
+- f148 · Charlotte County Food · No qualifying name in the same state.
+- f149 · Unidentified facility · Unidentified facility; no name to verify.
+- f150 · Unidentified facility · Unidentified facility; no name to verify.
+- f151 · Liberty - CI/ SU · No qualifying name in the same state.
+- f152 · Calhoun - CI · No qualifying name in the same state.
+- f154 · Okaloosa - CI/ WC · No qualifying name in the same state.
+- f157 · Unidentified facility · Unidentified facility; no name to verify.
+- f158 · Gulf - Annex · No qualifying name in the same state.
+- f159 · Quincy - Annex · No qualifying name in the same state.
+- f160 · R.M.C. - Main/ WC · No qualifying name in the same state.
+- f161 · Delaware County (PA) Jail · No qualifying name in the same state.
+- f162 · Hardee - CI · No qualifying name in the same state.
+- f163 · Unidentified facility · Unidentified facility; no name to verify.
+- f164 · Unidentified facility · Unidentified facility; no name to verify.
+- f165 · Southern Regional Jail and Correctional Facility · No qualifying name in the same state.
+- f166 · Boulder County Alternative Sentencing Facility · No qualifying name in the same state.
+- f167 · Wright County Jail · No qualifying name in the same state.
+- f168 · ALDOC - Montgomery · No qualifying name in the same state.
+- f169 · Essex County · No qualifying name in the same state.
+- f170 · Edinburg Correctional Facility · No qualifying name in the same state.
+- f171 · Ross Correctional Institution · No qualifying name in the same state.
+- f172 · Oakland County Jail · No qualifying name in the same state.
+- f173 · Anoka County Jail Facility · No qualifying name in the same state.
+- f174 · Madison - CI/ WC · No qualifying name in the same state.
+- f175 · Unidentified facility · Unidentified facility; no name to verify.
+- f176 · Butler County · No qualifying name in the same state.
+- f177 · San Francisco City Commissary · No qualifying name in the same state.
+- f178 · Unidentified facility · Unidentified facility; no name to verify.
+- f180 · El Dorado Correctional · No qualifying name in the same state.
+- f181 · Anthony Correctional Center · No qualifying name in the same state.
+- f182 · Madison Transitional Facility - (Adult/ Juvenile) · No qualifying name in the same state.
+- f183 · Putnamville Correctional Facility · No qualifying name in the same state.
+- f184 · Morris Correctional Facility · No qualifying name in the same state.
+- f185 · Unidentified facility · Unidentified facility; no name to verify.
+- f187 · Unidentified facility · Unidentified facility; no name to verify.
+- f188 · Unidentified facility · Unidentified facility; no name to verify.
+- f189 · Unidentified facility · Unidentified facility; no name to verify.
+- f190 · Unidentified facility · Unidentified facility; no name to verify.
+- f191 · Alameda County-Santa Rita · No qualifying name in the same state.
+- f193 · Unidentified facility · Unidentified facility; no name to verify.
+- f194 · El Paso County Commissary (TX) · No qualifying name in the same state.
+- f195 · Dodge County Jail · No qualifying name in the same state.
+- f196 · Yavapai County Sheriff's Office · No qualifying name in the same state.
+- f197 · Unidentified facility · Unidentified facility; no name to verify.
+- f198 · Catawba County, NC · No qualifying name in the same state.
+- f199 · Unidentified facility · Unidentified facility; no name to verify.
+- f200 · South Dakota Women's Prison · No qualifying name in the same state.
+- f201 · Unidentified facility · Unidentified facility; no name to verify.
+- f202 · Dauphin County Prison · No qualifying name in the same state.
+- f203 · Unidentified facility · Unidentified facility; no name to verify.
+- f204 · Talbert House OH · No qualifying name in the same state.
+- f205 · Oriana House · No qualifying name in the same state.
+- f206 · Unidentified facility · Unidentified facility; no name to verify.
+- f207 · Unidentified facility · Unidentified facility; no name to verify.
+- f208 · Erie County Care Facility · No qualifying name in the same state.
+- f209 · Jefferson County Detention Facility · No qualifying name in the same state.
+- f210 · Unidentified facility · Unidentified facility; no name to verify.
+- f211 · Unidentified facility · Unidentified facility; no name to verify.
+- f212 · Medina County Jail · No qualifying name in the same state.
+- f213 · Unidentified facility · Unidentified facility; no name to verify.
+- f214 · Vicki Douglas Juvenile Ctr · No qualifying name in the same state.
+- f215 · Bowling Green Commissary (KY) · No qualifying name in the same state.
+- f216 · Gulf CI - Gulf - CI · No qualifying name in the same state.
+- f218 · Unidentified facility · Unidentified facility; no name to verify.
+- f220 · London Correctional Institution · No qualifying name in the same state.
+- f221 · Pinellas County Food · No qualifying name in the same state.
+- f222 · Unidentified facility · Unidentified facility; no name to verify.
+- f223 · Unidentified facility · Unidentified facility; no name to verify.
+- f224 · Unidentified facility · Unidentified facility; no name to verify.
+- f225 · Vanderburgh County Sheriff · No qualifying name in the same state.
+- f226 · Unidentified facility · Unidentified facility; no name to verify.
+- f227 · Gainesville - WC · No qualifying name in the same state.
+- f228 · Mecklenburg County Jail · No qualifying name in the same state.
+- f229 · Unidentified facility · Unidentified facility; no name to verify.
+- f230 · Unidentified facility · Unidentified facility; no name to verify.
+- f231 · Hamilton County Jail (TN) · No qualifying name in the same state.
+- f232 · Indiana State Prison · No qualifying name in the same state.
+- f233 · Wicomico County Detention · No qualifying name in the same state.
+- f234 · Unidentified facility · Unidentified facility; no name to verify.
+- f235 · Ohio State Penitentiary · No qualifying name in the same state.
+- f236 · Jacksonville City Detention Center · No qualifying name in the same state.
+- f237 · Unidentified facility · Unidentified facility; no name to verify.
+- f238 · Unidentified facility · Unidentified facility; no name to verify.
+- f239 · Lucas County Juvenile Court · No qualifying name in the same state.
+- f240 · Unidentified facility · Unidentified facility; no name to verify.
+- f241 · Unidentified facility · Unidentified facility; no name to verify.
+- f242 · Suwannee - CI/ Annex · No qualifying name in the same state.
+- f243 · Harrison County MS · No qualifying name in the same state.
+- f244 · Belmont Correctional Institution · No qualifying name in the same state.
+- f245 · ASPC - Safford Fort Grant · No qualifying name in the same state.
+- f246 · Richmond City Justice Ctr · No qualifying name in the same state.
+- f247 · Bell County Forestry Camp · No qualifying name in the same state.
+- f250 · Valdosta Correctional Institution · No qualifying name in the same state.
+- f251 · Southeastern Correctional Facility · No qualifying name in the same state.
+- f252 · Cross City - CI/ East/ WC (211/ 269/ 262) · No qualifying name in the same state.
+- f253 · Unidentified facility · Unidentified facility; no name to verify.
+- f254 · Unidentified facility · Unidentified facility; no name to verify.
+- f255 · Unidentified facility · Unidentified facility; no name to verify.
+- f256 · Unidentified facility · Unidentified facility; no name to verify.
+- f257 · Unidentified facility · Unidentified facility; no name to verify.
+- f258 · Unidentified facility · Unidentified facility; no name to verify.
+- f260 · Unidentified facility · Unidentified facility; no name to verify.
+- f261 · Branchville Correctional Facility · No qualifying name in the same state.
+- f262 · Southern Ohio Correctional Facility · No qualifying name in the same state.
+- f263 · Ohio Department of Rehabilitation and Corrections · No qualifying name in the same state.
+- f264 · Lorain Correctional Institution - Ohio DRC · No qualifying name in the same state.
+- f265 · Arlington County Detention Center · No qualifying name in the same state.
+- f266 · Brevard County Food · No qualifying name in the same state.
+- f267 · Iredell County Jail · No qualifying name in the same state.
+- f269 · Pitt County · No qualifying name in the same state.
+- f270 · Unidentified facility · Unidentified facility; no name to verify.
+- f271 · Richland Correctional Institution · No qualifying name in the same state.
+- f272 · Unidentified facility · Unidentified facility; no name to verify.
+- f273 · Unidentified facility · Unidentified facility; no name to verify.
+- f274 · Marion CI/WC · No qualifying name in the same state.
+- f275 · Multnomah/ Inverness · No qualifying name in the same state.
+- f276 · Baker - Re-Entry/ WC · No qualifying name in the same state.
+- f277 · Unidentified facility · Unidentified facility; no name to verify.
+- f278 · Ellsworth Correctional · No qualifying name in the same state.
+- f279 · Southeastern Ohio Regional Jail · No qualifying name in the same state.
+- f280 · Lucas County Jail · No qualifying name in the same state.
+- f281 · Polk - CI/ WC · No qualifying name in the same state.
+- f283 · Arlington County - Laundry · No qualifying name in the same state.
+- f285 · USG - OH WAREHOUSE - UD · No qualifying name in the same state.
+- f286 · Hamilton - CI/ Annex · No qualifying name in the same state.
+- f287 · Unidentified facility · Unidentified facility; no name to verify.
+- f288 · Unidentified facility · Unidentified facility; no name to verify.
+- f289 · Unidentified facility · Unidentified facility; no name to verify.
+- f290 · Pinal County Commissary · No qualifying name in the same state.
+- f291 · Unidentified facility · Unidentified facility; no name to verify.
+- f292 · Columbia - CI/ Annex · No qualifying name in the same state.
+- f293 · Unidentified facility · Unidentified facility; no name to verify.
+- f294 · Unidentified facility · Unidentified facility; no name to verify.
+- f295 · Henrico County - Jail East · No qualifying name in the same state.
+- f298 · Unidentified facility · Unidentified facility; no name to verify.
+- f299 · Unidentified facility · Unidentified facility; no name to verify.
+- f300 · Tampa Commissary Warehouse · No qualifying name in the same state.
+- f301 · Luther Luckett Correctional Complex · No qualifying name in the same state.
+- f303 · Leon County Jail · No qualifying name in the same state.
+- f304 · Unidentified facility · Unidentified facility; no name to verify.
+- f305 · Western Regional Jail and Correctional Facility · No qualifying name in the same state.
+- f306 · Unidentified facility · Unidentified facility; no name to verify.
+- f307 · Winfield Correctional · No qualifying name in the same state.
+- f308 · Unidentified facility · Unidentified facility; no name to verify.
+- f309 · ALDOC - Limestone · No qualifying name in the same state.
+- f310 · Summit County Juvenile Detention · No qualifying name in the same state.
+- f311 · Snohomish County Jail · No qualifying name in the same state.
+- f313 · Toledo Correctional Institution · No qualifying name in the same state.
+- f316 · Kane County Jail · No qualifying name in the same state.
+- f317 · Unidentified facility · Unidentified facility; no name to verify.
+- f318 · Unidentified facility · Unidentified facility; no name to verify.
+- f319 · Core Civic Lee Adjustment Center · No qualifying name in the same state.
+- f320 · Unidentified facility · Unidentified facility; no name to verify.
+- f322 · Unidentified facility · Unidentified facility; no name to verify.
+- f323 · SFRC · No qualifying name in the same state.
+- f324 · SFRC - South · No qualifying name in the same state.
+- f325 · Hollywood - CRC · No qualifying name in the same state.
+- f326 · Eastern Regional Jail and Correctional Facility · No qualifying name in the same state.
+- f327 · Solano County Detention Center · No qualifying name in the same state.
+- f328 · Norton/ Stockton Correctional · No qualifying name in the same state.
+- f329 · Ohio Reformatory for Women · No qualifying name in the same state.
+- f330 · Unidentified facility · Unidentified facility; no name to verify.
+- f331 · Westchester County DOC · No qualifying name in the same state.
+- f333 · Santa Cruz County · No qualifying name in the same state.
+- f334 · Avon Park - CI · No qualifying name in the same state.
+- f335 · Avon Park - WC · No qualifying name in the same state.
+- f336 · Taylor - CI/ Annex · No qualifying name in the same state.
+- f338 · Unidentified facility · Unidentified facility; no name to verify.
+- f339 · Unidentified facility · Unidentified facility; no name to verify.
+- f340 · Unidentified facility · Unidentified facility; no name to verify.
+- f341 · Tygart Valley Regional Jail and Correctional Facility · No qualifying name in the same state.
+- f342 · ALDOC - William E. Donaldson · No qualifying name in the same state.
+- f343 · USG - NV WAREHOUSE - UD · No qualifying name in the same state.
+- f344 · Chain O' Lakes Correctional Facility · No qualifying name in the same state.
+- f345 · Unidentified facility · Unidentified facility; no name to verify.
+- f346 · Petosi Correctional Center · No qualifying name in the same state.
+- f347 · Clark County Commissary · No qualifying name in the same state.
+- f348 · VOA Toledo · No qualifying name in the same state.
+- f349 · Plainfield Correctional Facility · No qualifying name in the same state.
+- f350 · Denmar Correctional Center · No qualifying name in the same state.
+- f351 · Unidentified facility · Unidentified facility; no name to verify.
+- f352 · Indian River County Jail · No qualifying name in the same state.
+- f353 · Tom Green County · No qualifying name in the same state.
+- f355 · USG - USCS - TX PICK & PACK LINE · No qualifying name in the same state.
+- f356 · Unidentified facility · Unidentified facility; no name to verify.
+- f357 · Unidentified facility · Unidentified facility; no name to verify.
+- f358 · OKDOC - Jackie Brannon · No qualifying name in the same state.
+- f359 · Unidentified facility · Unidentified facility; no name to verify.
+- f361 · ALDOC - Kilby · No qualifying name in the same state.
+- f362 · ALDOC - Julia Tutwiler · No qualifying name in the same state.
+- f363 · Unidentified facility · Unidentified facility; no name to verify.
+- f364 · Unidentified facility · Unidentified facility; no name to verify.
+- f366 · ALDOC - Staton · No qualifying name in the same state.
+- f368 · Unidentified facility · Unidentified facility; no name to verify.
+- f370 · ALDOC - Bibb · No qualifying name in the same state.
+- f371 · ALDOC - G. K. Fountain · No qualifying name in the same state.
+- f372 · ALDOC - Hamilton A&I · No qualifying name in the same state.
+- f373 · ALDOC - Easterling · No qualifying name in the same state.
+- f374 · ALDOC - Red Eagle · No qualifying name in the same state.
+- f375 · ALDOC - Frank Lee · No qualifying name in the same state.
+- f376 · ALDOC - North Alabama · No qualifying name in the same state.
+- f377 · ALDOC - Childersburg · No qualifying name in the same state.
+- f378 · Transition Center of St. Louis · No qualifying name in the same state.
+- f379 · James Smith Corrections Center · No qualifying name in the same state.
+- f380 · Bergen County Jail · No qualifying name in the same state.
+- f381 · South Central Regional Jail and Correctional Facility · No qualifying name in the same state.
+- f382 · Warren Correctional Institution · No qualifying name in the same state.
+- f383 · Solano County Probation Department · No qualifying name in the same state.
+- f384 · Jackson County Commissary (MS) · No qualifying name in the same state.
+- f385 · New Castle Correctional Facility · No qualifying name in the same state.
+- f386 · Tennessee Corrections Academy · No qualifying name in the same state.
+- f387 · Vanderburgh County Commissary · No qualifying name in the same state.
+- f388 · Richmond County Sheriff's Office Jail · No qualifying name in the same state.
+- f389 · Douglas County D.O.C. · No qualifying name in the same state.
+- f391 · Unidentified facility · Unidentified facility; no name to verify.
+- f392 · VOA of Chesapeake · No qualifying name in the same state.
+- f394 · Albemarle District Jail · No qualifying name in the same state.
+- f395 · New River Valley Regional Jail · No qualifying name in the same state.
+- f396 · Unidentified facility · Unidentified facility; no name to verify.
+- f397 · Cumberland County Prison · No qualifying name in the same state.
+- f399 · Unidentified facility · Unidentified facility; no name to verify.
+- f400 · Lancaster/ York Youth Intervention Centers · No qualifying name in the same state.
+- f402 · Oklahoma City · Unidentified facility; no name to verify.
+- f403 · Wichita City Jail · No qualifying name in the same state.
+- f405 · Racine County Juvenile · No qualifying name in the same state.
+- f406 · Eastern Reception, Diagnostic and CC · No qualifying name in the same state.
+- f407 · Unidentified facility · Unidentified facility; no name to verify.
+- f408 · Dayton Correctional Institution · No qualifying name in the same state.
+- f409 · Rock County Jail · No qualifying name in the same state.
+- f410 · Unidentified facility · Unidentified facility; no name to verify.
+- f411 · Lackawanna County Prison · No qualifying name in the same state.
+- f412 · Jackson County Jail · No qualifying name in the same state.
+- f413 · Sacramento County Commissary · No qualifying name in the same state.
+- f414 · Preble County Jail · No qualifying name in the same state.
+- f415 · St. Lucie County Commissary · No qualifying name in the same state.
+- f416 · DeBerry Special Needs Facility · No qualifying name in the same state.
+- f417 · Unidentified facility · Unidentified facility; no name to verify.
+- f418 · VOA Cincinnati · No qualifying name in the same state.
+- f419 · Santa Rosa - CI/ Annex/ WC · No qualifying name in the same state.
+- f421 · FL Womens Reception Center · No qualifying name in the same state.
+- f422 · Danville Jail-Juvenile · No qualifying name in the same state.
+- f424 · Tri-County Regional Jail · No qualifying name in the same state.
+- f425 · ALDOC - St. Clair · No qualifying name in the same state.
+- f426 · Fayette County Community Corrections · No qualifying name in the same state.
+- f427 · Nueces County Jail · No qualifying name in the same state.
+- f428 · WV Mount Olive DOC · No qualifying name in the same state.
+- f429 · Arapahoe Justice Complex · No qualifying name in the same state.
+- f431 · Apalachee - East Unit · No qualifying name in the same state.
+- f432 · Henrico County - Jail West · No qualifying name in the same state.
+- f433 · Unidentified facility · Unidentified facility; no name to verify.
+- f434 · Unidentified facility · Unidentified facility; no name to verify.
+- f435 · Gene Spadaro Juvenile Ctr · No qualifying name in the same state.
+- f436 · Unidentified facility · Unidentified facility; no name to verify.
+- f437 · Summit County Jail · No qualifying name in the same state.
+- f438 · Ulster County Jail · No qualifying name in the same state.
+- f439 · Ross County OH · No qualifying name in the same state.
+- f440 · Unidentified facility · Unidentified facility; no name to verify.
+- f441 · Madison Correctional Institution · No qualifying name in the same state.
+- f442 · Lebanon Correctional Institution · No qualifying name in the same state.
+- f443 · Lexington Medical Prison · No qualifying name in the same state.
+- f444 · Unidentified facility · Unidentified facility; no name to verify.
+- f445 · Unidentified facility · Unidentified facility; no name to verify.
+- f446 · Madison Transitional Facility - (Adult/ Juvenile) · No qualifying name in the same state.
+- f447 · Correctional Industrial Facility · No qualifying name in the same state.
+- f448 · Indiana Women Prison · No qualifying name in the same state.
+- f449 · Unidentified facility · Unidentified facility; no name to verify.
+- f450 · Unidentified facility · Unidentified facility; no name to verify.
+- f451 · Unidentified facility · Unidentified facility; no name to verify.
+- f452 · Unidentified facility · Unidentified facility; no name to verify.
+- f453 · Muscogee County Prison · No qualifying name in the same state.
+- f454 · Calumet County Corrections · No qualifying name in the same state.
+- f455 · Unidentified facility · Unidentified facility; no name to verify.
+- f456 · ALDOC - Ventress · No qualifying name in the same state.
+- f457 · Unidentified facility · Unidentified facility; no name to verify.
+- f458 · Unidentified facility · Unidentified facility; no name to verify.
+- f459 · Tomoka - CI/ WC · No qualifying name in the same state.
+- f460 · NWFRC - Main/ Annex · No qualifying name in the same state.
+- f461 · ALDOC - Camden · No qualifying name in the same state.
+- f462 · Shelby County TN · No qualifying name in the same state.
+- f463 · Orange County Commissary (FL) · No qualifying name in the same state.
+- f465 · Century - CI/ WC · No qualifying name in the same state.
+- f466 · Unidentified facility · Unidentified facility; no name to verify.
+- f467 · Unidentified facility · Unidentified facility; no name to verify.
+- f469 · Pottawattamie County · No qualifying name in the same state.
+- f470 · Lancaster County Detention Facility (NE) · No qualifying name in the same state.
+- f471 · Unidentified facility · Unidentified facility; no name to verify.
+- f472 · USG - USCS - KANSAS · No qualifying name in the same state.
+- f473 · Unidentified facility · Unidentified facility; no name to verify.
+- f474 · Unidentified facility · Unidentified facility; no name to verify.
+- f475 · Unidentified facility · Unidentified facility; no name to verify.
+- f476 · OKDOC - Charles E. "Bill" Johnson · No qualifying name in the same state.
+- f477 · Unidentified facility · Unidentified facility; no name to verify.
+- f478 · Unidentified facility · Unidentified facility; no name to verify.
+- f479 · Unidentified facility · Unidentified facility; no name to verify.
+- f480 · Harris Center for Mental Health - 419 · No qualifying name in the same state.
+- f481 · Unidentified facility · Unidentified facility; no name to verify.
+- f482 · Unidentified facility · Unidentified facility; no name to verify.
+- f483 · Unidentified facility · Unidentified facility; no name to verify.
+- f484 · Benton County Sheriff WA · No qualifying name in the same state.
+- f485 · Yakima County Dept. of Corrections Facility · No qualifying name in the same state.
+- f486 · Unidentified facility · Unidentified facility; no name to verify.
+- f487 · Alexandria County Jail · No qualifying name in the same state.
+- f488 · Queen Anne County Detention · No qualifying name in the same state.
+- f489 · Unidentified facility · Unidentified facility; no name to verify.
+- f490 · Cumberland County Jail · No qualifying name in the same state.
+- f491 · Cecil County Maryland · No qualifying name in the same state.
+- f492 · Pruntytown Correctional Center · No qualifying name in the same state.
+- f493 · Unidentified facility · Unidentified facility; no name to verify.
+- f495 · Unidentified facility · Unidentified facility; no name to verify.
+- f496 · Mercer County CCC · No qualifying name in the same state.
+- f497 · Western Tidewater Regional Jail · No qualifying name in the same state.
+- f498 · Parkersburg Correctional Center · No qualifying name in the same state.
+- f499 · Durham County Commissary · No qualifying name in the same state.
+- f500 · Stark County RCCC · No qualifying name in the same state.
+- f501 · Westchester County D.O.C. · No qualifying name in the same state.
+- f502 · Unidentified facility · Unidentified facility; no name to verify.
+- f503 · Medina County Home · No qualifying name in the same state.
+- f504 · Medina County Jail Commissary · No qualifying name in the same state.
+- f505 · Oriana House - Cleveland · No qualifying name in the same state.
+- f506 · Lorain CBCF · No qualifying name in the same state.
+- f507 · Correction Reception Center · No qualifying name in the same state.
+- f508 · Marion Multi County Correctional Center · No qualifying name in the same state.
+- f509 · Eastern Kentucky Correctional Complex · No qualifying name in the same state.
+- f510 · VOA Dayton · No qualifying name in the same state.
+- f511 · Unidentified facility · Unidentified facility; no name to verify.
+- f512 · Hamilton Cnty Youth Center · No qualifying name in the same state.
+- f513 · Unidentified facility · Unidentified facility; no name to verify.
+- f514 · Unidentified facility · Unidentified facility; no name to verify.
+- f515 · Lee Arrendale State Prison · No qualifying name in the same state.
+- f517 · Unidentified facility · Unidentified facility; no name to verify.
+- f518 · Unidentified facility · Unidentified facility; no name to verify.
+- f519 · Kent County Commissary, MI · No qualifying name in the same state.
+- f520 · Rockville Correctional Facility · No qualifying name in the same state.
+- f521 · Unidentified facility · Unidentified facility; no name to verify.
+- f522 · Kentucky State Penitentiary · No qualifying name in the same state.
+- f523 · Kenosha County Commissary · No qualifying name in the same state.
+- f524 · Kenosha County Jail · No qualifying name in the same state.
+- f525 · Racine County Behavior Health Center · No qualifying name in the same state.
+- f526 · USG - USCS - MILWAUKEE COUNTY · No qualifying name in the same state.
+- f527 · Winnebago County Commissary (IL) · No qualifying name in the same state.
+- f528 · Unidentified facility · Unidentified facility; no name to verify.
+- f529 · AL Dept of Youth · No qualifying name in the same state.
+- f530 · Tallahassee - CRC · No qualifying name in the same state.
+- f531 · Leon County Jail Commissary · No qualifying name in the same state.
+- f534 · ALDOC - Elba · No qualifying name in the same state.
+- f536 · Unidentified facility · Unidentified facility; no name to verify.
+- f538 · CFRC - Main/ East/ South · No qualifying name in the same state.
+- f539 · Vernon County · No qualifying name in the same state.
+- f540 · Bay County Commissary · No qualifying name in the same state.
+- f541 · Hillsborough County Commissary, FL · No qualifying name in the same state.
+- f542 · Transition Center of Kansas City · No qualifying name in the same state.
+- f543 · Unidentified facility · Unidentified facility; no name to verify.
+- f544 · Unidentified facility · Unidentified facility; no name to verify.
+- f545 · Monroe County Sheriff Office · No qualifying name in the same state.
+- f546 · Unidentified facility · Unidentified facility; no name to verify.
+- f547 · OKDOC - Dick Conner · No qualifying name in the same state.
+- f548 · Unidentified facility · Unidentified facility; no name to verify.
+- f549 · Unidentified facility · Unidentified facility; no name to verify.
+- f550 · Williamson County Juvenile (TX) · No qualifying name in the same state.
+- f551 · Rapid City Correctional Facility · No qualifying name in the same state.
+- f553 · Ada County Sheriff's Office - Commissary · No qualifying name in the same state.
+- f554 · Battle Born Youth Challenge Academy · No qualifying name in the same state.
+- f555 · Merced County Jail · No qualifying name in the same state.
+- f556 · Josephine County Jail · No qualifying name in the same state.
+- f557 · Monterey County Commissary · No qualifying name in the same state.
+- f558 · Monterey County · No qualifying name in the same state.
+- f559 · Union Supply · No qualifying name in the same state.
+- f560 · Unidentified facility · Unidentified facility; no name to verify.
+- f561 · Unidentified facility · Unidentified facility; no name to verify.
+- f562 · Unidentified facility · Unidentified facility; no name to verify.
+- f563 · Unidentified facility · Unidentified facility; no name to verify.
+- f564 · Unidentified facility · Unidentified facility; no name to verify.
+- f565 · Unidentified facility · Unidentified facility; no name to verify.
+- f566 · Unidentified facility · Unidentified facility; no name to verify.
+- f567 · Unidentified facility · Unidentified facility; no name to verify.
+- f568 · Unidentified facility · Unidentified facility; no name to verify.
+
+## Spot checks against the original rows
+
+Job | Researcher site | How known | Listed Oct 22 | Copy | Job lead | Check
+---|---|---|---|---|---|---
+642524 | Clinton County Sheriff IA | In job title. | False | no archived copy | no | pass
+646808 | Unidentified facility | blank | True | HTML + PDF | yes | pass
+647764 | Unidentified facility | blank | True | no archived copy | no | pass
+652839 | Outagamie County Jail | Only facility in job location. | True | HTML + PDF | yes | pass
+655489 | Northeast Oklahoma Community Corrections Center | In job posting. | False | no archived copy | yes | pass
+656726 | Unidentified facility | blank | False | no archived copy | yes | pass
+657906 | Coastal State Prison | In job title. | False | no archived copy | yes | pass
+657949 | Mack Alford Correctional Center | In job posting. | True | HTML + PDF | yes | pass
+658354 | Joseph Harp Correctional Center | In job posting. | False | HTML + PDF | yes | pass
+661958 | Unidentified facility | blank | False | HTML + PDF | no | pass
+663077 | Arlington County Detention Ctr | blank | False | no archived copy | no | pass
+664556 | Huron County Jail | Only facility in job location. | False | no archived copy | no | pass
+666024 | Unidentified facility | blank | True | HTML + PDF | no | pass
+666068 | Ventress Correctional Facility | blank | False | HTML + PDF | yes | pass
+666840 | Yavapai County Commissary | In job posting. | False | no archived copy | no | pass
+667242 | Northpoint Training Center | In job posting. | False | HTML + PDF | no | pass
+667387 | Franklin Medical Center | In job title. | True | no archived copy | no | pass
+667904 | San Joaquin County Jail | Only facility in job location. | False | HTML + PDF | no | pass
+668497 | Madera County D.O.C. | In job title. | False | HTML + PDF | no | pass
+668668 | Hillsborough County Jail | In job title. | False | HTML + PDF | yes | pass
+669531 | Unidentified facility | blank | True | no archived copy | yes | pass
+669882 | Logansport Juvenile Correctional Facility | In job description. | False | no archived copy | yes | pass
+669946 | Kent County Jail | In job description. | False | no archived copy | no | pass
+669965 | Jefferson - CI | In job title. | True | HTML + PDF | yes | pass
+670117 | Marion Correctional Institution | In job title. | True | HTML + PDF | no | pass
+675977 | Sumter Correctional Institution | In job description. | True | HTML + PDF | yes | pass
+683994 | Southeast Correctional Center | In job title. | True | no archived copy | yes | pass

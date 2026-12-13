@@ -1,0 +1,117 @@
+name: Weekly archive # Name shown on GitHub's Actions tab.
+on: # Two ways to start this recipe.
+  schedule: # Cron lists minute, hour, day of month, month and weekday.
+    - cron: '17 4 * * 1' # Every Monday at 04:17 UTC, a shared world clock.
+  workflow_dispatch: # Also show the Run workflow button.
+    inputs: # Optional choice for a manual run.
+      import_prior_postings: # A separate one-time choice for the researcher's CSV.
+        description: Import or verify the researcher list without collecting jobs # Button explanation.
+        type: boolean # A checkbox lets the person opt in.
+        default: false # Scheduled collections never request this import.
+      import_legacy: # A one-time request, never part of a scheduled scrape.
+        description: Import a prepared local bundle or verify the saved import without scraping # Manual label.
+        type: boolean # Show a checkbox.
+        default: false # Do not repeat the import on ordinary runs.
+      publish_only: # Use after a local collection or a design edit.
+        description: Publish existing data without collecting # Label on the form.
+        type: boolean # A checkbox, not free text.
+        default: false # Normally collect and publish.
+permissions: # Give the automatic account only the access it needs.
+  contents: write # Allow new commits (saved sets of changes).
+  pages: write # Allow this job to update the public website.
+  id-token: write # Let GitHub verify which workflow is publishing.
+concurrency: # Never let two writers update the register together.
+  group: archive # All runs of this workflow share one queue.
+  cancel-in-progress: false # Do not interrupt a capture.
+jobs: # Use a single standard Linux computer.
+  archive: # Short name for this job.
+    runs-on: ubuntu-latest # Standard hosted runner for a public repository.
+    timeout-minutes: 345 # Stop before the six-hour job limit.
+    environment: github-pages # Use GitHub's Pages publication environment.
+    steps: # Run these instructions from top to bottom.
+      - uses: actions/checkout@v7 # Detect both older and newer Git ID formats.
+      - uses: actions/setup-python@v7 # Prepare the Python interpreter.
+        with: # Select a specific Python family for consistency.
+          python-version: '3.12' # Quotes keep this a version name.
+      - run: python -m pip install -r requirements.txt # Install Playwright.
+      - run: python -m playwright install --with-deps chromium # Browser and Linux support.
+      - name: Import the researcher list # Use only saved posting evidence.
+        if: github.event_name == 'workflow_dispatch' && inputs.import_prior_postings && !inputs.publish_only # Manual only.
+        run: python -u import_prior_postings.py # A repeat checks the previous row log.
+      - name: Import earlier jobs # A public checkout has the ledger, not the private bundle.
+        if: github.event_name == 'workflow_dispatch' && inputs.import_legacy && !inputs.publish_only # Manual only.
+        run: python -u import_legacy.py # Repeats verify saved IDs and hashes without changes.
+      - name: Collect jobs # Reserve time to save partial results.
+        if: inputs.publish_only != true && inputs.import_legacy != true && inputs.import_prior_postings != true # Never scrape during an import.
+        id: crawl # Give the outcome a name for later checks.
+        continue-on-error: true # Keep successful captures if some pages fail.
+        timeout-minutes: 275 # Reserve time for ICE and publication.
+        run: python -u weekly_jobs.py # Run scraper.py with origin tracking and mixed CSV columns.
+      - name: Refresh ICE public records # A separate collection cannot erase job results.
+        if: inputs.publish_only != true && inputs.import_legacy != true && inputs.import_prior_postings != true # Use saved facilities during import.
+        id: ice # Give the next warning a result to check.
+        continue-on-error: true # Preserve the previous register on a download failure.
+        timeout-minutes: 50 # Leave time to push and deploy even if ICE is slow.
+        run: python -u ice_scraper.py # Use saved lookups from the checkout.
+      - if: steps.ice.outcome == 'failure' # A warning is not an Aramark failure.
+        run: echo "::warning::ICE refresh incomplete. Review logs and last successful data dates." # Visible notice.
+      - name: Compare postings with facilities # Work on copies to protect earlier results.
+        if: inputs.publish_only != true # A preview uses existing comparisons.
+        id: compare # Give the warning step an outcome to read.
+        continue-on-error: true # Keep both collectors' work even if this step fails.
+        timeout-minutes: 7 # Leave time to save and publish the registers.
+        run: | # Use a separate folder so even a timeout leaves old results intact.
+          test "${{ inputs.import_prior_postings }}" = true || test "${{ inputs.import_legacy }}" = true || test "${{ steps.crawl.outcome }}:${{ steps.ice.outcome }}" = success:success # Use saved inputs for manual imports.
+          mkdir -p "$RUNNER_TEMP/check/data/ice" # Create an isolated work area.
+          cp -r data/crossref "$RUNNER_TEMP/check/data/" # Carry forward the append-only history.
+          cp data/jobs.json "$RUNNER_TEMP/check/data/" # Use the just-collected jobs.
+          mkdir -p "$RUNNER_TEMP/check/data/legacy" # Preserve the folder name used by the comparison.
+          cp data/legacy/facility_crosswalk.json "$RUNNER_TEMP/check/data/legacy/" # Supply verified ID translations.
+          cp data/ice/{facilities,agency_facility_links,287g_agreements,source_check,geocode_cache}.json "$RUNNER_TEMP/check/data/ice/" # Copy the inputs.
+          ln -s "$PWD/archive" "$RUNNER_TEMP/check/archive" # Read saved postings without copying large PDFs.
+          cd "$RUNNER_TEMP/check" # Resolve relative paths inside this temporary folder.
+          python -u "$GITHUB_WORKSPACE/crossref.py" # Stop here on a missing or invalid input.
+          python -u "$GITHUB_WORKSPACE/check_crossref.py" # Reject totals that do not reconcile.
+      - name: Accept complete comparisons # Only copy outputs from a successful run.
+        if: steps.compare.outcome == 'success' # Skip partial builds and previews.
+        run: | # Keep the same paths the page already uses.
+          cp -r "$RUNNER_TEMP/check/data/crossref" data/ # Include earlier matches too.
+          cp "$RUNNER_TEMP/check/data/ice/geocode_cache.json" data/ice/ # Reuse town lookups.
+      - if: steps.compare.outcome == 'failure' # A failed comparison must not hide earlier work.
+        run: echo "::warning::Cross-reference skipped or incomplete. Previous comparison retained. Check both collectors and the input files." # Explain stale totals.
+      - name: Save evidence and activity # A dated heartbeat records even failed attempts.
+        if: inputs.publish_only != true # A preview is not a collection attempt.
+        run: | # The indented lines are terminal commands.
+          mkdir -p data archive # Also works on an empty first run.
+          date -u +%FT%TZ > data/last-run.txt # Activity helps avoid the 60-day idle cutoff.
+          git config user.name 'github-actions[bot]' # Identify automatic updates.
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com' # Bot address.
+          git add -- data/ archive/ # Never include edits to the program.
+          if ! git diff --cached --quiet; then # Skip an empty commit.
+            git commit -m 'Record weekly register observations' -m 'Co-authored-by: Perplexity <noreply@perplexity.ai>' # Save the staged files.
+            git push # Send them to the same branch without forcing changes.
+          fi # End the change check.
+      - name: Prepare public files # Include source examples, not Git internals.
+        if: hashFiles('data/jobs.json') != '' # No empty website after a failed first run.
+        run: | # Copy only the public files into a temporary folder.
+          mkdir -p _site/examples # Example code is plain text for the lesson.
+          cp index.html style.css app.js how-to.html scraper.py requirements.txt README.md _site/ # Root pages.
+          cp facilities.html facilities.js ice_scraper.py _site/ # Include the map, table and lesson code.
+          cp crossref.html crossref.js crossref.py check_crossref.py _site/ # Publish the comparison and repeatable checks.
+          cp import_legacy.py import_prior_postings.py weekly_jobs.py _site/ # Make the new programs available for inspection.
+          cp posting_names.py _site/ # The shared job writer reads names from saved postings.
+          mkdir -p _site/data # Keep public data at the original relative path.
+          rsync -a --exclude='/legacy/raw/' data/ _site/data/ # Never serve untrusted originals.
+          mkdir -p _site/data/legacy/raw # Reserve space solely for public fingerprints.
+          cp data/legacy/raw/SHA256SUMS _site/data/legacy/raw/ # Link the report to its checksum list.
+          cp -r archive _site/ # Publish only the safe reading copies and existing archives.
+          cp .github/workflows/weekly.yml _site/examples/weekly.txt # Hidden folders are omitted by Pages.
+          cp .gitignore _site/examples/ignore.txt # Show the exact ignore list.
+      - uses: actions/upload-pages-artifact@v5 # Package the site for Pages.
+        if: hashFiles('data/jobs.json') != '' # Require a register.
+        with: # Supply the publication folder.
+          path: _site # Its contents become the site root.
+      - uses: actions/deploy-pages@v5 # Bot pushes alone do not rebuild branch Pages.
+        if: hashFiles('data/jobs.json') != '' # Keep the old site if no register exists.
+      - if: steps.crawl.outcome == 'failure' # Report failures after preserving progress.
+        run: exit 1 # A red check means read the collection log.

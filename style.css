@@ -1,0 +1,165 @@
+/* Google supplies two typefaces. Generic sans-serif still works offline. */
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Oswald:wght@500;700&display=swap');
+/* Variables give each repeated color and measurement a single home. */
+:root{
+  --font-display:'Oswald',sans-serif;
+  --font-body:'Libre Franklin',sans-serif;
+  --color-accent:#087a00;
+  --color-flag:#d81b2f;
+  --color-ink:#000;
+  --color-panel:#f7f5f5;
+  --color-chip:#464646;
+  --color-muted:#6b6b6b;
+  --radius-sm:5px; --radius-md:8px;
+  --rule-heading:5px solid var(--color-accent);
+  --shadow-header:0 15px 10px -10px #f0f0ef;
+  --shadow-input:inset 0 0 8px #888;
+  --text-body:18px/1.5 var(--font-body);
+  --text-h1:700 45px/60px var(--font-display);
+  --text-h2:700 24px/32px var(--font-display);
+}
+/* Include padding in widths so controls do not run off the screen. */
+*{box-sizing:border-box}
+body{margin:0;color:var(--color-ink);font:var(--text-body)}
+main,nav,footer{width:94%;max-width:1620px;margin:auto}
+header{box-shadow:var(--shadow-header)}
+nav,.line{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+nav{padding:20px 0;font-size:16px}
+.brand{font:700 21px var(--font-display);letter-spacing:.04em;color:black;text-decoration:none}
+h1,h2{border-bottom:var(--rule-heading);padding-bottom:9px}
+h1{font:var(--text-h1);margin:35px 0 16px}
+h2{font:var(--text-h2)}
+/* Real links remain underlined, with an extra focus ring for keyboard use. */
+a,.job{color:var(--color-accent);font-weight:600;text-underline-offset:3px}
+:focus-visible{outline:3px solid #154bb2;outline-offset:3px}
+button,.action,input,select{border:0;border-radius:var(--radius-sm);font:inherit;padding:10px 15px}
+button,.action{background:var(--color-accent);color:white;font-weight:600;text-decoration:none;cursor:pointer}
+button:hover,.action:hover{filter:brightness(.86)}
+.panel{padding:20px;background:var(--color-panel);border-radius:var(--radius-md);margin-top:26px;align-items:end;font-size:16px}
+label{display:grid;gap:6px;font-weight:600;min-width:0;flex:1}
+.wide{flex:2}
+input,select{background:white;color:black;box-shadow:var(--shadow-input);width:100%;font-weight:400;min-height:46px}
+/* A wide table scrolls inside its own box, not the whole phone screen. */
+.scroll{overflow:auto;max-height:72vh}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px}
+caption{text-align:left;padding:0 0 12px;color:var(--color-muted)}
+th,td{padding:14px 10px;text-align:left;border-bottom:1px solid #ddd}
+th{background:var(--color-panel);position:sticky;top:0;white-space:nowrap;z-index:1}
+th button,.job{background:none;font:inherit;font-weight:700;text-align:left;padding:3px}
+th button{color:black}
+.job{text-decoration:underline;min-width:205px}
+/* Keep the name beside the title, with a second line for its evidence. */
+.facilityName{min-width:185px;max-width:290px}
+.facilityName small{display:block;font-size:13px;color:#505050;margin-top:4px}
+.nameNote{font-size:15px}
+#workplace{padding:10px 12px;background:var(--color-panel);font-size:16px}
+tr:hover td{background:#f6faf5}
+td:nth-child(n+7){white-space:nowrap}
+.chip{display:inline-block;background:var(--color-chip);color:white;border-radius:5px;padding:4px 8px;font-size:13px}
+.flag{color:var(--color-flag);font-weight:700}
+footer{margin:48px auto 0;padding:24px 0 36px;border-top:1px solid #ccc;font-size:14px;color:#494949}
+/* Let the document take most of the screen while its controls stay nearby. */
+dialog{width:min(1100px,96vw);border:none;border-radius:8px;padding:22px}
+dialog::backdrop{background:#0009}
+dialog h2{flex:1;margin-top:0}
+dialog label{min-width:145px}
+[aria-pressed=true]{outline:2px solid black;outline-offset:2px}
+iframe{width:100%;height:62vh;margin-top:18px;border:1px solid #bbb}
+/* The viewer's flexible button layout must not override a hidden control. */
+#viewer [hidden]{display:none}
+#provenance{overflow-wrap:anywhere}
+/* Code is kept verbatim. Horizontal scrolling preserves Python indentation. */
+.guide{max-width:860px}
+pre,details{background:var(--color-panel);padding:15px;border-radius:8px;margin:12px 0;overflow:auto}
+pre{font:15px/1.6 monospace}
+summary{cursor:pointer;color:var(--color-accent);font-weight:700}
+.guide h2{margin-top:40px}
+.guide a{overflow-wrap:anywhere}
+@media(max-width:760px){
+  h1{font-size:34px;line-height:1.2}
+  .panel label{flex:1 1 100%}
+  nav,.line{gap:10px;font-size:15px}
+  .panel{padding:14px}
+  dialog{padding:12px}
+}
+/* Only the navigation is shared. Scope map styles to the new page. */
+nav [aria-current]{border-bottom:var(--rule-heading);text-decoration:none;color:black}
+.ice #filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:14px;margin:12px 0}
+.ice #find{min-width:0}
+.ice button,.ice .action{margin:4px 0}
+.ice #map{height:clamp(335px,53vh,620px);margin:12px 0;background:var(--color-panel);isolation:isolate}
+.ice .legend,.ice .legend span{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+/* Letters and shape reinforce the colors. A white outline separates pins from tiles. */
+.ice .pin{display:grid;place-items:center;width:28px;height:28px;font:bold 15px Arial;color:white;border-radius:50%;border:2px solid white;box-shadow:0 1px 4px #444}
+.ice .I{background:#174995}
+.ice .J{background:#7e3b12;border-radius:5px}
+.ice .B{background:var(--color-accent);border-radius:50% 50% 4px 50%}
+.ice .leaflet-popup-content{font:14px/1.5 var(--font-body);overflow-wrap:anywhere}
+.ice .leaflet-container a{color:#075e01}
+.ice .marker-cluster span{color:black}
+.ice .leaflet-interactive:focus-visible{outline:4px solid black}
+.ice #mapnote,.ice footer,.ice #raw{font-size:15px;line-height:1.9}
+.ice .panel{display:block}
+.ice #check p{margin:6px 0}
+.ice #results{position:relative}
+.ice #results td{white-space:normal;min-width:115px;max-width:340px;overflow-wrap:anywhere;vertical-align:top}
+.ice #results td:first-child{min-width:255px}
+.ice #results td:nth-child(10),.ice #results td:nth-child(11){min-width:245px}
+.ice #results td details{padding:5px;background:transparent;overflow:auto;max-height:270px}
+.ice .chip{margin:2px}
+.ice ul{margin:0;padding-left:16px}
+.ice .selected td{background:#e6f5df;border-bottom:2px solid var(--color-accent)}
+.ice .flag{color:#b11326}
+.ice #limits details{max-height:280px}
+.ice :focus-visible{outline:3px solid #1340a6;outline-offset:3px}
+@media(max-width:600px){
+  .ice #filters{grid-template-columns:1fr 1fr}
+  .ice #filters label{font-size:14px}
+  .ice .legend{font-size:14px}
+  .ice .line{justify-content:flex-start}
+}
+/* Keep the new layout local so existing maps and the job viewer stay unchanged. */
+.cross h1,.cross .panel h2{margin-top:0}
+.cross .headline{display:flex;gap:20px;align-items:center;flex-wrap:wrap;font-weight:600}
+.cross .big{font:700 72px/1.1 var(--font-display);color:var(--color-accent)}
+.cross #card table{background:white}
+.cross #card th,.cross #card td{padding:6px 10px}
+.cross #card th{background:#e8e6e6}
+/* Let the main page scroll through all sites, keeping horizontal scrolling on phones. */
+.cross #card .scroll{max-height:none;overflow-x:auto}
+.cross #card .line,.cross #views,.cross .legend{justify-content:flex-start;gap:8px}
+.cross #card .line button{padding:7px 10px}
+.cross #card .state,.cross #reset{background:white;color:#075e01;border:1px solid}
+.cross .totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px}
+.cross .totals div{background:var(--color-panel);padding:16px;border-top:var(--rule-heading);font-size:15px}
+.cross .totals b{display:block;font:700 30px/1.4 var(--font-display)}
+/* Each tier carries a number as well as a silhouette, even without color. */
+.cross .t1{background:#075e01;border-radius:3px}
+.cross .t2{background:#184785;border-radius:50px}
+/* The larger headline keeps a date readable without squeezing its neighbours. */
+.cross .totals div:last-child b{font-size:23px}
+.cross .t3{background:var(--color-chip);border-radius:0 11px 0 11px}
+.cross .t4{background:#804111;border-radius:14px 14px 2px 2px}
+.cross .listed{outline:3px solid #141414;outline-offset:1px}
+.cross .legend{margin:15px 4px;font-size:14px}
+.cross #map{height:400px}
+.cross #results td,.cross #card td{white-space:normal}
+.cross #results td:last-child{min-width:310px;max-width:520px}
+.cross #results td details{background:var(--color-panel);padding:10px}
+.cross #results td p{margin:6px 0}
+.cross #results td .job{min-width:150px}
+.cross .chip{white-space:nowrap}
+.cross #gaps details{max-height:235px;background:white}
+.cross #downloads a{display:inline-block;margin:5px 15px 5px 0}
+.cross #notice{font-size:16px}
+.cross .scroll{scroll-padding-top:58px}
+.cross :focus-visible{outline-offset:1px;box-shadow:0 0 0 2px white}
+.cross .scroll:focus-visible{outline-offset:-3px}
+.cross #card .state{font-size:14px}
+@media(max-width:650px){
+  /* Keep long titles and date strings readable on small screens. */
+  .cross h1{font-size:30px}
+  .cross .headline{gap:5px}
+  .cross #filters{grid-template-columns:1fr}
+  .cross #map{height:320px}
+}

@@ -219,7 +219,7 @@
     "best_tier": 1,
     "evidence_label": "Documented",
     "posting_count": 3,
-    "listed_count": 2,
+    "listed_count": 1,
     "job_ids": [
       "660169",
       "681463",
@@ -370,6 +370,38 @@
     "snapshot_source": "live scrape",
     "latitude": 35.769414506338,
     "longitude": -95.542435797736
+  },
+  {
+    "facility_id": "beeec1a6f82e30fb",
+    "name": "Enid Community Corrections Center",
+    "operator_name": "Oklahoma Department of Corrections",
+    "city": "Enid",
+    "state": "OK",
+    "source_type": [
+      "287(g) jail"
+    ],
+    "status": "listed",
+    "on_ice_list": false,
+    "best_tier": 1,
+    "evidence_label": "Documented",
+    "posting_count": 1,
+    "listed_count": 1,
+    "job_ids": [
+      "695366"
+    ],
+    "evidence_url": "https://www.ok.gov/dcs/solicit/app/viewAttachment.php?attachmentID=91421",
+    "needs_review": false,
+    "legacy_only": false,
+    "evidence_basis": "archived posting text",
+    "researcher_note": "",
+    "no_copy": false,
+    "notes_only": false,
+    "review_reasons": [],
+    "legacy_count": 0,
+    "snapshot_date": "2026-12-14",
+    "snapshot_source": "live scrape",
+    "latitude": 36.39552277924,
+    "longitude": -97.848285302659
   },
   {
     "facility_id": "523bb91bfc7d86c8",
@@ -735,7 +767,7 @@
     "best_tier": 1,
     "evidence_label": "Documented",
     "posting_count": 4,
-    "listed_count": 2,
+    "listed_count": 0,
     "job_ids": [
       "666559",
       "666560",
@@ -772,7 +804,7 @@
     "best_tier": 1,
     "evidence_label": "Documented",
     "posting_count": 3,
-    "listed_count": 2,
+    "listed_count": 1,
     "job_ids": [
       "677205",
       "685941",
@@ -1012,7 +1044,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "686272"
     ],
@@ -1515,7 +1547,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "683268"
     ],
@@ -1621,7 +1653,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 5,
-    "listed_count": 2,
+    "listed_count": 0,
     "job_ids": [
       "677481",
       "677609",
@@ -1690,7 +1722,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 5,
-    "listed_count": 2,
+    "listed_count": 1,
     "job_ids": [
       "669325",
       "669531",
@@ -1792,7 +1824,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 4,
-    "listed_count": 3,
+    "listed_count": 2,
     "job_ids": [
       "670034",
       "683500",
@@ -1929,7 +1961,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 2,
-    "listed_count": 2,
+    "listed_count": 1,
     "job_ids": [
       "682326",
       "689186"
@@ -1998,7 +2030,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 4,
-    "listed_count": 2,
+    "listed_count": 1,
     "job_ids": [
       "672868",
       "675881",
@@ -2105,7 +2137,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 2,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "677107",
       "678392"
@@ -2204,7 +2236,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 3,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "675865",
       "675873",
@@ -2403,7 +2435,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 5,
-    "listed_count": 2,
+    "listed_count": 1,
     "job_ids": [
       "676252",
       "676773",
@@ -2955,7 +2987,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "682158"
     ],
@@ -3301,7 +3333,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 4,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "669125",
       "669126",
@@ -3368,7 +3400,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "683350"
     ],
@@ -3470,7 +3502,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 2,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "668964",
       "683920"
@@ -3569,7 +3601,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 4,
-    "listed_count": 2,
+    "listed_count": 1,
     "job_ids": [
       "675014",
       "675015",
@@ -3604,7 +3636,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 3,
-    "listed_count": 2,
+    "listed_count": 1,
     "job_ids": [
       "677581",
       "683355",
@@ -3673,7 +3705,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 3,
-    "listed_count": 2,
+    "listed_count": 1,
     "job_ids": [
       "670965",
       "683994",
@@ -3743,7 +3775,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 5,
-    "listed_count": 2,
+    "listed_count": 0,
     "job_ids": [
       "670660",
       "670724",
@@ -3813,7 +3845,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 5,
-    "listed_count": 2,
+    "listed_count": 1,
     "job_ids": [
       "670652",
       "677073",
@@ -3982,7 +4014,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "684101"
     ],
@@ -4050,7 +4082,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 4,
-    "listed_count": 2,
+    "listed_count": 1,
     "job_ids": [
       "673716",
       "680906",
@@ -4292,7 +4324,7 @@
     "best_tier": 2,
     "evidence_label": "Posting names facility",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "684729"
     ],
@@ -4557,7 +4589,7 @@
     "best_tier": 3,
     "evidence_label": "Same place",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "683568"
     ],
@@ -4995,7 +5027,7 @@
     "best_tier": 3,
     "evidence_label": "Same place",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "666563"
     ],
@@ -5029,7 +5061,7 @@
     "best_tier": 3,
     "evidence_label": "Same place",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "666563"
     ],
@@ -5064,7 +5096,7 @@
     "best_tier": 3,
     "evidence_label": "Same place",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "666563"
     ],
@@ -5098,7 +5130,7 @@
     "best_tier": 3,
     "evidence_label": "Same place",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "666563"
     ],
@@ -5687,7 +5719,7 @@
     "best_tier": 3,
     "evidence_label": "Same place",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "684489"
     ],
@@ -5757,7 +5789,7 @@
     "best_tier": 3,
     "evidence_label": "Same place",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "684489"
     ],
@@ -6193,7 +6225,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 2,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "672868",
       "683568"
@@ -6753,7 +6785,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "683568"
     ],
@@ -6787,7 +6819,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "683568"
     ],
@@ -6821,7 +6853,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 2,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "672868",
       "683568"
@@ -6922,7 +6954,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "666563"
     ],
@@ -7035,6 +7067,38 @@
     "snapshot_source": "legacy import",
     "latitude": 34.535707745432,
     "longitude": -83.979015423435
+  },
+  {
+    "facility_id": "13eefc2ced3a33b1",
+    "name": "Robert A. Deyton Detention Facility",
+    "operator_name": "",
+    "city": "Lovejoy",
+    "state": "GA",
+    "source_type": [
+      "ICE list"
+    ],
+    "status": "listed",
+    "on_ice_list": true,
+    "best_tier": 4,
+    "evidence_label": "Nearby",
+    "posting_count": 1,
+    "listed_count": 0,
+    "job_ids": [
+      "666563"
+    ],
+    "evidence_url": "https://careers.aramark.com/job/food-service-worker/atlanta-ga/666563/",
+    "needs_review": false,
+    "legacy_only": false,
+    "evidence_basis": "location only",
+    "researcher_note": "",
+    "no_copy": true,
+    "notes_only": false,
+    "review_reasons": [],
+    "legacy_count": 0,
+    "snapshot_date": "",
+    "snapshot_source": "researcher list",
+    "latitude": 33.433827776612,
+    "longitude": -84.305531430946
   },
   {
     "facility_id": "fd3820b52790098b",
@@ -7516,7 +7580,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "683817"
     ],
@@ -7548,7 +7612,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 2,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "668837",
       "678155"
@@ -7583,7 +7647,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 2,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "668837",
       "678155"
@@ -7651,7 +7715,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 4,
-    "listed_count": 3,
+    "listed_count": 1,
     "job_ids": [
       "680433",
       "685596",
@@ -7718,7 +7782,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 2,
-    "listed_count": 2,
+    "listed_count": 1,
     "job_ids": [
       "685596",
       "688304"
@@ -7783,7 +7847,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 2,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "680433",
       "685743"
@@ -7944,7 +8008,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "683400"
     ],
@@ -7977,7 +8041,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 3,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "672658",
       "676986",
@@ -8011,7 +8075,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "683817"
     ],
@@ -8601,7 +8665,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "685330"
     ],
@@ -8666,7 +8730,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "691433"
     ],
@@ -8794,7 +8858,7 @@
     "best_tier": 4,
     "evidence_label": "Nearby",
     "posting_count": 1,
-    "listed_count": 1,
+    "listed_count": 0,
     "job_ids": [
       "682692"
     ],

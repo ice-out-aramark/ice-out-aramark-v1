@@ -1607,6 +1607,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -84.305531430946,
+          33.433827776612
+        ]
+      },
+      "properties": {
+        "match_id": "666563:13eefc2ced3a33b1",
+        "job_id": "666563",
+        "job_origin": "researcher list",
+        "snapshot_date": "",
+        "snapshot_source": "researcher list",
+        "facility_id": "13eefc2ced3a33b1",
+        "facility_name": "Robert A. Deyton Detention Facility",
+        "evidence_tier": 4,
+        "evidence_basis": "location only",
+        "researcher_note": "",
+        "evidence_url": "https://careers.aramark.com/job/food-service-worker/atlanta-ga/666563/",
+        "current": true,
+        "on_ice_list": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -84.3368196,
           33.6884319
         ]
@@ -33969,14 +33994,14 @@
         "match_id": "690450:2be8d373a06999b2",
         "job_id": "690450",
         "job_origin": "live scrape",
-        "snapshot_date": "2026-12-12",
+        "snapshot_date": "2026-12-14",
         "snapshot_source": "live scrape",
         "facility_id": "2be8d373a06999b2",
         "facility_name": "Coastal State Prison",
         "evidence_tier": 2,
         "evidence_basis": "archived posting text",
         "researcher_note": "",
-        "evidence_url": "archive/html/690450_2026-12-12.html",
+        "evidence_url": "archive/html/690450_2026-12-14.html",
         "current": true,
         "on_ice_list": false
       }
@@ -41798,6 +41823,31 @@
         "current": false,
         "on_ice_list": false,
         "exclusion_reason": "Saved description: Debra K Johnson Rehabilitation Center"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.848285302659,
+          36.39552277924
+        ]
+      },
+      "properties": {
+        "match_id": "695366:beeec1a6f82e30fb",
+        "job_id": "695366",
+        "job_origin": "live scrape",
+        "snapshot_date": "2026-12-14",
+        "snapshot_source": "live scrape",
+        "facility_id": "beeec1a6f82e30fb",
+        "facility_name": "Enid Community Corrections Center",
+        "evidence_tier": 1,
+        "evidence_basis": "archived posting text",
+        "researcher_note": "",
+        "evidence_url": "https://www.ok.gov/dcs/solicit/app/viewAttachment.php?attachmentID=91421",
+        "current": true,
+        "on_ice_list": false
       }
     }
   ]

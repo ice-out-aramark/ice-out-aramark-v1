@@ -12854,5 +12854,40 @@
     "longitude": -95.852805,
     "name": "Council Bluffs city",
     "geoid": "1916860"
+  },
+  "11866 hastings bridge road, lovejoy, ga, 30250": {
+    "latitude": 33.433827776612,
+    "longitude": -84.305531430946,
+    "geocode_status": "matched",
+    "provider": "US Census",
+    "matched_address": "11866 HASTINGS BRIDGE RD, LOVEJOY, GA, 30228",
+    "date": "2026-12-14"
+  },
+  "city:enid|OK": {
+    "provider": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+    "date": "2026-12-14",
+    "geocode_status": "matched",
+    "latitude": 36.406702,
+    "longitude": -97.869861,
+    "name": "Enid city",
+    "geoid": "4023950"
+  },
+  "city:florida city|FL": {
+    "provider": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+    "date": "2026-12-14",
+    "geocode_status": "matched",
+    "latitude": 25.444071,
+    "longitude": -80.467665,
+    "name": "Florida City city",
+    "geoid": "1222975"
+  },
+  "city:la villa|TX": {
+    "provider": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_place_national.zip",
+    "date": "2026-12-14",
+    "geocode_status": "matched",
+    "latitude": 26.296308,
+    "longitude": -97.926912,
+    "name": "La Villa city",
+    "geoid": "4841788"
   }
 }

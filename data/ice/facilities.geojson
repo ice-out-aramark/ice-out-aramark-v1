@@ -2151,7 +2151,7 @@
         "facility_id": "2d20d09b39ed38ea",
         "label": "118 County Road 206",
         "name": "Rolling Plains Detention Center",
-        "source_url": "https://www.ice.gov/detention-facilities?page=6"
+        "source_url": "https://www.ice.gov/detention-facilities?page=7"
       },
       "geometry": {
         "type": "Point",
@@ -2455,7 +2455,7 @@
         "facility_id": "277dfcd19982c371",
         "label": "560 Gum Springs Road",
         "name": "Winn Correctional Center",
-        "source_url": "https://www.ice.gov/detention-facilities?page=7"
+        "source_url": "https://www.ice.gov/detention-facilities?page=8"
       },
       "geometry": {
         "type": "Point",
@@ -16526,6 +16526,22 @@
         "coordinates": [
           -96.0978019012498,
           29.3087110292979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facility_id": "13eefc2ced3a33b1",
+        "label": "11866 Hastings Bridge Road",
+        "name": "Robert A. Deyton Detention Facility",
+        "source_url": "https://www.ice.gov/detention-facilities?page=6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.305531430946,
+          33.433827776612
         ]
       }
     }

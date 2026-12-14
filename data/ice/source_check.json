@@ -9,20 +9,20 @@
     20,
     20,
     20,
-    3
+    4
   ],
   "listing_files": [
-    "archive/ice_listing/2026-12-12_page-1.html",
-    "archive/ice_listing/2026-12-12_page-2.html",
-    "archive/ice_listing/2026-12-12_page-3.html",
-    "archive/ice_listing/2026-12-12_page-4.html",
-    "archive/ice_listing/2026-12-12_page-5.html",
-    "archive/ice_listing/2026-12-12_page-6.html",
-    "archive/ice_listing/2026-12-12_page-7.html",
-    "archive/ice_listing/2026-12-12_page-8.html",
-    "archive/ice_listing/2026-12-12_page-9.html"
+    "archive/ice_listing/2026-12-14_page-1.html",
+    "archive/ice_listing/2026-12-14_page-2.html",
+    "archive/ice_listing/2026-12-14_page-3.html",
+    "archive/ice_listing/2026-12-14_page-4.html",
+    "archive/ice_listing/2026-12-14_page-5.html",
+    "archive/ice_listing/2026-12-14_page-6.html",
+    "archive/ice_listing/2026-12-14_page-7.html",
+    "archive/ice_listing/2026-12-14_page-8.html",
+    "archive/ice_listing/2026-12-14_page-9.html"
   ],
-  "retrieved": "2026-12-12",
+  "retrieved": "2026-12-14",
   "ice_list_updated": "03/23/2026",
   "standards": {
     "Family Residential Standards": "https://www.ice.gov/detain/detention-management/family-residential",
@@ -30,12 +30,12 @@
     "2011 PBNDS": "https://www.ice.gov/detain/detention-management/2011"
   },
   "duplicates": [],
-  "total_ice_facilities": 163,
-  "last_updated": "2026-12-12",
+  "total_ice_facilities": 164,
+  "last_updated": "2026-12-14",
   "facility_page_failures": [],
-  "workbook": "data/ice/raw/participatingAgencies_2026-12-12.xlsx",
+  "workbook": "data/ice/raw/participatingAgencies_2026-12-14.xlsx",
   "workbook_url": "https://www.ice.gov/doclib/about/offices/ero/287g/participatingAgencies.xlsx",
-  "workbook_retrieved": "2026-12-12",
+  "workbook_retrieved": "2026-12-14",
   "spreadsheet_rows": 2864,
   "by_model": {
     "JEM": 185,
@@ -59,7 +59,7 @@
   },
   "unmatched": 1804,
   "matched": 665,
-  "map_points": 1033,
+  "map_points": 1034,
   "source_c": [
     [
       "http://co.cherokee.tx.us/ips/cms/countyoffices/sheriff.html",

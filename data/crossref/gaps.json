@@ -1,13 +1,14 @@
 {
   "dates": {
-    "Jobs": "2026-12-12",
+    "Jobs": "2026-12-14",
     "Job copies": [
       "2026-10-03",
       "2026-10-04",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-14"
     ],
-    "ICE list": "2026-12-12",
-    "287(g) workbook": "2026-12-12",
+    "ICE list": "2026-12-14",
+    "287(g) workbook": "2026-12-14",
     "Agency links": [
       "2026-12-12"
     ],
@@ -16,19 +17,21 @@
     ],
     "Census places": [
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "Facility coordinates": [
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-14"
     ]
   },
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "radius": 25,
-  "unmatched_jobs": 871,
-  "unmatched_facilities": 800,
+  "unmatched_jobs": 876,
+  "unmatched_facilities": 799,
   "job_origins": {
     "legacy import": 455,
-    "live scrape": 531,
+    "live scrape": 537,
     "researcher list": 259
   },
   "no_ice_posting": [
@@ -397,6 +400,7 @@
     "Hall County Jail (GA)",
     "Long Unit (GA)",
     "Lumpkin County Sheriff's Office and Detention Center (GA)",
+    "Robert A. Deyton Detention Facility (GA)",
     "Rogers State Prison (GA)",
     "Sheriff's Office and Detention Center (GA)",
     "Smith Transitional Center (GA)",

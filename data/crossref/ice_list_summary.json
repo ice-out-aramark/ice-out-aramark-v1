@@ -1,5 +1,5 @@
 {
-  "total_ice_listed_facilities": 163,
+  "total_ice_listed_facilities": 164,
   "aramark_sites_count": 16,
   "no_copy_count": 4,
   "notes_only_count": 1,
@@ -290,7 +290,7 @@
       "best_tier": 2,
       "evidence_label": "Posting names facility",
       "posting_count": 5,
-      "listed_count": 2,
+      "listed_count": 1,
       "job_ids": [
         "670652",
         "677073",
@@ -432,7 +432,7 @@
       "best_tier": 3,
       "evidence_label": "Same place",
       "posting_count": 1,
-      "listed_count": 1,
+      "listed_count": 0,
       "job_ids": [
         "666563"
       ],
@@ -600,10 +600,10 @@
     }
   ],
   "share": 10,
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "ice_updated": "03/23/2026",
-  "jobs_retrieved": "2026-12-12",
-  "ice_retrieved": "2026-12-12",
+  "jobs_retrieved": "2026-12-14",
+  "ice_retrieved": "2026-12-14",
   "needs_review_count": 9,
   "legacy_only_count": 4,
   "caveat": "These are leads: even a food contract or a job in the same town does not establish whose meals Aramark prepared or whether anyone in ICE custody ate them."
